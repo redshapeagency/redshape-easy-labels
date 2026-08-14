@@ -1,0 +1,1179 @@
+# REDSHAPE Easy Labels - ru_RU translation
+# This file is distributed under the same license as the plugin.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: REDSHAPE Easy Labels\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/redshape-easy-labels/\n"
+"PO-Revision-Date: 2026-08-14 00:00+0000\n"
+"Last-Translator: REDSHAPE Translation Team\n"
+"Language: ru_RU\n"
+"Language-Team: Russian\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Domain: redshape-easy-labels\n"
+"X-Generator: Easy Labels build-time catalog generator\n"
+
+msgid "+ Create New Label"
+msgstr "+ Создать новую метку"
+
+msgid "A label with this name already exists"
+msgstr "Метка с таким именем уже существует"
+
+msgid "Access denied"
+msgstr "Доступ запрещен"
+
+msgid "Active"
+msgstr "Активно"
+
+msgid "Add New Label"
+msgstr "Добавить новую метку"
+
+msgid "Add New Taxonomy Label"
+msgstr "Добавить новую метку таксономии"
+
+msgid "Add New Widget"
+msgstr "Добавить новый виджет"
+
+msgid "Add a dashed border style to visually distinguish this label"
+msgstr "Добавить пунктирную рамку, чтобы визуально выделить эту метку"
+
+msgid "Add label"
+msgstr "Добавить метку"
+
+msgid "Add new label"
+msgstr "Добавить новую метку"
+
+msgid "Add note"
+msgstr "Добавить заметку"
+
+msgid "Add unlimited labels to organize your content. Each label has a unique name, color, and can be customized for specific content types. Use drag and drop to reorder labels."
+msgstr "Добавляйте неограниченное количество меток для организации контента. Каждая метка имеет уникальное имя, цвет и может быть настроена для определенных типов контента. Используйте перетаскивание для изменения порядка меток."
+
+msgid "Add widgets to your WordPress dashboard to view label statistics and insights at a glance."
+msgstr "Добавьте виджеты на панель управления WordPress, чтобы просматривать статистику и аналитику меток с первого взгляда."
+
+msgid "Administrator:"
+msgstr "Администратор:"
+
+msgid "All"
+msgstr "Все"
+
+msgid "All labels"
+msgstr "Все метки"
+
+msgid "All labels are already assigned"
+msgstr "Все метки уже назначены"
+
+msgid "Always has full access"
+msgstr "Всегда имеет полный доступ"
+
+msgid "Apply"
+msgstr "Применить"
+
+msgid "Apply label"
+msgstr "Применить метку"
+
+msgid "Apply label to selected"
+msgstr "Применить метку к выбранным"
+
+msgid "Are you sure you want to clear this note?"
+msgstr "Вы уверены, что хотите очистить эту заметку?"
+
+msgid "Are you sure you want to remove this label from settings? This action cannot be undone."
+msgstr "Вы уверены, что хотите удалить эту метку из настроек? Это действие нельзя отменить."
+
+msgid "Are you sure you want to remove this label?"
+msgstr "Вы уверены, что хотите удалить эту метку?"
+
+msgid "Are you sure you want to remove this widget?"
+msgstr "Вы уверены, что хотите удалить этот виджет?"
+
+msgid "Are you sure you want to reset the default values for this label?"
+msgstr "Вы уверены, что хотите сбросить значения по умолчанию для этой метки?"
+
+msgid "Are you sure?"
+msgstr "Вы уверены?"
+
+msgid "Associate labels with specific WordPress categories and tags. When a post belongs to a linked taxonomy term, the corresponding label is automatically applied, letting you manage content organization through your existing taxonomy structure."
+msgstr "Свяжите метки с определёнными категориями и тегами WordPress. Когда запись принадлежит связанному термину таксономии, соответствующая метка применяется автоматически."
+
+msgid "Backup & Restore"
+msgstr "Резервное копирование и восстановление"
+
+msgid "Backup & Restore Settings"
+msgstr "Настройки резервного копирования и восстановления"
+
+msgid "Bar Chart"
+msgstr "Гистограмма"
+
+msgid "Become a super supporter with a large coffee and fuel major improvements"
+msgstr "Станьте супер-поддерживателем с большим кофе и подпитывайте важные улучшения"
+
+msgid "Blinking effect"
+msgstr "Эффект мигания"
+
+msgid "Border Color"
+msgstr "Цвет границы"
+
+msgid "Border Style"
+msgstr "Стиль границы"
+
+msgid "Border radius (px)"
+msgstr "Радиус скругления (пикс.)"
+
+msgid "Both"
+msgstr "Оба"
+
+msgid "Both modes"
+msgstr "Оба режима"
+
+msgid "Buy us a small coffee to keep us energized while coding new features"
+msgstr "Купите нам маленький кофе, чтобы мы оставались энергичными при разработке новых функций"
+
+msgid "Cancel"
+msgstr "Отменить"
+
+msgid "Change language anytime without losing your data"
+msgstr "Изменяйте язык в любое время, не теряя данные"
+
+msgid "Check for updates"
+msgstr "Проверить обновления"
+
+msgid "Check system information for Easy Labels plugin."
+msgstr "Просмотрите системную информацию плагина Easy Labels."
+
+msgid "Choose File"
+msgstr "Выбрать файл"
+
+msgid "Choose how to display labels in dedicated column."
+msgstr "Выберите способ отображения меток в отдельной колонке."
+
+msgid "Choose how to display labels in posts/pages list."
+msgstr "Выберите способ отображения меток в списке записей/страниц."
+
+msgid "Choose how to display labels next to title."
+msgstr "Выберите способ отображения меток рядом с заголовком."
+
+msgid "Choose the language for the operational interface: content labels, filter bar, notes, modals and dashboard widgets. The settings page always follows the WordPress site language."
+msgstr "Выберите язык рабочего интерфейса: меток содержимого, панели фильтров, заметок, модальных окон и виджетов консоли. Страница настроек всегда использует язык сайта WordPress."
+
+msgid "Choose the language to display all labels, buttons and plugin messages. This setting is independent of WordPress language."
+msgstr "Выберите язык для отображения всех меток, кнопок и сообщений плагина. Эта настройка не зависит от языка WordPress."
+
+msgid "Choose the language used throughout the Easy Labels administration interface, including settings, labels, filters, notes, modals and dashboard widgets."
+msgstr "Выберите язык для всего интерфейса администрирования Easy Labels, включая настройки, метки, фильтры, заметки, модальные окна и виджеты консоли."
+
+msgid "Choose where to use Easy Labels"
+msgstr "Выберите, где использовать Easy Labels"
+
+msgid "Clear"
+msgstr "Очистить"
+
+msgid "Clear Note"
+msgstr "Очистить заметку"
+
+msgid "Clear note"
+msgstr "Очистить заметку"
+
+msgid "Click to remove"
+msgstr "Нажмите, чтобы удалить"
+
+msgid "Clone Widget"
+msgstr "Клонировать виджет"
+
+msgid "Clone label"
+msgstr "Клонировать метку"
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid "Color"
+msgstr "Цвет"
+
+msgid "Column display style"
+msgstr "Стиль отображения в колонке"
+
+msgid "Complete - Show label name"
+msgstr "Полный - показать название метки"
+
+msgid "Configure display options for labels and notes in your content lists. Choose between inline display, dedicated columns, or both modes to match your workflow."
+msgstr "Настройте параметры отображения меток и заметок в списках контента. Выберите встроенное отображение, выделенные столбцы или оба режима в соответствии с вашим рабочим процессом."
+
+msgid "Configure system labels"
+msgstr "Настроить системные метки"
+
+msgid "Content Labels"
+msgstr "Метки содержимого"
+
+msgid "Content Type"
+msgstr "Тип контента"
+
+msgid "Content Types"
+msgstr "Типы контента"
+
+msgid "Content type is required"
+msgstr "Необходимо указать тип содержимого"
+
+msgid "Content type is required for each widget"
+msgstr "Для каждого виджета необходимо указать тип содержимого"
+
+msgid "Control who can access features"
+msgstr "Контролировать доступ к функциям"
+
+msgid "Could not assign the new label."
+msgstr "Не удалось назначить новую метку."
+
+msgid "Could not create label"
+msgstr "Не удалось создать метку"
+
+msgid "Could not prepare a recoverable label update."
+msgstr "Не удалось подготовить обновление метки с возможностью восстановления."
+
+msgid "Could not prepare label storage."
+msgstr "Не удалось подготовить хранилище меток."
+
+msgid "Could not preserve an obsolete label assignment."
+msgstr "Не удалось сохранить устаревшее назначение метки."
+
+msgid "Could not recover an interrupted label update."
+msgstr "Не удалось восстановить прерванное обновление метки."
+
+msgid "Could not remove the deleted term mapping."
+msgstr "Не удалось удалить сопоставление удалённого термина."
+
+msgid "Could not roll back the new label."
+msgstr "Не удалось отменить создание новой метки."
+
+msgid "Could not save filter order."
+msgstr "Не удалось сохранить порядок фильтров."
+
+msgid "Could not save imported settings"
+msgstr "Не удалось сохранить импортированные настройки"
+
+msgid "Could not save note."
+msgstr "Не удалось сохранить заметку."
+
+msgid "Could not save settings."
+msgstr "Не удалось сохранить настройки."
+
+msgid "Could not synchronize taxonomy labels."
+msgstr "Не удалось синхронизировать метки таксономии."
+
+msgid "Could not update labels."
+msgstr "Не удалось обновить метки."
+
+msgid "Could not update taxonomy terms."
+msgstr "Не удалось обновить термины таксономии."
+
+msgid "Count"
+msgstr "Количество"
+
+msgid "Create Label"
+msgstr "Создать метку"
+
+msgid "Create New Label"
+msgstr "Создать новую метку"
+
+msgid "Create a complete backup of all plugin settings including labels, permissions, and preferences. Import settings to restore or transfer configurations between sites. Note: This does not include label assignments to content."
+msgstr "Создайте полную резервную копию всех настроек плагина, включая метки, разрешения и предпочтения. Импортируйте настройки для восстановления или переноса конфигураций между сайтами. Примечание: Это не включает назначения меток контенту."
+
+msgid "Create and Assign"
+msgstr "Создать и назначить"
+
+msgid "Create and manage custom labels"
+msgstr "Создать и управлять пользовательскими метками"
+
+msgid "Create custom dashboard widgets"
+msgstr "Создание пользовательских виджетов панели управления"
+
+msgid "Create custom widgets for the WordPress dashboard to visualize your labeled content with charts and statistics. Monitor your content organization at a glance with beautiful visualizations."
+msgstr "Создавайте пользовательские виджеты для панели управления WordPress, чтобы визуализировать ваш помеченный контент с помощью графиков и статистики. Следите за организацией контента с первого взгляда с помощью красивых визуализаций."
+
+msgid "Create your first dashboard widget to see real-time statistics about your labels!"
+msgstr "Создайте свой первый виджет панели управления, чтобы увидеть статистику по вашим меткам в реальном времени!"
+
+msgid "Create your first dashboard widget to start monitoring your labeled content."
+msgstr "Создайте свой первый виджет панели управления, чтобы начать мониторинг вашего помеченного контента."
+
+msgid "Creating label..."
+msgstr "Создание метки..."
+
+msgid "Critical error. Reload the page."
+msgstr "Критическая ошибка. Перезагрузите страницу."
+
+msgid "Current Status"
+msgstr "Текущий статус"
+
+msgid "Custom labels (names, colors, borders)"
+msgstr "Пользовательские метки (названия, цвета, границы)"
+
+msgid "Customize how labels appear"
+msgstr "Настроить отображение меток"
+
+msgid "Customize the \"All\" and \"No Label\" default filters that appear in your content lists. Enable or disable them, change names, colors, and border styles to match your design."
+msgstr "Настройте фильтры по умолчанию \"Все\" и \"Без метки\", которые появляются в ваших списках контента. Включайте или отключайте их, меняйте имена, цвета и стили границ в соответствии с вашим дизайном."
+
+msgid "Dashboard Widgets"
+msgstr "Виджеты панели управления"
+
+msgid "Dashed"
+msgstr "Пунктирная"
+
+msgid "Default Labels"
+msgstr "Метки по умолчанию"
+
+msgid "Default Labels Management"
+msgstr "Управление метками по умолчанию"
+
+msgid "Default labels configuration"
+msgstr "Конфигурация меток по умолчанию"
+
+msgid "Define which user roles can access the plugin menu, assign labels to content, and view or edit internal notes. Administrators always have full access to all features."
+msgstr "Определите, какие роли пользователей могут получить доступ к меню плагина, назначать метки контенту, просматривать или редактировать внутренние заметки. Администраторы всегда имеют полный доступ ко всем функциям."
+
+msgid "Delete"
+msgstr "Удалить"
+
+msgid "Display Mode"
+msgstr "Режим отображения"
+
+msgid "Display count as fraction relative to total posts (e.g.: 3/5 instead of just 3)"
+msgstr "Показать счетчик как дробь относительно общего числа записей (напр.: 3/5 вместо просто 3)"
+
+msgid "Display percentage (2 decimals) relative to total posts next to count"
+msgstr "Показать процент (2 знака) относительно общего числа записей рядом со счетчиком"
+
+msgid "Donate 1€"
+msgstr "Пожертвовать 1€"
+
+msgid "Donate 3€"
+msgstr "Пожертвовать 3€"
+
+msgid "Donate 5€"
+msgstr "Пожертвовать 5€"
+
+msgid "Donut Chart"
+msgstr "Кольцевая диаграмма"
+
+msgid "Dotted"
+msgstr "Точечная"
+
+msgid "Double"
+msgstr "Двойная"
+
+msgid "Download a JSON file containing all your plugin settings. This includes general settings, labels, default labels, permissions, content types, and language preferences."
+msgstr "Загрузите файл JSON, содержащий все настройки плагина. Включает общие настройки, метки, метки по умолчанию, разрешения, типы контента и языковые предпочтения."
+
+msgid "Drag to reorder"
+msgstr "Перетащите для изменения порядка"
+
+msgid "Duration (ms)"
+msgstr "Продолжительность (мс)"
+
+msgid "Easy Labels"
+msgstr "Easy Labels"
+
+msgid "Easy Labels uses SortableJS for drag & drop functionality. Keep it updated to ensure optimal performance, security, and compatibility."
+msgstr "Easy Labels использует SortableJS для функциональности перетаскивания. Обновляйте её для обеспечения оптимальной производительности, безопасности и совместимости."
+
+msgid "Edit"
+msgstr "Редактировать"
+
+msgid "Enable \"All\" Label"
+msgstr "Включить метку «Все»"
+
+msgid "Enable \"No Label\" Label"
+msgstr "Включить метку «Без метки»"
+
+msgid "Enable or disable the Notes column display for quick notes on content."
+msgstr "Включить или отключить отображение колонки заметок для быстрых заметок о контенте."
+
+msgid "Enabled Content Types"
+msgstr "Включенные типы контента"
+
+msgid "Enabled content types"
+msgstr "Включенные типы контента"
+
+msgid "Enter label name..."
+msgstr "Введите название метки..."
+
+msgid "Enter the name for the \"All\" label"
+msgstr "Введите название для метки «Все»"
+
+msgid "Enter the name for the \"No Label\" label"
+msgstr "Введите название для метки «Без метки»"
+
+msgid "Enter widget title..."
+msgstr "Введите название виджета..."
+
+msgid "Error adding label"
+msgstr "Ошибка при добавлении метки"
+
+msgid "Error occurred"
+msgstr "Произошла ошибка"
+
+msgid "Error processing response"
+msgstr "Ошибка обработки ответа"
+
+msgid "Esiste già un'etichetta con questo nome"
+msgstr "Метка с таким названием уже существует"
+
+msgid "Etichetta creata con successo"
+msgstr "Метка успешно создана"
+
+msgid "Every label must have a name"
+msgstr "У каждой метки должно быть название"
+
+msgid "Export Settings"
+msgstr "Экспорт настроек"
+
+msgid "Export and import your settings"
+msgstr "Экспорт и импорт настроек"
+
+msgid "Export failed. Please try again."
+msgstr "Экспорт не удался. Пожалуйста, попробуйте еще раз."
+
+msgid "Exporting..."
+msgstr "Экспорт..."
+
+msgid "Failed to create label"
+msgstr "Ошибка создания метки"
+
+msgid "Failed to download Sortable.js. Please check your internet connection or server permissions."
+msgstr "Не удалось загрузить Sortable.js. Проверьте подключение к Интернету или разрешения сервера."
+
+msgid "File name format: easy-labels-backup-YYYY-MM-DD.json"
+msgstr "Формат имени файла: easy-labels-backup-ГГГГ-ММ-ДД.json"
+
+msgid "Filter by label"
+msgstr "Фильтр по метке"
+
+msgid "Filter order saved"
+msgstr "Порядок фильтров сохранен"
+
+msgid "General"
+msgstr "Общие"
+
+msgid "General Settings"
+msgstr "Общие настройки"
+
+msgid "General display settings"
+msgstr "Общие настройки отображения"
+
+msgid "Help us continue developing Easy Labels"
+msgstr "Помогите нам продолжать разработку Easy Labels"
+
+msgid "Help us keep Easy Labels free and growing"
+msgstr "Помогите нам сохранить Easy Labels бесплатным и растущим"
+
+msgid "Hide Notes column"
+msgstr "Скрыть колонку заметок"
+
+msgid "Horizontal"
+msgstr "Горизонтальный"
+
+msgid "How does it work?"
+msgstr "Как это работает?"
+
+msgid "Identification key"
+msgstr "Идентификационный ключ"
+
+msgid "If no type is selected, the label is visible on every enabled content type."
+msgstr "Если тип не выбран, метка отображается для всех включённых типов содержимого."
+
+msgid "If no type is selected, the label will be visible on all enabled content types."
+msgstr "Если тип не выбран, метка будет видна на всех включенных типах контента."
+
+msgid "Il nome dell'etichetta è obbligatorio"
+msgstr "Название метки обязательно"
+
+msgid "Import Settings"
+msgstr "Импорт настроек"
+
+msgid "Import failed. Please check the file format."
+msgstr "Импорт не удался. Пожалуйста, проверьте формат файла."
+
+msgid "Import failed. Please try again."
+msgstr "Импорт не удался. Пожалуйста, попробуйте еще раз."
+
+msgid "Importing will replace all current settings. This action cannot be undone. Consider exporting your current settings first."
+msgstr "Импорт заменит все текущие настройки. Это действие не может быть отменено. Рассмотрите возможность экспорта текущих настроек сначала."
+
+msgid "Importing..."
+msgstr "Импорт..."
+
+msgid "In dedicated column"
+msgstr "В отдельной колонке"
+
+msgid "Inline display style"
+msgstr "Стиль встроенного отображения"
+
+msgid "Insufficient permissions"
+msgstr "Недостаточно разрешений"
+
+msgid "Internal Notes"
+msgstr "Внутренние заметки"
+
+msgid "Invalid JSON file. Please select a valid backup file."
+msgstr "Недопустимый файл JSON. Пожалуйста, выберите допустимый файл резервной копии."
+
+msgid "Invalid JSON format"
+msgstr "Недопустимый формат JSON"
+
+msgid "Invalid content item."
+msgstr "Недопустимый элемент содержимого."
+
+msgid "Invalid dashboard widget configuration"
+msgstr "Недопустимая конфигурация виджета консоли"
+
+msgid "Invalid dashboard widget entry"
+msgstr "Недопустимая запись виджета консоли"
+
+msgid "Invalid dashboard widgets collection"
+msgstr "Недопустимый набор виджетов консоли"
+
+msgid "Invalid default label settings"
+msgstr "Недопустимые настройки меток по умолчанию"
+
+msgid "Invalid filter order entry"
+msgstr "Недопустимая запись порядка фильтров"
+
+msgid "Invalid filter order settings"
+msgstr "Недопустимые настройки порядка фильтров"
+
+msgid "Invalid label ID"
+msgstr "Недопустимый идентификатор метки"
+
+msgid "Invalid label color"
+msgstr "Недопустимый цвет метки"
+
+msgid "Invalid label entry"
+msgstr "Недопустимая запись метки"
+
+msgid "Invalid label post types"
+msgstr "Недопустимые типы записей для метки"
+
+msgid "Invalid label."
+msgstr "Недопустимая метка."
+
+msgid "Invalid labels collection"
+msgstr "Недопустимый набор меток"
+
+msgid "Invalid or unavailable content type"
+msgstr "Недопустимый или недоступный тип содержимого"
+
+msgid "Invalid role settings"
+msgstr "Недопустимые настройки ролей"
+
+msgid "Invalid taxonomy label configuration"
+msgstr "Недопустимая конфигурация метки таксономии"
+
+msgid "Invalid taxonomy label entry"
+msgstr "Недопустимая запись метки таксономии"
+
+msgid "Invalid taxonomy labels collection"
+msgstr "Недопустимый набор меток таксономии"
+
+msgid "Invalid taxonomy term"
+msgstr "Недопустимый термин таксономии"
+
+msgid "Label"
+msgstr "Метка"
+
+msgid "Label Color"
+msgstr "Цвет метки"
+
+msgid "Label Management"
+msgstr "Управление метками"
+
+msgid "Label Name"
+msgstr "Название метки"
+
+msgid "Label added successfully"
+msgstr "Метка успешно добавлена"
+
+msgid "Label alternates between two colors"
+msgstr "Метка попеременно отображается двумя цветами"
+
+msgid "Label color"
+msgstr "Цвет метки"
+
+msgid "Label color is required"
+msgstr "Необходимо указать цвет метки"
+
+msgid "Label created successfully!"
+msgstr "Метка успешно создана!"
+
+msgid "Label display mode"
+msgstr "Режим отображения меток"
+
+msgid "Label key"
+msgstr "Ключ метки"
+
+msgid "Label maintenance is already running. Please retry shortly."
+msgstr "Обслуживание меток уже выполняется. Повторите попытку чуть позже."
+
+msgid "Label name"
+msgstr "Название метки"
+
+msgid "Label name is required"
+msgstr "Название метки обязательно"
+
+msgid "Label name is too long"
+msgstr "Название метки слишком длинное"
+
+msgid "Label order updated"
+msgstr "Порядок меток обновлен"
+
+msgid "Label removed successfully"
+msgstr "Метка успешно удалена"
+
+msgid "Label updated successfully"
+msgstr "Метка успешно обновлена"
+
+msgid "Labels"
+msgstr "Метки"
+
+msgid "Labels Order"
+msgstr "Порядок меток"
+
+msgid "Labels and Internal Notes"
+msgstr "Метки и внутренние заметки"
+
+msgid "Labels and notes you created will remain unchanged"
+msgstr "Созданные вами метки и заметки останутся без изменений"
+
+msgid "Labels to Include"
+msgstr "Метки для включения"
+
+msgid "Language"
+msgstr "Язык"
+
+msgid "Language Settings"
+msgstr "Настройки языка"
+
+msgid "Language preferences"
+msgstr "Языковые предпочтения"
+
+msgid "Large Coffee"
+msgstr "Большой кофе"
+
+#, php-format
+msgid "Library installed - Last updated: %s"
+msgstr "Библиотека установлена - Последнее обновление: %s"
+
+msgid "Link labels to categories and tags"
+msgstr "Связать метки с категориями и тегами"
+
+msgid "List View"
+msgstr "Вид списка"
+
+msgid "Loading..."
+msgstr "Загрузка..."
+
+msgid "Manage the default labels (\"All\" and \"No Label\") that appear in the label filters."
+msgstr "Управление метками по умолчанию («Все» и «Без метки»), которые появляются в фильтрах меток."
+
+msgid "Manage third-party libraries and check system information for Easy Labels plugin."
+msgstr "Управляйте сторонними библиотеками и проверяйте системную информацию для плагина Easy Labels."
+
+msgid "Maximum number of labels reached"
+msgstr "Достигнуто максимальное количество меток"
+
+msgid "Medium Coffee"
+msgstr "Средний кофе"
+
+msgid "Menu Access"
+msgstr "Доступ к меню"
+
+msgid "Most Popular"
+msgstr "Самый популярный"
+
+msgid "Multi"
+msgstr "Мульти"
+
+msgid "Nessuna etichetta disponibile per questo tipo di contenuto"
+msgstr "Нет доступных меток для этого типа контента"
+
+msgid "New Label"
+msgstr "Новая метка"
+
+msgid "New Widget"
+msgstr "Новый виджет"
+
+msgid "Next to title (inline)"
+msgstr "Рядом с заголовком (встроенный)"
+
+msgid "No Border"
+msgstr "Без рамки"
+
+msgid "No Label"
+msgstr "Без метки"
+
+msgid "No data available"
+msgstr "Нет доступных данных"
+
+msgid "No description available"
+msgstr "Описание отсутствует"
+
+msgid "No items found"
+msgstr "Элементы не найдены"
+
+msgid "No items selected"
+msgstr "Не выбраны элементы"
+
+msgid "No labels available"
+msgstr "Нет доступных меток"
+
+msgid "No labels available for this content type"
+msgstr "Для этого типа содержимого нет доступных меток"
+
+msgid "No settings provided"
+msgstr "Настройки не предоставлены"
+
+msgid "No widgets created yet"
+msgstr "Виджеты еще не созданы"
+
+msgid "Non hai i permessi per creare etichette"
+msgstr "У вас нет разрешения на создание меток"
+
+msgid "None"
+msgstr "Нет"
+
+msgid "None (same color as label)"
+msgstr "Нет (того же цвета, что и метка)"
+
+msgid "Normalized settings are too large"
+msgstr "Нормализованные настройки слишком велики"
+
+msgid "Note cleared"
+msgstr "Заметка очищена"
+
+msgid "Note saved"
+msgstr "Заметка сохранена"
+
+msgid "Note:"
+msgstr "Примечание:"
+
+msgid "Notes"
+msgstr "Заметки"
+
+msgid "Notes Column"
+msgstr "Колонка заметок"
+
+msgid "Notes Management"
+msgstr "Управление заметками"
+
+msgid "Numeric"
+msgstr "Числовой"
+
+msgid "Orientation"
+msgstr "Ориентация"
+
+msgid "PHP Version"
+msgstr "Версия PHP"
+
+msgid "Percentage"
+msgstr "Процент"
+
+msgid "Permissions"
+msgstr "Роли и разрешения"
+
+msgid "Pie Chart"
+msgstr "Круговая диаграмма"
+
+msgid "Please select a file first."
+msgstr "Сначала выберите файл."
+
+msgid "Please wait..."
+msgstr "Пожалуйста, подождите..."
+
+msgid "Plugin Information"
+msgstr "Информация о плагине"
+
+msgid "Plugin Path"
+msgstr "Путь к плагину"
+
+msgid "Plugin Version"
+msgstr "Версия плагина"
+
+msgid "Quick filter"
+msgstr "Быстрый фильтр"
+
+msgid "Radius"
+msgstr "Радиус"
+
+msgid "Reduced - Only colored dot with tooltip"
+msgstr "Сокращенный - только цветная точка с подсказкой"
+
+msgid "Remove"
+msgstr "Удалить"
+
+msgid "Remove Label"
+msgstr "Удалить метку"
+
+msgid "Remove Widget"
+msgstr "Удалить виджет"
+
+msgid "Remove label"
+msgstr "Удалить метку"
+
+msgid "Reset"
+msgstr "Сбросить"
+
+msgid "Reset to default"
+msgstr "Восстановить значение по умолчанию"
+
+msgid "Roles and Permissions Management"
+msgstr "Управление ролями и разрешениями"
+
+msgid "Save"
+msgstr "Сохранить"
+
+msgid "Save Settings"
+msgstr "Сохранить настройки"
+
+msgid "Save note"
+msgstr "Сохранить заметку"
+
+msgid "Save settings"
+msgstr "Сохранить настройки"
+
+msgid "Search labels..."
+msgstr "Поиск меток..."
+
+msgid "Search term..."
+msgstr "Поиск термина..."
+
+msgid "Second background color"
+msgstr "Второй цвет фона"
+
+msgid "Second border color"
+msgstr "Второй цвет рамки"
+
+msgid "Second text color"
+msgstr "Второй цвет текста"
+
+msgid "Select"
+msgstr "Выбрать"
+
+msgid "Select a label before continuing"
+msgstr "Выберите метку, прежде чем продолжить"
+
+msgid "Select at least one element before continuing"
+msgstr "Выберите хотя бы один элемент, прежде чем продолжить"
+
+msgid "Select at least one item"
+msgstr "Выберите хотя бы один элемент"
+
+msgid "Select content interface language"
+msgstr "Выберите язык интерфейса содержимого"
+
+msgid "Select content type"
+msgstr "Выберите тип контента"
+
+msgid "Select content types on which you want to enable labels and notes features. Custom columns and meta boxes will appear only for selected types."
+msgstr "Выберите типы контента, для которых вы хотите включить функции меток и заметок. Пользовательские колонки и мета-боксы будут отображаться только для выбранных типов."
+
+msgid "Select interface language"
+msgstr "Выберите язык интерфейса"
+
+msgid "Select label"
+msgstr "Выбрать метку"
+
+msgid "Select labels"
+msgstr "Выбрать метки"
+
+msgid "Select taxonomy"
+msgstr "Выберите таксономию"
+
+msgid "Select term"
+msgstr "Выберите термин"
+
+msgid "Select which labels to include in this widget. Check \"All labels\" to include all available labels."
+msgstr "Выберите, какие метки включить в этот виджет. Отметьте \"Все метки\", чтобы включить все доступные метки."
+
+msgid "Selected language will be applied to all plugin interfaces"
+msgstr "Выбранный язык будет применен ко всем интерфейсам плагина"
+
+msgid "Selected language will be applied to the operational interface (labels, filters, modals, widgets)"
+msgstr "Выбранный язык будет применён к рабочему интерфейсу (меткам, фильтрам, модальным окнам и виджетам)"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "Settings could not be saved."
+msgstr "Не удалось сохранить настройки."
+
+msgid "Settings exported successfully!"
+msgstr "Настройки успешно экспортированы!"
+
+msgid "Settings file is too large"
+msgstr "Файл настроек слишком велик"
+
+msgid "Settings imported successfully"
+msgstr "Настройки успешно импортированы"
+
+msgid "Settings imported successfully! Reloading page..."
+msgstr "Настройки успешно импортированы! Перезагрузка страницы..."
+
+msgid "Settings saved successfully"
+msgstr "Настройки успешно сохранены!"
+
+msgid "Settings storage limit reached"
+msgstr "Достигнут предел объёма хранилища настроек"
+
+msgid "Show Notes column"
+msgstr "Показать колонку заметок"
+
+msgid "Show Notes column in content list"
+msgstr "Показать колонку заметок в списке контента"
+
+msgid "Show all"
+msgstr "Показать все"
+
+msgid "Show dashed border"
+msgstr "Показывать пунктирную рамку"
+
+msgid "Show fraction format (e.g.: 3/5)"
+msgstr "Показать формат дроби (напр.: 3/5)"
+
+msgid "Show percentage in filters"
+msgstr "Показать процент в фильтрах"
+
+msgid "Small Coffee"
+msgstr "Маленький кофе"
+
+msgid "Solid"
+msgstr "Сплошная"
+
+msgid "Sortable.js updated successfully to the latest version"
+msgstr "Sortable.js успешно обновлен до последней версии"
+
+msgid "SortableJS Library"
+msgstr "Библиотека SortableJS"
+
+msgid "Special filter to show all content"
+msgstr "Специальный фильтр для показа всего содержимого"
+
+msgid "Special filter to show content without labels"
+msgstr "Специальный фильтр для показа содержимого без меток"
+
+msgid "Statistics Cards"
+msgstr "Карточки статистики"
+
+msgid "Support Us"
+msgstr "Поддержите нас"
+
+msgid "Support our work with a medium coffee and help us maintain the plugin"
+msgstr "Поддержите нашу работу средним кофе и помогите нам поддерживать плагин"
+
+msgid "System"
+msgstr "Система"
+
+msgid "System Information"
+msgstr "Системная информация"
+
+msgid "System Information & Updates"
+msgstr "Системная информация и обновления"
+
+msgid "Taxonomy Label Management"
+msgstr "Управление метками таксономии"
+
+msgid "Taxonomy Labels"
+msgstr "Метки таксономии"
+
+msgid "Taxonomy Term"
+msgstr "Термин таксономии"
+
+msgid "Taxonomy Type"
+msgstr "Тип таксономии"
+
+msgid "Taxonomy label references an invalid term"
+msgstr "Метка таксономии ссылается на недопустимый термин"
+
+msgid "Text color"
+msgstr "Цвет текста"
+
+msgid "Thank you for using Easy Labels!"
+msgstr "Спасибо за использование Easy Labels!"
+
+msgid "The identifier is generated automatically from the name."
+msgstr "Идентификатор создаётся автоматически на основе названия."
+
+msgid "The label editor could not be opened. Reload the page and try again."
+msgstr "Не удалось открыть редактор меток. Перезагрузите страницу и повторите попытку."
+
+msgid "The label will be created and configured only for the current content type."
+msgstr "Метка будет создана и настроена только для текущего типа контента."
+
+msgid "The plugin could not be loaded because the following files are missing. Please re-upload the complete plugin package."
+msgstr "Не удалось загрузить плагин, поскольку отсутствуют необходимые файлы. Повторно загрузите полный пакет плагина."
+
+msgid "The selected label could not be applied."
+msgstr "Не удалось применить выбранную метку."
+
+msgid "The settings page always follows the WordPress site language"
+msgstr "Страница настроек всегда использует язык сайта WordPress"
+
+msgid "The update process downloads the latest stable version from jsDelivr CDN. The library will be automatically updated during plugin activation. You can manually update it at any time using the button above."
+msgstr "Процесс обновления загружает последнюю стабильную версию с jsDelivr CDN. Библиотека будет автоматически обновлена при активации плагина. Вы можете обновить её вручную в любое время, используя кнопку выше."
+
+msgid "Third-Party Libraries"
+msgstr "Сторонние библиотеки"
+
+msgid "This action cannot be undone"
+msgstr "Это действие нельзя отменить"
+
+msgid "This content item is being updated. Please retry."
+msgstr "Этот элемент содержимого сейчас обновляется. Повторите попытку."
+
+msgid "This setting is independent of WordPress language"
+msgstr "Эта настройка не зависит от языка WordPress"
+
+msgid "This will overwrite all current settings. Are you sure you want to continue?"
+msgstr "Это перезапишет все текущие настройки. Вы уверены, что хотите продолжить?"
+
+msgid "Toggle"
+msgstr "Переключить"
+
+msgid "Too many dashboard widgets in backup"
+msgstr "В резервной копии слишком много виджетов консоли"
+
+msgid "Too many filter order entries in backup"
+msgstr "В резервной копии слишком много записей порядка фильтров"
+
+msgid "Too many labels in backup"
+msgstr "В резервной копии слишком много меток"
+
+msgid "Too many labels supplied"
+msgstr "Передано слишком много меток"
+
+msgid "Too many taxonomy labels in backup"
+msgstr "В резервной копии слишком много меток таксономии"
+
+msgid "Total"
+msgstr "Всего"
+
+msgid "Update function not available"
+msgstr "Функция обновления недоступна"
+
+msgid "Update to Latest Version"
+msgstr "Обновить до последней версии"
+
+msgid "Upload a previously exported JSON file to restore settings. This will overwrite all current settings. Content types that don't exist on this site will be skipped automatically."
+msgstr "Загрузите ранее экспортированный файл JSON для восстановления настроек. Это перезапишет все текущие настройки. Типы контента, которые не существуют на этом сайте, будут автоматически пропущены."
+
+msgid "Used internally to identify the label"
+msgstr "Используется внутренне для идентификации метки"
+
+msgid "User roles and permissions"
+msgstr "Роли пользователей и разрешения"
+
+msgid "Validation error"
+msgstr "Ошибка проверки"
+
+msgid "Vertical"
+msgstr "Вертикальный"
+
+msgid "Visible on:"
+msgstr "Видна на:"
+
+msgid "Visualization Type"
+msgstr "Тип визуализации"
+
+msgid "Warning:"
+msgstr "Внимание:"
+
+msgid "We are independent developers who believe in open source and create free tools for the WordPress community. Your support helps us dedicate time to improving Easy Labels with new features, bug fixes, and support. Every contribution, no matter how small, makes a difference!"
+msgstr "Мы независимые разработчики, которые верят в открытый исходный код и создают бесплатные инструменты для сообщества WordPress. Ваша поддержка помогает нам посвятить время улучшению Easy Labels новыми функциями, исправлениями ошибок и поддержкой. Каждый вклад, каким бы маленьким он ни был, имеет значение!"
+
+msgid "What will be exported:"
+msgstr "Что будет экспортировано:"
+
+msgid "Who can view and access the plugin configuration menu"
+msgstr "Кто может просматривать и получать доступ к меню конфигурации плагина"
+
+msgid "Who can view and edit internal notes on content"
+msgstr "Кто может просматривать и редактировать внутренние заметки о контенте"
+
+msgid "Who can view and edit labels on content"
+msgstr "Кто может просматривать и редактировать метки контента"
+
+msgid "Widget Title"
+msgstr "Название виджета"
+
+msgid "Widget configuration error"
+msgstr "Ошибка конфигурации виджета"
+
+msgid "Widget title is required"
+msgstr "Необходимо указать заголовок виджета"
+
+msgid "Widgets"
+msgstr "Виджеты"
+
+msgid "WordPress Version"
+msgstr "Версия WordPress"
+
+msgid "Write your internal notes here..."
+msgstr "Напишите свои внутренние заметки здесь..."
+
+msgid "You cannot assign terms in this taxonomy"
+msgstr "Вы не можете назначать термины в этой таксономии"
+
+msgid "You cannot assign this taxonomy term."
+msgstr "Вы не можете назначить этот термин таксономии."
+
+msgid "You do not have permission"
+msgstr "У вас нет разрешения"
+
+msgid "You do not have permission to view labels and notes"
+msgstr "У вас нет разрешения на просмотр меток и заметок"
+
+msgid "Your donations allow us to continue developing and maintaining this plugin for free. We appreciate every contribution from our community."
+msgstr "Ваши пожертвования позволяют нам и дальше бесплатно разрабатывать и поддерживать этот плагин. Мы ценим каждый вклад нашего сообщества."
+
+msgid "Your support means the world to us and helps keep this plugin free for everyone."
+msgstr "Ваша поддержка очень много значит для нас и помогает сохранить этот плагин бесплатным для всех."
+
+msgid "e.g. All, Everything, View All"
+msgstr "например: Все, Всё, Показать всё"
+
+msgid "e.g. In Progress"
+msgstr "например, В работе"
+
+msgid "e.g. No Label, Unlabeled, Without Labels"
+msgstr "например: Без метки, Непомеченные, Без меток"
+
+msgid "items updated"
+msgstr "элементы обновлены"
+
+msgid "⚠ Library not found - Click update to download"
+msgstr "⚠ Библиотека не найдена - Нажмите обновить для загрузки"
+
+msgid "✕"
+msgstr "✕"
+
+msgid "💡 Click on the + to add labels or type to search..."
+msgstr "💡 Нажмите на +, чтобы добавить метки, или введите для поиска..."
+
+msgid "💡 These notes are visible only in the backend and help you organize your work."
+msgstr "💡 Эти заметки видны только в бэкенде и помогают вам организовать вашу работу."
+
+#, php-format
+msgid "%d label applied."
+msgid_plural "%d labels applied."
+msgstr[0] "%d метка применена."
+msgstr[1] "%d метки применены."
+msgstr[2] "%d меток применено."
+
+#, php-format
+msgid "%d post updated with the label"
+msgid_plural "%d posts updated with the label"
+msgstr[0] "%d запись обновлена с этой меткой"
+msgstr[1] "%d записи обновлены с этой меткой"
+msgstr[2] "%d записей обновлено с этой меткой"
+

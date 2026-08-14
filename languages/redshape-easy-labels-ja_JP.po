@@ -1,0 +1,1175 @@
+# REDSHAPE Easy Labels - ja_JP translation
+# This file is distributed under the same license as the plugin.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: REDSHAPE Easy Labels\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/redshape-easy-labels/\n"
+"PO-Revision-Date: 2026-08-14 00:00+0000\n"
+"Last-Translator: REDSHAPE Translation Team\n"
+"Language: ja_JP\n"
+"Language-Team: Japanese\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: redshape-easy-labels\n"
+"X-Generator: Easy Labels build-time catalog generator\n"
+
+msgid "+ Create New Label"
+msgstr "+ 新しいラベルを作成"
+
+msgid "A label with this name already exists"
+msgstr "この名前のラベルはすでに存在します"
+
+msgid "Access denied"
+msgstr "アクセスが拒否されました"
+
+msgid "Active"
+msgstr "アクティブ"
+
+msgid "Add New Label"
+msgstr "新しいラベルを追加"
+
+msgid "Add New Taxonomy Label"
+msgstr "新しいタクソノミーラベルを追加"
+
+msgid "Add New Widget"
+msgstr "新しいウィジェットを追加"
+
+msgid "Add a dashed border style to visually distinguish this label"
+msgstr "このラベルを視覚的に区別するため、破線の枠線を追加します"
+
+msgid "Add label"
+msgstr "ラベルを追加"
+
+msgid "Add new label"
+msgstr "新しいラベルを追加"
+
+msgid "Add note"
+msgstr "メモを追加"
+
+msgid "Add unlimited labels to organize your content. Each label has a unique name, color, and can be customized for specific content types. Use drag and drop to reorder labels."
+msgstr "コンテンツを整理するために無制限のラベルを追加できます。各ラベルには固有の名前と色があり、特定のコンテンツタイプ用にカスタマイズできます。ドラッグアンドドロップでラベルを並べ替えます。"
+
+msgid "Add widgets to your WordPress dashboard to view label statistics and insights at a glance."
+msgstr "WordPressダッシュボードにウィジェットを追加して、ラベルの統計と洞察を一目で確認できます。"
+
+msgid "Administrator:"
+msgstr "管理者："
+
+msgid "All"
+msgstr "すべて"
+
+msgid "All labels"
+msgstr "すべてのラベル"
+
+msgid "All labels are already assigned"
+msgstr "すべてのラベルはすでに割り当てられています"
+
+msgid "Always has full access"
+msgstr "常に完全アクセス権を持ちます"
+
+msgid "Apply"
+msgstr "適用"
+
+msgid "Apply label"
+msgstr "ラベルを適用"
+
+msgid "Apply label to selected"
+msgstr "選択項目にラベルを適用"
+
+msgid "Are you sure you want to clear this note?"
+msgstr "このメモをクリアしてもよろしいですか？"
+
+msgid "Are you sure you want to remove this label from settings? This action cannot be undone."
+msgstr "設定からこのラベルを削除してもよろしいですか？この操作は元に戻せません。"
+
+msgid "Are you sure you want to remove this label?"
+msgstr "このラベルを削除してもよろしいですか？"
+
+msgid "Are you sure you want to remove this widget?"
+msgstr "このウィジェットを削除してもよろしいですか？"
+
+msgid "Are you sure you want to reset the default values for this label?"
+msgstr "このラベルのデフォルト値をリセットしてもよろしいですか？"
+
+msgid "Are you sure?"
+msgstr "よろしいですか？"
+
+msgid "Associate labels with specific WordPress categories and tags. When a post belongs to a linked taxonomy term, the corresponding label is automatically applied, letting you manage content organization through your existing taxonomy structure."
+msgstr "ラベルを特定の WordPress カテゴリーとタグに関連付けます。投稿が関連するタクソノミータームに属する場合、対応するラベルが自動的に適用されます。"
+
+msgid "Backup & Restore"
+msgstr "バックアップと復元"
+
+msgid "Backup & Restore Settings"
+msgstr "バックアップと復元の設定"
+
+msgid "Bar Chart"
+msgstr "棒グラフ"
+
+msgid "Become a super supporter with a large coffee and fuel major improvements"
+msgstr "大きなコーヒーでスーパーサポーターになり、大きな改善を後押ししてください"
+
+msgid "Blinking effect"
+msgstr "点滅効果"
+
+msgid "Border Color"
+msgstr "枠線の色"
+
+msgid "Border Style"
+msgstr "枠線スタイル"
+
+msgid "Border radius (px)"
+msgstr "角丸の半径（px）"
+
+msgid "Both"
+msgstr "両方"
+
+msgid "Both modes"
+msgstr "両方のモード"
+
+msgid "Buy us a small coffee to keep us energized while coding new features"
+msgstr "新機能をコーディング中に活力を保つために、小さなコーヒーをおごってください"
+
+msgid "Cancel"
+msgstr "キャンセル"
+
+msgid "Change language anytime without losing your data"
+msgstr "データを失うことなくいつでも言語を変更できます"
+
+msgid "Check for updates"
+msgstr "アップデートを確認"
+
+msgid "Check system information for Easy Labels plugin."
+msgstr "Easy Labels プラグインのシステム情報を確認します。"
+
+msgid "Choose File"
+msgstr "ファイルを選択"
+
+msgid "Choose how to display labels in dedicated column."
+msgstr "専用列でのラベル表示方法を選択してください。"
+
+msgid "Choose how to display labels in posts/pages list."
+msgstr "投稿/ページリストでのラベル表示方法を選択してください。"
+
+msgid "Choose how to display labels next to title."
+msgstr "タイトルの横でのラベル表示方法を選択してください。"
+
+msgid "Choose the language for the operational interface: content labels, filter bar, notes, modals and dashboard widgets. The settings page always follows the WordPress site language."
+msgstr "コンテンツラベル、フィルターバー、メモ、モーダル、ダッシュボードウィジェットなど、操作画面で使用する言語を選択します。設定ページでは常に WordPress サイトの言語が使用されます。"
+
+msgid "Choose the language to display all labels, buttons and plugin messages. This setting is independent of WordPress language."
+msgstr "すべてのラベル、ボタン、プラグインメッセージを表示する言語を選択してください。この設定はWordPress言語とは独立しています。"
+
+msgid "Choose the language used throughout the Easy Labels administration interface, including settings, labels, filters, notes, modals and dashboard widgets."
+msgstr "設定、ラベル、フィルター、メモ、モーダル、ダッシュボードウィジェットを含む Easy Labels 管理画面全体で使用する言語を選択します。"
+
+msgid "Choose where to use Easy Labels"
+msgstr "Easy Labelsを使用する場所を選択"
+
+msgid "Clear"
+msgstr "クリア"
+
+msgid "Clear Note"
+msgstr "メモをクリア"
+
+msgid "Clear note"
+msgstr "メモをクリア"
+
+msgid "Click to remove"
+msgstr "クリックして削除"
+
+msgid "Clone Widget"
+msgstr "ウィジェットをコピー"
+
+msgid "Clone label"
+msgstr "ラベルをコピー"
+
+msgid "Close"
+msgstr "閉じる"
+
+msgid "Color"
+msgstr "色"
+
+msgid "Column display style"
+msgstr "列表示スタイル"
+
+msgid "Complete - Show label name"
+msgstr "完全 - ラベル名を表示"
+
+msgid "Configure display options for labels and notes in your content lists. Choose between inline display, dedicated columns, or both modes to match your workflow."
+msgstr "コンテンツリストでのラベルとメモの表示オプションを設定します。ワークフローに合わせて、インライン表示、専用列、または両方のモードを選択してください。"
+
+msgid "Configure system labels"
+msgstr "システムラベルの設定"
+
+msgid "Content Labels"
+msgstr "コンテンツラベル"
+
+msgid "Content Type"
+msgstr "コンテンツタイプ"
+
+msgid "Content Types"
+msgstr "コンテンツタイプ"
+
+msgid "Content type is required"
+msgstr "コンテンツタイプは必須です"
+
+msgid "Content type is required for each widget"
+msgstr "各ウィジェットにコンテンツタイプが必要です"
+
+msgid "Control who can access features"
+msgstr "機能へのアクセスを制御"
+
+msgid "Could not assign the new label."
+msgstr "新しいラベルを割り当てられませんでした。"
+
+msgid "Could not create label"
+msgstr "ラベルを作成できませんでした"
+
+msgid "Could not prepare a recoverable label update."
+msgstr "復元可能なラベル更新を準備できませんでした。"
+
+msgid "Could not prepare label storage."
+msgstr "ラベルの保存領域を準備できませんでした。"
+
+msgid "Could not preserve an obsolete label assignment."
+msgstr "廃止されたラベルの割り当てを保持できませんでした。"
+
+msgid "Could not recover an interrupted label update."
+msgstr "中断されたラベル更新を復元できませんでした。"
+
+msgid "Could not remove the deleted term mapping."
+msgstr "削除されたタームの対応付けを解除できませんでした。"
+
+msgid "Could not roll back the new label."
+msgstr "新しいラベルをロールバックできませんでした。"
+
+msgid "Could not save filter order."
+msgstr "フィルターの順序を保存できませんでした。"
+
+msgid "Could not save imported settings"
+msgstr "インポートした設定を保存できませんでした"
+
+msgid "Could not save note."
+msgstr "メモを保存できませんでした。"
+
+msgid "Could not save settings."
+msgstr "設定を保存できませんでした。"
+
+msgid "Could not synchronize taxonomy labels."
+msgstr "タクソノミーラベルを同期できませんでした。"
+
+msgid "Could not update labels."
+msgstr "ラベルを更新できませんでした。"
+
+msgid "Could not update taxonomy terms."
+msgstr "タクソノミータームを更新できませんでした。"
+
+msgid "Count"
+msgstr "件数"
+
+msgid "Create Label"
+msgstr "ラベルを作成"
+
+msgid "Create New Label"
+msgstr "新しいラベルを作成"
+
+msgid "Create a complete backup of all plugin settings including labels, permissions, and preferences. Import settings to restore or transfer configurations between sites. Note: This does not include label assignments to content."
+msgstr "ラベル、権限、設定を含むすべてのプラグイン設定の完全なバックアップを作成します。設定をインポートして、サイト間で構成を復元または転送します。注意：これにはコンテンツへのラベル割り当ては含まれません。"
+
+msgid "Create and Assign"
+msgstr "作成して割り当てる"
+
+msgid "Create and manage custom labels"
+msgstr "カスタムラベルの作成と管理"
+
+msgid "Create custom dashboard widgets"
+msgstr "カスタムダッシュボードウィジェットを作成"
+
+msgid "Create custom widgets for the WordPress dashboard to visualize your labeled content with charts and statistics. Monitor your content organization at a glance with beautiful visualizations."
+msgstr "WordPressダッシュボード用のカスタムウィジェットを作成して、ラベル付けされたコンテンツをグラフや統計で視覚化します。美しい視覚化でコンテンツの整理状況を一目で監視できます。"
+
+msgid "Create your first dashboard widget to see real-time statistics about your labels!"
+msgstr "最初のダッシュボードウィジェットを作成して、ラベルのリアルタイム統計を確認してください！"
+
+msgid "Create your first dashboard widget to start monitoring your labeled content."
+msgstr "最初のダッシュボードウィジェットを作成して、ラベル付けされたコンテンツの監視を開始します。"
+
+msgid "Creating label..."
+msgstr "ラベルを作成中..."
+
+msgid "Critical error. Reload the page."
+msgstr "重大なエラー。ページを再読み込みしてください。"
+
+msgid "Current Status"
+msgstr "現在の状態"
+
+msgid "Custom labels (names, colors, borders)"
+msgstr "カスタムラベル（名前、色、枠線）"
+
+msgid "Customize how labels appear"
+msgstr "ラベルの表示方法をカスタマイズ"
+
+msgid "Customize the \"All\" and \"No Label\" default filters that appear in your content lists. Enable or disable them, change names, colors, and border styles to match your design."
+msgstr "コンテンツリストに表示される「すべて」と「ラベルなし」のデフォルトフィルターをカスタマイズします。有効化または無効化し、デザインに合わせて名前、色、枠線スタイルを変更します。"
+
+msgid "Dashboard Widgets"
+msgstr "ダッシュボードウィジェット"
+
+msgid "Dashed"
+msgstr "破線"
+
+msgid "Default Labels"
+msgstr "デフォルトラベル"
+
+msgid "Default Labels Management"
+msgstr "デフォルトラベル管理"
+
+msgid "Default labels configuration"
+msgstr "デフォルトラベルの設定"
+
+msgid "Define which user roles can access the plugin menu, assign labels to content, and view or edit internal notes. Administrators always have full access to all features."
+msgstr "プラグインメニューへのアクセス、コンテンツへのラベル割り当て、内部メモの表示または編集ができるユーザー役割を定義します。管理者は常にすべての機能にフルアクセスできます。"
+
+msgid "Delete"
+msgstr "削除"
+
+msgid "Display Mode"
+msgstr "表示モード"
+
+msgid "Display count as fraction relative to total posts (e.g.: 3/5 instead of just 3)"
+msgstr "カウントを総投稿数に対する分数として表示（例：3だけでなく3/5）"
+
+msgid "Display percentage (2 decimals) relative to total posts next to count"
+msgstr "カウントの横に総投稿数に対するパーセンテージ（小数点以下2桁）を表示"
+
+msgid "Donate 1€"
+msgstr "1€寄付"
+
+msgid "Donate 3€"
+msgstr "3€寄付"
+
+msgid "Donate 5€"
+msgstr "5€寄付"
+
+msgid "Donut Chart"
+msgstr "ドーナツグラフ"
+
+msgid "Dotted"
+msgstr "点線"
+
+msgid "Double"
+msgstr "二重線"
+
+msgid "Download a JSON file containing all your plugin settings. This includes general settings, labels, default labels, permissions, content types, and language preferences."
+msgstr "すべてのプラグイン設定を含むJSONファイルをダウンロードします。一般設定、ラベル、デフォルトラベル、権限、コンテンツタイプ、言語設定が含まれます。"
+
+msgid "Drag to reorder"
+msgstr "ドラッグして並べ替え"
+
+msgid "Duration (ms)"
+msgstr "継続時間（ミリ秒）"
+
+msgid "Easy Labels"
+msgstr "Easy Labels"
+
+msgid "Easy Labels uses SortableJS for drag & drop functionality. Keep it updated to ensure optimal performance, security, and compatibility."
+msgstr "Easy Labels はドラッグ＆ドロップ機能に SortableJS を使用しています。最適なパフォーマンス、セキュリティ、互換性を確保するために更新してください。"
+
+msgid "Edit"
+msgstr "編集"
+
+msgid "Enable \"All\" Label"
+msgstr "「すべて」ラベルを有効にする"
+
+msgid "Enable \"No Label\" Label"
+msgstr "「ラベルなし」ラベルを有効にする"
+
+msgid "Enable or disable the Notes column display for quick notes on content."
+msgstr "コンテンツに関する簡単なメモのためのメモ列表示を有効または無効にします。"
+
+msgid "Enabled Content Types"
+msgstr "有効なコンテンツタイプ"
+
+msgid "Enabled content types"
+msgstr "有効なコンテンツタイプ"
+
+msgid "Enter label name..."
+msgstr "ラベル名を入力..."
+
+msgid "Enter the name for the \"All\" label"
+msgstr "「すべて」ラベルの名前を入力してください"
+
+msgid "Enter the name for the \"No Label\" label"
+msgstr "「ラベルなし」ラベルの名前を入力してください"
+
+msgid "Enter widget title..."
+msgstr "ウィジェットタイトルを入力..."
+
+msgid "Error adding label"
+msgstr "ラベルの追加中にエラーが発生しました"
+
+msgid "Error occurred"
+msgstr "エラーが発生しました"
+
+msgid "Error processing response"
+msgstr "レスポンスの処理中にエラーが発生しました"
+
+msgid "Esiste già un'etichetta con questo nome"
+msgstr "この名前のラベルは既に存在します"
+
+msgid "Etichetta creata con successo"
+msgstr "ラベルが正常に作成されました"
+
+msgid "Every label must have a name"
+msgstr "すべてのラベルに名前が必要です"
+
+msgid "Export Settings"
+msgstr "設定をエクスポート"
+
+msgid "Export and import your settings"
+msgstr "設定をエクスポートおよびインポート"
+
+msgid "Export failed. Please try again."
+msgstr "エクスポートに失敗しました。もう一度お試しください。"
+
+msgid "Exporting..."
+msgstr "エクスポート中..."
+
+msgid "Failed to create label"
+msgstr "ラベルの作成に失敗しました"
+
+msgid "Failed to download Sortable.js. Please check your internet connection or server permissions."
+msgstr "Sortable.js のダウンロードに失敗しました。インターネット接続またはサーバーの権限を確認してください。"
+
+msgid "File name format: easy-labels-backup-YYYY-MM-DD.json"
+msgstr "ファイル名形式：easy-labels-backup-YYYY-MM-DD.json"
+
+msgid "Filter by label"
+msgstr "ラベルでフィルター"
+
+msgid "Filter order saved"
+msgstr "フィルターの順序が保存されました"
+
+msgid "General"
+msgstr "一般"
+
+msgid "General Settings"
+msgstr "一般設定"
+
+msgid "General display settings"
+msgstr "一般表示設定"
+
+msgid "Help us continue developing Easy Labels"
+msgstr "Easy Labels の開発継続にご協力ください"
+
+msgid "Help us keep Easy Labels free and growing"
+msgstr "Easy Labelsを無料で成長させ続けるのを手伝ってください"
+
+msgid "Hide Notes column"
+msgstr "メモ列を非表示"
+
+msgid "Horizontal"
+msgstr "水平"
+
+msgid "How does it work?"
+msgstr "仕組みは？"
+
+msgid "Identification key"
+msgstr "識別キー"
+
+msgid "If no type is selected, the label is visible on every enabled content type."
+msgstr "タイプを選択しない場合、ラベルは有効なすべてのコンテンツタイプに表示されます。"
+
+msgid "If no type is selected, the label will be visible on all enabled content types."
+msgstr "タイプが選択されていない場合、ラベルは有効なすべてのコンテンツタイプで表示されます。"
+
+msgid "Il nome dell'etichetta è obbligatorio"
+msgstr "ラベル名は必須です"
+
+msgid "Import Settings"
+msgstr "設定をインポート"
+
+msgid "Import failed. Please check the file format."
+msgstr "インポートに失敗しました。ファイル形式を確認してください。"
+
+msgid "Import failed. Please try again."
+msgstr "インポートに失敗しました。もう一度お試しください。"
+
+msgid "Importing will replace all current settings. This action cannot be undone. Consider exporting your current settings first."
+msgstr "インポートすると、すべての現在の設定が置き換えられます。この操作は元に戻せません。まず現在の設定をエクスポートすることを検討してください。"
+
+msgid "Importing..."
+msgstr "インポート中..."
+
+msgid "In dedicated column"
+msgstr "専用列に表示"
+
+msgid "Inline display style"
+msgstr "インライン表示スタイル"
+
+msgid "Insufficient permissions"
+msgstr "権限が不足しています"
+
+msgid "Internal Notes"
+msgstr "内部メモ"
+
+msgid "Invalid JSON file. Please select a valid backup file."
+msgstr "無効なJSONファイルです。有効なバックアップファイルを選択してください。"
+
+msgid "Invalid JSON format"
+msgstr "JSON 形式が無効です"
+
+msgid "Invalid content item."
+msgstr "コンテンツ項目が無効です。"
+
+msgid "Invalid dashboard widget configuration"
+msgstr "ダッシュボードウィジェットの設定が無効です"
+
+msgid "Invalid dashboard widget entry"
+msgstr "ダッシュボードウィジェットの項目が無効です"
+
+msgid "Invalid dashboard widgets collection"
+msgstr "ダッシュボードウィジェットのコレクションが無効です"
+
+msgid "Invalid default label settings"
+msgstr "デフォルトラベルの設定が無効です"
+
+msgid "Invalid filter order entry"
+msgstr "フィルター順序の項目が無効です"
+
+msgid "Invalid filter order settings"
+msgstr "フィルター順序の設定が無効です"
+
+msgid "Invalid label ID"
+msgstr "ラベル ID が無効です"
+
+msgid "Invalid label color"
+msgstr "ラベルの色が無効です"
+
+msgid "Invalid label entry"
+msgstr "ラベルの項目が無効です"
+
+msgid "Invalid label post types"
+msgstr "ラベルの投稿タイプが無効です"
+
+msgid "Invalid label."
+msgstr "ラベルが無効です。"
+
+msgid "Invalid labels collection"
+msgstr "ラベルのコレクションが無効です"
+
+msgid "Invalid or unavailable content type"
+msgstr "コンテンツタイプが無効または使用できません"
+
+msgid "Invalid role settings"
+msgstr "権限グループの設定が無効です"
+
+msgid "Invalid taxonomy label configuration"
+msgstr "タクソノミーラベルの設定が無効です"
+
+msgid "Invalid taxonomy label entry"
+msgstr "タクソノミーラベルの項目が無効です"
+
+msgid "Invalid taxonomy labels collection"
+msgstr "タクソノミーラベルのコレクションが無効です"
+
+msgid "Invalid taxonomy term"
+msgstr "タクソノミータームが無効です"
+
+msgid "Label"
+msgstr "ラベル"
+
+msgid "Label Color"
+msgstr "ラベルの色"
+
+msgid "Label Management"
+msgstr "ラベル管理"
+
+msgid "Label Name"
+msgstr "ラベル名"
+
+msgid "Label added successfully"
+msgstr "ラベルが正常に追加されました"
+
+msgid "Label alternates between two colors"
+msgstr "ラベルが 2 色で交互に表示されます"
+
+msgid "Label color"
+msgstr "ラベルの色"
+
+msgid "Label color is required"
+msgstr "ラベルの色は必須です"
+
+msgid "Label created successfully!"
+msgstr "ラベルが正常に作成されました！"
+
+msgid "Label display mode"
+msgstr "ラベル表示モード"
+
+msgid "Label key"
+msgstr "ラベルキー"
+
+msgid "Label maintenance is already running. Please retry shortly."
+msgstr "ラベルのメンテナンスはすでに実行中です。しばらくしてから再試行してください。"
+
+msgid "Label name"
+msgstr "ラベル名"
+
+msgid "Label name is required"
+msgstr "ラベル名は必須です"
+
+msgid "Label name is too long"
+msgstr "ラベル名が長すぎます"
+
+msgid "Label order updated"
+msgstr "ラベルの順序が更新されました"
+
+msgid "Label removed successfully"
+msgstr "ラベルが正常に削除されました"
+
+msgid "Label updated successfully"
+msgstr "ラベルが正常に更新されました"
+
+msgid "Labels"
+msgstr "ラベル"
+
+msgid "Labels Order"
+msgstr "ラベルの順序"
+
+msgid "Labels and Internal Notes"
+msgstr "ラベルと内部メモ"
+
+msgid "Labels and notes you created will remain unchanged"
+msgstr "作成したラベルとメモは変更されません"
+
+msgid "Labels to Include"
+msgstr "含めるラベル"
+
+msgid "Language"
+msgstr "言語"
+
+msgid "Language Settings"
+msgstr "言語設定"
+
+msgid "Language preferences"
+msgstr "言語設定"
+
+msgid "Large Coffee"
+msgstr "大きなコーヒー"
+
+#, php-format
+msgid "Library installed - Last updated: %s"
+msgstr "ライブラリがインストールされています - 最終更新：%s"
+
+msgid "Link labels to categories and tags"
+msgstr "ラベルをカテゴリーとタグに関連付ける"
+
+msgid "List View"
+msgstr "リスト表示"
+
+msgid "Loading..."
+msgstr "読み込み中..."
+
+msgid "Manage the default labels (\"All\" and \"No Label\") that appear in the label filters."
+msgstr "ラベルフィルターに表示されるデフォルトラベル（「すべて」と「ラベルなし」）を管理します。"
+
+msgid "Manage third-party libraries and check system information for Easy Labels plugin."
+msgstr "サードパーティライブラリを管理し、Easy Labels プラグインのシステム情報を確認します。"
+
+msgid "Maximum number of labels reached"
+msgstr "ラベル数の上限に達しました"
+
+msgid "Medium Coffee"
+msgstr "中くらいのコーヒー"
+
+msgid "Menu Access"
+msgstr "メニューアクセス"
+
+msgid "Most Popular"
+msgstr "最も人気"
+
+msgid "Multi"
+msgstr "マルチ"
+
+msgid "Nessuna etichetta disponibile per questo tipo di contenuto"
+msgstr "このコンテンツタイプに利用可能なラベルはありません"
+
+msgid "New Label"
+msgstr "新しいラベル"
+
+msgid "New Widget"
+msgstr "新しいウィジェット"
+
+msgid "Next to title (inline)"
+msgstr "タイトルの横（インライン）"
+
+msgid "No Border"
+msgstr "枠線なし"
+
+msgid "No Label"
+msgstr "ラベルなし"
+
+msgid "No data available"
+msgstr "利用可能なデータがありません"
+
+msgid "No description available"
+msgstr "説明がありません"
+
+msgid "No items found"
+msgstr "アイテムが見つかりません"
+
+msgid "No items selected"
+msgstr "アイテムが選択されていません"
+
+msgid "No labels available"
+msgstr "利用可能なラベルはありません"
+
+msgid "No labels available for this content type"
+msgstr "このコンテンツタイプで使用できるラベルはありません"
+
+msgid "No settings provided"
+msgstr "設定が指定されていません"
+
+msgid "No widgets created yet"
+msgstr "まだウィジェットが作成されていません"
+
+msgid "Non hai i permessi per creare etichette"
+msgstr "ラベルを作成する権限がありません"
+
+msgid "None"
+msgstr "なし"
+
+msgid "None (same color as label)"
+msgstr "なし（ラベルと同じ色）"
+
+msgid "Normalized settings are too large"
+msgstr "正規化後の設定が大きすぎます"
+
+msgid "Note cleared"
+msgstr "メモがクリアされました"
+
+msgid "Note saved"
+msgstr "メモが保存されました"
+
+msgid "Note:"
+msgstr "注意："
+
+msgid "Notes"
+msgstr "メモ"
+
+msgid "Notes Column"
+msgstr "メモ列"
+
+msgid "Notes Management"
+msgstr "メモ管理"
+
+msgid "Numeric"
+msgstr "数値"
+
+msgid "Orientation"
+msgstr "向き"
+
+msgid "PHP Version"
+msgstr "PHP バージョン"
+
+msgid "Percentage"
+msgstr "パーセンテージ"
+
+msgid "Permissions"
+msgstr "役割と権限"
+
+msgid "Pie Chart"
+msgstr "円グラフ"
+
+msgid "Please select a file first."
+msgstr "最初にファイルを選択してください。"
+
+msgid "Please wait..."
+msgstr "お待ちください..."
+
+msgid "Plugin Information"
+msgstr "プラグイン情報"
+
+msgid "Plugin Path"
+msgstr "プラグインパス"
+
+msgid "Plugin Version"
+msgstr "プラグインバージョン"
+
+msgid "Quick filter"
+msgstr "クイックフィルター"
+
+msgid "Radius"
+msgstr "半径"
+
+msgid "Reduced - Only colored dot with tooltip"
+msgstr "簡易 - ツールチップ付きの色付きドットのみ"
+
+msgid "Remove"
+msgstr "削除"
+
+msgid "Remove Label"
+msgstr "ラベルを削除"
+
+msgid "Remove Widget"
+msgstr "ウィジェットを削除"
+
+msgid "Remove label"
+msgstr "ラベルを削除"
+
+msgid "Reset"
+msgstr "リセット"
+
+msgid "Reset to default"
+msgstr "デフォルトに戻す"
+
+msgid "Roles and Permissions Management"
+msgstr "役割と権限の管理"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "Save Settings"
+msgstr "設定を保存"
+
+msgid "Save note"
+msgstr "メモを保存"
+
+msgid "Save settings"
+msgstr "設定を保存"
+
+msgid "Search labels..."
+msgstr "ラベルを検索..."
+
+msgid "Search term..."
+msgstr "タームを検索..."
+
+msgid "Second background color"
+msgstr "2 番目の背景色"
+
+msgid "Second border color"
+msgstr "2 番目の境界線の色"
+
+msgid "Second text color"
+msgstr "2 番目の文字色"
+
+msgid "Select"
+msgstr "選択"
+
+msgid "Select a label before continuing"
+msgstr "続行する前にラベルを選択してください"
+
+msgid "Select at least one element before continuing"
+msgstr "続行する前に少なくとも 1 つの項目を選択してください"
+
+msgid "Select at least one item"
+msgstr "少なくとも1つのアイテムを選択してください"
+
+msgid "Select content interface language"
+msgstr "コンテンツ画面の言語を選択"
+
+msgid "Select content type"
+msgstr "コンテンツタイプを選択"
+
+msgid "Select content types on which you want to enable labels and notes features. Custom columns and meta boxes will appear only for selected types."
+msgstr "ラベルとメモ機能を有効にするコンテンツタイプを選択してください。カスタム列とメタボックスは選択したタイプにのみ表示されます。"
+
+msgid "Select interface language"
+msgstr "インターフェース言語を選択"
+
+msgid "Select label"
+msgstr "ラベルを選択"
+
+msgid "Select labels"
+msgstr "ラベルを選択"
+
+msgid "Select taxonomy"
+msgstr "タクソノミーを選択"
+
+msgid "Select term"
+msgstr "タームを選択"
+
+msgid "Select which labels to include in this widget. Check \"All labels\" to include all available labels."
+msgstr "このウィジェットに含めるラベルを選択します。「すべてのラベル」をチェックすると、利用可能なすべてのラベルが含まれます。"
+
+msgid "Selected language will be applied to all plugin interfaces"
+msgstr "選択した言語はすべてのプラグインインターフェースに適用されます"
+
+msgid "Selected language will be applied to the operational interface (labels, filters, modals, widgets)"
+msgstr "選択した言語は操作画面（ラベル、フィルター、モーダル、ウィジェット）に適用されます"
+
+msgid "Settings"
+msgstr "設定"
+
+msgid "Settings could not be saved."
+msgstr "設定を保存できませんでした。"
+
+msgid "Settings exported successfully!"
+msgstr "設定が正常にエクスポートされました！"
+
+msgid "Settings file is too large"
+msgstr "設定ファイルが大きすぎます"
+
+msgid "Settings imported successfully"
+msgstr "設定をインポートしました"
+
+msgid "Settings imported successfully! Reloading page..."
+msgstr "設定が正常にインポートされました！ページを再読み込み中..."
+
+msgid "Settings saved successfully"
+msgstr "設定が正常に保存されました！"
+
+msgid "Settings storage limit reached"
+msgstr "設定の保存容量の上限に達しました"
+
+msgid "Show Notes column"
+msgstr "メモ列を表示"
+
+msgid "Show Notes column in content list"
+msgstr "コンテンツリストにメモ列を表示"
+
+msgid "Show all"
+msgstr "すべて表示"
+
+msgid "Show dashed border"
+msgstr "破線の枠線を表示"
+
+msgid "Show fraction format (e.g.: 3/5)"
+msgstr "分数形式を表示（例：3/5）"
+
+msgid "Show percentage in filters"
+msgstr "フィルターにパーセンテージを表示"
+
+msgid "Small Coffee"
+msgstr "小さなコーヒー"
+
+msgid "Solid"
+msgstr "実線"
+
+msgid "Sortable.js updated successfully to the latest version"
+msgstr "Sortable.js が最新バージョンに正常に更新されました"
+
+msgid "SortableJS Library"
+msgstr "SortableJS ライブラリ"
+
+msgid "Special filter to show all content"
+msgstr "すべてのコンテンツを表示する特別なフィルター"
+
+msgid "Special filter to show content without labels"
+msgstr "ラベルのないコンテンツを表示する特別なフィルター"
+
+msgid "Statistics Cards"
+msgstr "統計カード"
+
+msgid "Support Us"
+msgstr "サポート"
+
+msgid "Support our work with a medium coffee and help us maintain the plugin"
+msgstr "中くらいのコーヒーで私たちの仕事をサポートし、プラグインの維持を手伝ってください"
+
+msgid "System"
+msgstr "システム"
+
+msgid "System Information"
+msgstr "システム情報"
+
+msgid "System Information & Updates"
+msgstr "システム情報と更新"
+
+msgid "Taxonomy Label Management"
+msgstr "タクソノミーラベル管理"
+
+msgid "Taxonomy Labels"
+msgstr "タクソノミーラベル"
+
+msgid "Taxonomy Term"
+msgstr "タクソノミーターム"
+
+msgid "Taxonomy Type"
+msgstr "タクソノミータイプ"
+
+msgid "Taxonomy label references an invalid term"
+msgstr "タクソノミーラベルが無効なタームを参照しています"
+
+msgid "Text color"
+msgstr "文字色"
+
+msgid "Thank you for using Easy Labels!"
+msgstr "Easy Labelsをご利用いただきありがとうございます！"
+
+msgid "The identifier is generated automatically from the name."
+msgstr "識別子は名前から自動的に生成されます。"
+
+msgid "The label editor could not be opened. Reload the page and try again."
+msgstr "ラベルエディターを開けませんでした。ページを再読み込みして、もう一度お試しください。"
+
+msgid "The label will be created and configured only for the current content type."
+msgstr "ラベルが作成され、現在のコンテンツタイプのみに設定されます。"
+
+msgid "The plugin could not be loaded because the following files are missing. Please re-upload the complete plugin package."
+msgstr "必要なファイルが見つからないため、プラグインを読み込めませんでした。完全なプラグインパッケージを再度アップロードしてください。"
+
+msgid "The selected label could not be applied."
+msgstr "選択したラベルを適用できませんでした。"
+
+msgid "The settings page always follows the WordPress site language"
+msgstr "設定ページでは常に WordPress サイトの言語が使用されます"
+
+msgid "The update process downloads the latest stable version from jsDelivr CDN. The library will be automatically updated during plugin activation. You can manually update it at any time using the button above."
+msgstr "更新プロセスは jsDelivr CDN から最新の安定バージョンをダウンロードします。ライブラリはプラグインの有効化時に自動的に更新されます。上記のボタンを使用していつでも手動で更新できます。"
+
+msgid "Third-Party Libraries"
+msgstr "サードパーティライブラリ"
+
+msgid "This action cannot be undone"
+msgstr "この操作は元に戻せません"
+
+msgid "This content item is being updated. Please retry."
+msgstr "このコンテンツ項目は更新中です。もう一度お試しください。"
+
+msgid "This setting is independent of WordPress language"
+msgstr "この設定はWordPress言語とは独立しています"
+
+msgid "This will overwrite all current settings. Are you sure you want to continue?"
+msgstr "これによりすべての現在の設定が上書きされます。続行してもよろしいですか？"
+
+msgid "Toggle"
+msgstr "切り替え"
+
+msgid "Too many dashboard widgets in backup"
+msgstr "バックアップ内のダッシュボードウィジェットが多すぎます"
+
+msgid "Too many filter order entries in backup"
+msgstr "バックアップ内のフィルター順序項目が多すぎます"
+
+msgid "Too many labels in backup"
+msgstr "バックアップ内のラベルが多すぎます"
+
+msgid "Too many labels supplied"
+msgstr "指定されたラベルが多すぎます"
+
+msgid "Too many taxonomy labels in backup"
+msgstr "バックアップ内のタクソノミーラベルが多すぎます"
+
+msgid "Total"
+msgstr "合計"
+
+msgid "Update function not available"
+msgstr "更新機能は利用できません"
+
+msgid "Update to Latest Version"
+msgstr "最新バージョンに更新"
+
+msgid "Upload a previously exported JSON file to restore settings. This will overwrite all current settings. Content types that don't exist on this site will be skipped automatically."
+msgstr "以前にエクスポートしたJSONファイルをアップロードして設定を復元します。これにより、すべての現在の設定が上書きされます。このサイトに存在しないコンテンツタイプは自動的にスキップされます。"
+
+msgid "Used internally to identify the label"
+msgstr "ラベルを識別するために内部的に使用されます"
+
+msgid "User roles and permissions"
+msgstr "ユーザー役割と権限"
+
+msgid "Validation error"
+msgstr "入力エラー"
+
+msgid "Vertical"
+msgstr "垂直"
+
+msgid "Visible on:"
+msgstr "表示対象："
+
+msgid "Visualization Type"
+msgstr "視覚化タイプ"
+
+msgid "Warning:"
+msgstr "警告："
+
+msgid "We are independent developers who believe in open source and create free tools for the WordPress community. Your support helps us dedicate time to improving Easy Labels with new features, bug fixes, and support. Every contribution, no matter how small, makes a difference!"
+msgstr "私たちはオープンソースを信じ、WordPressコミュニティ向けの無料ツールを作成する独立した開発者です。あなたのサポートは、新機能、バグ修正、サポートでEasy Labelsを改善するために時間を費やすのに役立ちます。どんなに小さな貢献でも違いを生みます！"
+
+msgid "What will be exported:"
+msgstr "エクスポートされる内容："
+
+msgid "Who can view and access the plugin configuration menu"
+msgstr "プラグイン設定メニューを表示してアクセスできるユーザー"
+
+msgid "Who can view and edit internal notes on content"
+msgstr "コンテンツの内部メモを表示して編集できるユーザー"
+
+msgid "Who can view and edit labels on content"
+msgstr "コンテンツのラベルを表示して編集できるユーザー"
+
+msgid "Widget Title"
+msgstr "ウィジェットタイトル"
+
+msgid "Widget configuration error"
+msgstr "ウィジェット設定エラー"
+
+msgid "Widget title is required"
+msgstr "ウィジェットのタイトルは必須です"
+
+msgid "Widgets"
+msgstr "ウィジェット"
+
+msgid "WordPress Version"
+msgstr "WordPress バージョン"
+
+msgid "Write your internal notes here..."
+msgstr "ここに内部メモを書いてください..."
+
+msgid "You cannot assign terms in this taxonomy"
+msgstr "このタクソノミーのタームを割り当てることはできません"
+
+msgid "You cannot assign this taxonomy term."
+msgstr "このタクソノミータームを割り当てることはできません。"
+
+msgid "You do not have permission"
+msgstr "権限がありません"
+
+msgid "You do not have permission to view labels and notes"
+msgstr "ラベルとメモを表示する権限がありません"
+
+msgid "Your donations allow us to continue developing and maintaining this plugin for free. We appreciate every contribution from our community."
+msgstr "皆様のご寄付により、このプラグインの開発と保守を無料で継続できます。コミュニティからのすべてのご支援に感謝いたします。"
+
+msgid "Your support means the world to us and helps keep this plugin free for everyone."
+msgstr "あなたのサポートは私たちにとって非常に重要であり、このプラグインを誰にとっても無料に保つのに役立ちます。"
+
+msgid "e.g. All, Everything, View All"
+msgstr "例：すべて、全件、すべて表示"
+
+msgid "e.g. In Progress"
+msgstr "例：進行中"
+
+msgid "e.g. No Label, Unlabeled, Without Labels"
+msgstr "例：ラベルなし、未分類、ラベルのない項目"
+
+msgid "items updated"
+msgstr "アイテムが更新されました"
+
+msgid "⚠ Library not found - Click update to download"
+msgstr "⚠ ライブラリが見つかりません - 更新をクリックしてダウンロード"
+
+msgid "✕"
+msgstr "✕"
+
+msgid "💡 Click on the + to add labels or type to search..."
+msgstr "💡 +をクリックしてラベルを追加するか、入力して検索..."
+
+msgid "💡 These notes are visible only in the backend and help you organize your work."
+msgstr "💡 これらのメモは管理画面でのみ表示され、作業の整理に役立ちます。"
+
+#, php-format
+msgid "%d label applied."
+msgid_plural "%d labels applied."
+msgstr[0] "%d 件にラベルを適用しました。"
+
+#, php-format
+msgid "%d post updated with the label"
+msgid_plural "%d posts updated with the label"
+msgstr[0] "%d 件の投稿をラベルで更新しました"
+

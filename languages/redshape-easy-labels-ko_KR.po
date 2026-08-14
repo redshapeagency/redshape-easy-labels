@@ -1,0 +1,1175 @@
+# REDSHAPE Easy Labels - ko_KR translation
+# This file is distributed under the same license as the plugin.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: REDSHAPE Easy Labels\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/redshape-easy-labels/\n"
+"PO-Revision-Date: 2026-08-14 00:00+0000\n"
+"Last-Translator: REDSHAPE Translation Team\n"
+"Language: ko_KR\n"
+"Language-Team: Korean\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: redshape-easy-labels\n"
+"X-Generator: Easy Labels build-time catalog generator\n"
+
+msgid "+ Create New Label"
+msgstr "+ 새 라벨 만들기"
+
+msgid "A label with this name already exists"
+msgstr "이 이름의 레이블이 이미 존재합니다"
+
+msgid "Access denied"
+msgstr "접근 거부됨"
+
+msgid "Active"
+msgstr "활성"
+
+msgid "Add New Label"
+msgstr "새 라벨 추가"
+
+msgid "Add New Taxonomy Label"
+msgstr "새 분류 레이블 추가"
+
+msgid "Add New Widget"
+msgstr "새 위젯 추가"
+
+msgid "Add a dashed border style to visually distinguish this label"
+msgstr "이 라벨을 시각적으로 구분하도록 점선 테두리를 추가합니다"
+
+msgid "Add label"
+msgstr "라벨 추가"
+
+msgid "Add new label"
+msgstr "새 라벨 추가"
+
+msgid "Add note"
+msgstr "메모 추가"
+
+msgid "Add unlimited labels to organize your content. Each label has a unique name, color, and can be customized for specific content types. Use drag and drop to reorder labels."
+msgstr "콘텐츠를 정리하기 위해 무제한 라벨을 추가하세요. 각 라벨에는 고유한 이름과 색상이 있으며 특정 콘텐츠 유형에 맞게 사용자 정의할 수 있습니다. 드래그 앤 드롭을 사용하여 라벨을 재정렬하세요."
+
+msgid "Add widgets to your WordPress dashboard to view label statistics and insights at a glance."
+msgstr "WordPress 대시보드에 위젯을 추가하여 레이블 통계 및 인사이트를 한눈에 확인하세요."
+
+msgid "Administrator:"
+msgstr "관리자:"
+
+msgid "All"
+msgstr "전체"
+
+msgid "All labels"
+msgstr "모든 레이블"
+
+msgid "All labels are already assigned"
+msgstr "모든 라벨이 이미 할당되었습니다"
+
+msgid "Always has full access"
+msgstr "항상 전체 접근 권한을 가짐"
+
+msgid "Apply"
+msgstr "적용"
+
+msgid "Apply label"
+msgstr "라벨 적용"
+
+msgid "Apply label to selected"
+msgstr "선택 항목에 라벨 적용"
+
+msgid "Are you sure you want to clear this note?"
+msgstr "이 메모를 지우시겠습니까?"
+
+msgid "Are you sure you want to remove this label from settings? This action cannot be undone."
+msgstr "설정에서 이 라벨을 제거하시겠습니까? 이 작업은 취소할 수 없습니다."
+
+msgid "Are you sure you want to remove this label?"
+msgstr "이 라벨을 제거하시겠습니까?"
+
+msgid "Are you sure you want to remove this widget?"
+msgstr "이 위젯을 제거하시겠습니까?"
+
+msgid "Are you sure you want to reset the default values for this label?"
+msgstr "이 라벨의 기본값을 재설정하시겠습니까?"
+
+msgid "Are you sure?"
+msgstr "확실합니까?"
+
+msgid "Associate labels with specific WordPress categories and tags. When a post belongs to a linked taxonomy term, the corresponding label is automatically applied, letting you manage content organization through your existing taxonomy structure."
+msgstr "레이블을 특정 WordPress 카테고리 및 태그와 연결합니다. 게시물이 연결된 분류 용어에 속하면 해당 레이블이 자동으로 적용됩니다."
+
+msgid "Backup & Restore"
+msgstr "백업 및 복원"
+
+msgid "Backup & Restore Settings"
+msgstr "백업 및 복원 설정"
+
+msgid "Bar Chart"
+msgstr "막대 차트"
+
+msgid "Become a super supporter with a large coffee and fuel major improvements"
+msgstr "큰 커피로 슈퍼 서포터가 되어 주요 개선 사항을 촉진하세요"
+
+msgid "Blinking effect"
+msgstr "깜박임 효과"
+
+msgid "Border Color"
+msgstr "테두리 색상"
+
+msgid "Border Style"
+msgstr "테두리 스타일"
+
+msgid "Border radius (px)"
+msgstr "테두리 반경(px)"
+
+msgid "Both"
+msgstr "둘 다"
+
+msgid "Both modes"
+msgstr "두 모드 모두"
+
+msgid "Buy us a small coffee to keep us energized while coding new features"
+msgstr "새로운 기능을 코딩하는 동안 활력을 유지하기 위해 작은 커피를 사주세요"
+
+msgid "Cancel"
+msgstr "취소"
+
+msgid "Change language anytime without losing your data"
+msgstr "데이터 손실 없이 언제든지 언어 변경 가능"
+
+msgid "Check for updates"
+msgstr "업데이트 확인"
+
+msgid "Check system information for Easy Labels plugin."
+msgstr "Easy Labels 플러그인의 시스템 정보를 확인합니다."
+
+msgid "Choose File"
+msgstr "파일 선택"
+
+msgid "Choose how to display labels in dedicated column."
+msgstr "전용 열에 라벨을 표시하는 방법을 선택하세요."
+
+msgid "Choose how to display labels in posts/pages list."
+msgstr "게시물/페이지 목록에서 라벨 표시 방법을 선택하세요."
+
+msgid "Choose how to display labels next to title."
+msgstr "제목 옆에 라벨을 표시하는 방법을 선택하세요."
+
+msgid "Choose the language for the operational interface: content labels, filter bar, notes, modals and dashboard widgets. The settings page always follows the WordPress site language."
+msgstr "콘텐츠 라벨, 필터 표시줄, 메모, 모달 및 대시보드 위젯 등 작업 인터페이스에서 사용할 언어를 선택하세요. 설정 페이지는 항상 WordPress 사이트 언어를 사용합니다."
+
+msgid "Choose the language to display all labels, buttons and plugin messages. This setting is independent of WordPress language."
+msgstr "모든 라벨, 버튼 및 플러그인 메시지를 표시할 언어를 선택하세요. 이 설정은 WordPress 언어와 독립적입니다."
+
+msgid "Choose the language used throughout the Easy Labels administration interface, including settings, labels, filters, notes, modals and dashboard widgets."
+msgstr "설정, 라벨, 필터, 메모, 모달 및 대시보드 위젯을 포함한 Easy Labels 관리 인터페이스 전체에서 사용할 언어를 선택하세요."
+
+msgid "Choose where to use Easy Labels"
+msgstr "Easy Labels을 사용할 위치 선택"
+
+msgid "Clear"
+msgstr "지우기"
+
+msgid "Clear Note"
+msgstr "메모 지우기"
+
+msgid "Clear note"
+msgstr "메모 지우기"
+
+msgid "Click to remove"
+msgstr "클릭하여 제거"
+
+msgid "Clone Widget"
+msgstr "위젯 복제"
+
+msgid "Clone label"
+msgstr "레이블 복제"
+
+msgid "Close"
+msgstr "닫기"
+
+msgid "Color"
+msgstr "색상"
+
+msgid "Column display style"
+msgstr "열 표시 스타일"
+
+msgid "Complete - Show label name"
+msgstr "완전 - 라벨 이름 표시"
+
+msgid "Configure display options for labels and notes in your content lists. Choose between inline display, dedicated columns, or both modes to match your workflow."
+msgstr "콘텐츠 목록에서 라벨 및 메모의 표시 옵션을 구성합니다. 워크플로에 맞게 인라인 표시, 전용 열 또는 두 모드를 선택하세요."
+
+msgid "Configure system labels"
+msgstr "시스템 라벨 구성"
+
+msgid "Content Labels"
+msgstr "콘텐츠 라벨"
+
+msgid "Content Type"
+msgstr "콘텐츠 유형"
+
+msgid "Content Types"
+msgstr "콘텐츠 유형"
+
+msgid "Content type is required"
+msgstr "콘텐츠 유형은 필수입니다"
+
+msgid "Content type is required for each widget"
+msgstr "각 위젯에 콘텐츠 유형이 필요합니다"
+
+msgid "Control who can access features"
+msgstr "기능 액세스 제어"
+
+msgid "Could not assign the new label."
+msgstr "새 라벨을 할당할 수 없습니다."
+
+msgid "Could not create label"
+msgstr "라벨을 만들 수 없습니다"
+
+msgid "Could not prepare a recoverable label update."
+msgstr "복구 가능한 라벨 업데이트를 준비할 수 없습니다."
+
+msgid "Could not prepare label storage."
+msgstr "라벨 저장소를 준비할 수 없습니다."
+
+msgid "Could not preserve an obsolete label assignment."
+msgstr "더 이상 유효하지 않은 라벨 할당을 보존할 수 없습니다."
+
+msgid "Could not recover an interrupted label update."
+msgstr "중단된 라벨 업데이트를 복구할 수 없습니다."
+
+msgid "Could not remove the deleted term mapping."
+msgstr "삭제된 용어 매핑을 제거할 수 없습니다."
+
+msgid "Could not roll back the new label."
+msgstr "새 라벨을 롤백할 수 없습니다."
+
+msgid "Could not save filter order."
+msgstr "필터 순서를 저장할 수 없습니다."
+
+msgid "Could not save imported settings"
+msgstr "가져온 설정을 저장할 수 없습니다"
+
+msgid "Could not save note."
+msgstr "메모를 저장할 수 없습니다."
+
+msgid "Could not save settings."
+msgstr "설정을 저장할 수 없습니다."
+
+msgid "Could not synchronize taxonomy labels."
+msgstr "분류 라벨을 동기화할 수 없습니다."
+
+msgid "Could not update labels."
+msgstr "라벨을 업데이트할 수 없습니다."
+
+msgid "Could not update taxonomy terms."
+msgstr "분류 용어를 업데이트할 수 없습니다."
+
+msgid "Count"
+msgstr "개수"
+
+msgid "Create Label"
+msgstr "라벨 만들기"
+
+msgid "Create New Label"
+msgstr "새 라벨 만들기"
+
+msgid "Create a complete backup of all plugin settings including labels, permissions, and preferences. Import settings to restore or transfer configurations between sites. Note: This does not include label assignments to content."
+msgstr "라벨, 권한 및 기본 설정을 포함한 모든 플러그인 설정의 완전한 백업을 만듭니다. 사이트 간에 구성을 복원하거나 전송하려면 설정을 가져옵니다. 참고: 여기에는 콘텐츠에 대한 라벨 할당이 포함되지 않습니다."
+
+msgid "Create and Assign"
+msgstr "만들기 및 할당"
+
+msgid "Create and manage custom labels"
+msgstr "사용자 정의 라벨 생성 및 관리"
+
+msgid "Create custom dashboard widgets"
+msgstr "사용자 정의 대시보드 위젯 만들기"
+
+msgid "Create custom widgets for the WordPress dashboard to visualize your labeled content with charts and statistics. Monitor your content organization at a glance with beautiful visualizations."
+msgstr "WordPress 대시보드용 사용자 정의 위젯을 만들어 차트와 통계로 레이블이 지정된 콘텐츠를 시각화하세요. 아름다운 시각화로 콘텐츠 구성을 한눈에 모니터링하세요."
+
+msgid "Create your first dashboard widget to see real-time statistics about your labels!"
+msgstr "첫 번째 대시보드 위젯을 만들어 레이블에 대한 실시간 통계를 확인하세요!"
+
+msgid "Create your first dashboard widget to start monitoring your labeled content."
+msgstr "첫 번째 대시보드 위젯을 만들어 레이블이 지정된 콘텐츠 모니터링을 시작하세요."
+
+msgid "Creating label..."
+msgstr "라벨 만드는 중..."
+
+msgid "Critical error. Reload the page."
+msgstr "심각한 오류. 페이지를 새로 고침하세요."
+
+msgid "Current Status"
+msgstr "현재 상태"
+
+msgid "Custom labels (names, colors, borders)"
+msgstr "사용자 정의 라벨(이름, 색상, 테두리)"
+
+msgid "Customize how labels appear"
+msgstr "라벨 표시 방법 사용자 정의"
+
+msgid "Customize the \"All\" and \"No Label\" default filters that appear in your content lists. Enable or disable them, change names, colors, and border styles to match your design."
+msgstr "콘텐츠 목록에 나타나는 \"모두\" 및 \"라벨 없음\" 기본 필터를 사용자 정의합니다. 활성화 또는 비활성화하고 디자인에 맞게 이름, 색상 및 테두리 스타일을 변경하세요."
+
+msgid "Dashboard Widgets"
+msgstr "대시보드 위젯"
+
+msgid "Dashed"
+msgstr "파선"
+
+msgid "Default Labels"
+msgstr "기본 라벨"
+
+msgid "Default Labels Management"
+msgstr "기본 라벨 관리"
+
+msgid "Default labels configuration"
+msgstr "기본 라벨 구성"
+
+msgid "Define which user roles can access the plugin menu, assign labels to content, and view or edit internal notes. Administrators always have full access to all features."
+msgstr "플러그인 메뉴에 액세스하고, 콘텐츠에 라벨을 할당하고, 내부 메모를 보거나 편집할 수 있는 사용자 역할을 정의합니다. 관리자는 항상 모든 기능에 대한 전체 액세스 권한을 갖습니다."
+
+msgid "Delete"
+msgstr "삭제"
+
+msgid "Display Mode"
+msgstr "표시 모드"
+
+msgid "Display count as fraction relative to total posts (e.g.: 3/5 instead of just 3)"
+msgstr "카운트를 전체 게시물 대비 분수로 표시 (예: 3만이 아닌 3/5)"
+
+msgid "Display percentage (2 decimals) relative to total posts next to count"
+msgstr "카운트 옆에 전체 게시물 대비 백분율(소수점 2자리) 표시"
+
+msgid "Donate 1€"
+msgstr "1€ 기부"
+
+msgid "Donate 3€"
+msgstr "3€ 기부"
+
+msgid "Donate 5€"
+msgstr "5€ 기부"
+
+msgid "Donut Chart"
+msgstr "도넛 차트"
+
+msgid "Dotted"
+msgstr "점선"
+
+msgid "Double"
+msgstr "이중선"
+
+msgid "Download a JSON file containing all your plugin settings. This includes general settings, labels, default labels, permissions, content types, and language preferences."
+msgstr "모든 플러그인 설정이 포함된 JSON 파일을 다운로드합니다. 일반 설정, 라벨, 기본 라벨, 권한, 콘텐츠 유형 및 언어 기본 설정이 포함됩니다."
+
+msgid "Drag to reorder"
+msgstr "드래그하여 순서 변경"
+
+msgid "Duration (ms)"
+msgstr "지속 시간(ms)"
+
+msgid "Easy Labels"
+msgstr "Easy Labels"
+
+msgid "Easy Labels uses SortableJS for drag & drop functionality. Keep it updated to ensure optimal performance, security, and compatibility."
+msgstr "Easy Labels는 드래그 앤 드롭 기능에 SortableJS를 사용합니다. 최적의 성능, 보안 및 호환성을 보장하려면 업데이트하세요."
+
+msgid "Edit"
+msgstr "편집"
+
+msgid "Enable \"All\" Label"
+msgstr "\"모두\" 라벨 활성화"
+
+msgid "Enable \"No Label\" Label"
+msgstr "\"라벨 없음\" 라벨 활성화"
+
+msgid "Enable or disable the Notes column display for quick notes on content."
+msgstr "콘텐츠에 대한 빠른 메모를 위한 메모 열 표시를 활성화 또는 비활성화합니다."
+
+msgid "Enabled Content Types"
+msgstr "활성화된 콘텐츠 유형"
+
+msgid "Enabled content types"
+msgstr "활성화된 콘텐츠 유형"
+
+msgid "Enter label name..."
+msgstr "라벨 이름 입력..."
+
+msgid "Enter the name for the \"All\" label"
+msgstr "\"모두\" 라벨의 이름을 입력하세요"
+
+msgid "Enter the name for the \"No Label\" label"
+msgstr "\"라벨 없음\" 라벨의 이름을 입력하세요"
+
+msgid "Enter widget title..."
+msgstr "위젯 제목 입력..."
+
+msgid "Error adding label"
+msgstr "라벨 추가 오류"
+
+msgid "Error occurred"
+msgstr "오류가 발생했습니다"
+
+msgid "Error processing response"
+msgstr "응답 처리 중 오류 발생"
+
+msgid "Esiste già un'etichetta con questo nome"
+msgstr "이 이름의 라벨이 이미 존재합니다"
+
+msgid "Etichetta creata con successo"
+msgstr "라벨이 성공적으로 생성되었습니다"
+
+msgid "Every label must have a name"
+msgstr "모든 라벨에는 이름이 있어야 합니다"
+
+msgid "Export Settings"
+msgstr "설정 내보내기"
+
+msgid "Export and import your settings"
+msgstr "설정 내보내기 및 가져오기"
+
+msgid "Export failed. Please try again."
+msgstr "내보내기 실패. 다시 시도하세요."
+
+msgid "Exporting..."
+msgstr "내보내는 중..."
+
+msgid "Failed to create label"
+msgstr "라벨 생성 실패"
+
+msgid "Failed to download Sortable.js. Please check your internet connection or server permissions."
+msgstr "Sortable.js 다운로드에 실패했습니다. 인터넷 연결 또는 서버 권한을 확인하세요."
+
+msgid "File name format: easy-labels-backup-YYYY-MM-DD.json"
+msgstr "파일 이름 형식: easy-labels-backup-YYYY-MM-DD.json"
+
+msgid "Filter by label"
+msgstr "라벨로 필터"
+
+msgid "Filter order saved"
+msgstr "필터 순서가 저장되었습니다"
+
+msgid "General"
+msgstr "일반"
+
+msgid "General Settings"
+msgstr "일반 설정"
+
+msgid "General display settings"
+msgstr "일반 표시 설정"
+
+msgid "Help us continue developing Easy Labels"
+msgstr "Easy Labels를 계속 개발할 수 있도록 도와주세요"
+
+msgid "Help us keep Easy Labels free and growing"
+msgstr "Easy Labels를 무료로 유지하고 성장시키는 데 도움을 주세요"
+
+msgid "Hide Notes column"
+msgstr "메모 열 숨기기"
+
+msgid "Horizontal"
+msgstr "가로"
+
+msgid "How does it work?"
+msgstr "어떻게 작동하나요?"
+
+msgid "Identification key"
+msgstr "식별 키"
+
+msgid "If no type is selected, the label is visible on every enabled content type."
+msgstr "유형을 선택하지 않으면 라벨이 활성화된 모든 콘텐츠 유형에 표시됩니다."
+
+msgid "If no type is selected, the label will be visible on all enabled content types."
+msgstr "유형이 선택되지 않으면 라벨은 활성화된 모든 콘텐츠 유형에 표시됩니다."
+
+msgid "Il nome dell'etichetta è obbligatorio"
+msgstr "라벨 이름은 필수입니다"
+
+msgid "Import Settings"
+msgstr "설정 가져오기"
+
+msgid "Import failed. Please check the file format."
+msgstr "가져오기 실패. 파일 형식을 확인하세요."
+
+msgid "Import failed. Please try again."
+msgstr "가져오기 실패. 다시 시도하세요."
+
+msgid "Importing will replace all current settings. This action cannot be undone. Consider exporting your current settings first."
+msgstr "가져오기는 모든 현재 설정을 교체합니다. 이 작업은 취소할 수 없습니다. 먼저 현재 설정을 내보내는 것을 고려하십시오."
+
+msgid "Importing..."
+msgstr "가져오는 중..."
+
+msgid "In dedicated column"
+msgstr "전용 열에 표시"
+
+msgid "Inline display style"
+msgstr "인라인 표시 스타일"
+
+msgid "Insufficient permissions"
+msgstr "권한이 부족합니다"
+
+msgid "Internal Notes"
+msgstr "내부 메모"
+
+msgid "Invalid JSON file. Please select a valid backup file."
+msgstr "잘못된 JSON 파일입니다. 유효한 백업 파일을 선택하세요."
+
+msgid "Invalid JSON format"
+msgstr "잘못된 JSON 형식"
+
+msgid "Invalid content item."
+msgstr "잘못된 콘텐츠 항목입니다."
+
+msgid "Invalid dashboard widget configuration"
+msgstr "잘못된 대시보드 위젯 구성"
+
+msgid "Invalid dashboard widget entry"
+msgstr "잘못된 대시보드 위젯 항목"
+
+msgid "Invalid dashboard widgets collection"
+msgstr "잘못된 대시보드 위젯 모음"
+
+msgid "Invalid default label settings"
+msgstr "잘못된 기본 라벨 설정"
+
+msgid "Invalid filter order entry"
+msgstr "잘못된 필터 순서 항목"
+
+msgid "Invalid filter order settings"
+msgstr "잘못된 필터 순서 설정"
+
+msgid "Invalid label ID"
+msgstr "잘못된 라벨 ID"
+
+msgid "Invalid label color"
+msgstr "잘못된 라벨 색상"
+
+msgid "Invalid label entry"
+msgstr "잘못된 라벨 항목"
+
+msgid "Invalid label post types"
+msgstr "잘못된 라벨 글 유형"
+
+msgid "Invalid label."
+msgstr "잘못된 라벨입니다."
+
+msgid "Invalid labels collection"
+msgstr "잘못된 라벨 모음"
+
+msgid "Invalid or unavailable content type"
+msgstr "잘못되었거나 사용할 수 없는 콘텐츠 유형"
+
+msgid "Invalid role settings"
+msgstr "잘못된 역할 설정"
+
+msgid "Invalid taxonomy label configuration"
+msgstr "잘못된 분류 라벨 구성"
+
+msgid "Invalid taxonomy label entry"
+msgstr "잘못된 분류 라벨 항목"
+
+msgid "Invalid taxonomy labels collection"
+msgstr "잘못된 분류 라벨 모음"
+
+msgid "Invalid taxonomy term"
+msgstr "잘못된 분류 용어"
+
+msgid "Label"
+msgstr "라벨"
+
+msgid "Label Color"
+msgstr "라벨 색상"
+
+msgid "Label Management"
+msgstr "라벨 관리"
+
+msgid "Label Name"
+msgstr "라벨 이름"
+
+msgid "Label added successfully"
+msgstr "라벨이 성공적으로 추가되었습니다"
+
+msgid "Label alternates between two colors"
+msgstr "라벨이 두 색상 사이에서 번갈아 표시됩니다"
+
+msgid "Label color"
+msgstr "라벨 색상"
+
+msgid "Label color is required"
+msgstr "라벨 색상은 필수입니다"
+
+msgid "Label created successfully!"
+msgstr "라벨이 성공적으로 생성되었습니다!"
+
+msgid "Label display mode"
+msgstr "라벨 표시 모드"
+
+msgid "Label key"
+msgstr "라벨 키"
+
+msgid "Label maintenance is already running. Please retry shortly."
+msgstr "라벨 유지 관리가 이미 실행 중입니다. 잠시 후 다시 시도하세요."
+
+msgid "Label name"
+msgstr "라벨 이름"
+
+msgid "Label name is required"
+msgstr "라벨 이름은 필수입니다"
+
+msgid "Label name is too long"
+msgstr "라벨 이름이 너무 깁니다"
+
+msgid "Label order updated"
+msgstr "레이블 순서가 업데이트되었습니다"
+
+msgid "Label removed successfully"
+msgstr "라벨이 성공적으로 제거되었습니다"
+
+msgid "Label updated successfully"
+msgstr "라벨이 성공적으로 업데이트되었습니다"
+
+msgid "Labels"
+msgstr "라벨"
+
+msgid "Labels Order"
+msgstr "레이블 순서"
+
+msgid "Labels and Internal Notes"
+msgstr "라벨 및 내부 메모"
+
+msgid "Labels and notes you created will remain unchanged"
+msgstr "생성한 라벨과 메모는 변경되지 않습니다"
+
+msgid "Labels to Include"
+msgstr "포함할 레이블"
+
+msgid "Language"
+msgstr "언어"
+
+msgid "Language Settings"
+msgstr "언어 설정"
+
+msgid "Language preferences"
+msgstr "언어 기본 설정"
+
+msgid "Large Coffee"
+msgstr "큰 커피"
+
+#, php-format
+msgid "Library installed - Last updated: %s"
+msgstr "라이브러리 설치됨 - 마지막 업데이트: %s"
+
+msgid "Link labels to categories and tags"
+msgstr "레이블을 카테고리와 태그에 연결"
+
+msgid "List View"
+msgstr "목록 보기"
+
+msgid "Loading..."
+msgstr "로딩 중..."
+
+msgid "Manage the default labels (\"All\" and \"No Label\") that appear in the label filters."
+msgstr "라벨 필터에 표시되는 기본 라벨(\"모두\" 및 \"라벨 없음\")을 관리합니다."
+
+msgid "Manage third-party libraries and check system information for Easy Labels plugin."
+msgstr "Easy Labels 플러그인의 타사 라이브러리를 관리하고 시스템 정보를 확인합니다."
+
+msgid "Maximum number of labels reached"
+msgstr "최대 라벨 수에 도달했습니다"
+
+msgid "Medium Coffee"
+msgstr "중간 커피"
+
+msgid "Menu Access"
+msgstr "메뉴 접근"
+
+msgid "Most Popular"
+msgstr "가장 인기 있는"
+
+msgid "Multi"
+msgstr "다중"
+
+msgid "Nessuna etichetta disponibile per questo tipo di contenuto"
+msgstr "이 콘텐츠 유형에 사용 가능한 라벨이 없습니다"
+
+msgid "New Label"
+msgstr "새 레이블"
+
+msgid "New Widget"
+msgstr "새 위젯"
+
+msgid "Next to title (inline)"
+msgstr "제목 옆 (인라인)"
+
+msgid "No Border"
+msgstr "테두리 없음"
+
+msgid "No Label"
+msgstr "라벨 없음"
+
+msgid "No data available"
+msgstr "사용 가능한 데이터가 없습니다"
+
+msgid "No description available"
+msgstr "설명 없음"
+
+msgid "No items found"
+msgstr "항목을 찾을 수 없음"
+
+msgid "No items selected"
+msgstr "선택된 항목 없음"
+
+msgid "No labels available"
+msgstr "사용 가능한 라벨 없음"
+
+msgid "No labels available for this content type"
+msgstr "이 콘텐츠 유형에 사용할 수 있는 라벨이 없습니다"
+
+msgid "No settings provided"
+msgstr "설정이 제공되지 않았습니다"
+
+msgid "No widgets created yet"
+msgstr "아직 생성된 위젯이 없습니다"
+
+msgid "Non hai i permessi per creare etichette"
+msgstr "라벨을 만들 권한이 없습니다"
+
+msgid "None"
+msgstr "없음"
+
+msgid "None (same color as label)"
+msgstr "없음 (라벨과 동일한 색상)"
+
+msgid "Normalized settings are too large"
+msgstr "정규화된 설정이 너무 큽니다"
+
+msgid "Note cleared"
+msgstr "메모가 지워졌습니다"
+
+msgid "Note saved"
+msgstr "메모가 저장되었습니다"
+
+msgid "Note:"
+msgstr "참고:"
+
+msgid "Notes"
+msgstr "메모"
+
+msgid "Notes Column"
+msgstr "메모 열"
+
+msgid "Notes Management"
+msgstr "메모 관리"
+
+msgid "Numeric"
+msgstr "숫자"
+
+msgid "Orientation"
+msgstr "방향"
+
+msgid "PHP Version"
+msgstr "PHP 버전"
+
+msgid "Percentage"
+msgstr "백분율"
+
+msgid "Permissions"
+msgstr "역할 및 권한"
+
+msgid "Pie Chart"
+msgstr "원형 차트"
+
+msgid "Please select a file first."
+msgstr "먼저 파일을 선택하세요."
+
+msgid "Please wait..."
+msgstr "잠시 기다려 주세요..."
+
+msgid "Plugin Information"
+msgstr "플러그인 정보"
+
+msgid "Plugin Path"
+msgstr "플러그인 경로"
+
+msgid "Plugin Version"
+msgstr "플러그인 버전"
+
+msgid "Quick filter"
+msgstr "빠른 필터"
+
+msgid "Radius"
+msgstr "반경"
+
+msgid "Reduced - Only colored dot with tooltip"
+msgstr "간소화 - 툴팁이 있는 색상 점만 표시"
+
+msgid "Remove"
+msgstr "제거"
+
+msgid "Remove Label"
+msgstr "라벨 제거"
+
+msgid "Remove Widget"
+msgstr "위젯 제거"
+
+msgid "Remove label"
+msgstr "라벨 제거"
+
+msgid "Reset"
+msgstr "재설정"
+
+msgid "Reset to default"
+msgstr "기본값으로 재설정"
+
+msgid "Roles and Permissions Management"
+msgstr "역할 및 권한 관리"
+
+msgid "Save"
+msgstr "저장"
+
+msgid "Save Settings"
+msgstr "설정 저장"
+
+msgid "Save note"
+msgstr "메모 저장"
+
+msgid "Save settings"
+msgstr "설정 저장"
+
+msgid "Search labels..."
+msgstr "라벨 검색..."
+
+msgid "Search term..."
+msgstr "용어 검색..."
+
+msgid "Second background color"
+msgstr "두 번째 배경색"
+
+msgid "Second border color"
+msgstr "두 번째 테두리 색상"
+
+msgid "Second text color"
+msgstr "두 번째 텍스트 색상"
+
+msgid "Select"
+msgstr "선택"
+
+msgid "Select a label before continuing"
+msgstr "계속하기 전에 라벨을 선택하세요"
+
+msgid "Select at least one element before continuing"
+msgstr "계속하기 전에 항목을 하나 이상 선택하세요"
+
+msgid "Select at least one item"
+msgstr "최소 하나의 항목을 선택하세요"
+
+msgid "Select content interface language"
+msgstr "콘텐츠 인터페이스 언어 선택"
+
+msgid "Select content type"
+msgstr "콘텐츠 유형 선택"
+
+msgid "Select content types on which you want to enable labels and notes features. Custom columns and meta boxes will appear only for selected types."
+msgstr "라벨 및 메모 기능을 활성화하려는 콘텐츠 유형을 선택하세요. 맞춤 열 및 메타 박스는 선택한 유형에만 표시됩니다."
+
+msgid "Select interface language"
+msgstr "인터페이스 언어 선택"
+
+msgid "Select label"
+msgstr "라벨 선택"
+
+msgid "Select labels"
+msgstr "레이블 선택"
+
+msgid "Select taxonomy"
+msgstr "분류 선택"
+
+msgid "Select term"
+msgstr "용어 선택"
+
+msgid "Select which labels to include in this widget. Check \"All labels\" to include all available labels."
+msgstr "이 위젯에 포함할 레이블을 선택하세요. \"모든 레이블\"을 선택하면 사용 가능한 모든 레이블이 포함됩니다."
+
+msgid "Selected language will be applied to all plugin interfaces"
+msgstr "선택한 언어가 모든 플러그인 인터페이스에 적용됩니다"
+
+msgid "Selected language will be applied to the operational interface (labels, filters, modals, widgets)"
+msgstr "선택한 언어가 작업 인터페이스(라벨, 필터, 모달, 위젯)에 적용됩니다"
+
+msgid "Settings"
+msgstr "설정"
+
+msgid "Settings could not be saved."
+msgstr "설정을 저장할 수 없습니다."
+
+msgid "Settings exported successfully!"
+msgstr "설정을 성공적으로 내보냈습니다!"
+
+msgid "Settings file is too large"
+msgstr "설정 파일이 너무 큽니다"
+
+msgid "Settings imported successfully"
+msgstr "설정을 성공적으로 가져왔습니다"
+
+msgid "Settings imported successfully! Reloading page..."
+msgstr "설정을 성공적으로 가져왔습니다! 페이지를 다시 로드하는 중..."
+
+msgid "Settings saved successfully"
+msgstr "설정이 성공적으로 저장되었습니다!"
+
+msgid "Settings storage limit reached"
+msgstr "설정 저장 용량 한도에 도달했습니다"
+
+msgid "Show Notes column"
+msgstr "메모 열 표시"
+
+msgid "Show Notes column in content list"
+msgstr "콘텐츠 목록에 메모 열 표시"
+
+msgid "Show all"
+msgstr "모두 표시"
+
+msgid "Show dashed border"
+msgstr "점선 테두리 표시"
+
+msgid "Show fraction format (e.g.: 3/5)"
+msgstr "분수 형식 표시 (예: 3/5)"
+
+msgid "Show percentage in filters"
+msgstr "필터에 백분율 표시"
+
+msgid "Small Coffee"
+msgstr "작은 커피"
+
+msgid "Solid"
+msgstr "실선"
+
+msgid "Sortable.js updated successfully to the latest version"
+msgstr "Sortable.js가 최신 버전으로 성공적으로 업데이트되었습니다"
+
+msgid "SortableJS Library"
+msgstr "SortableJS 라이브러리"
+
+msgid "Special filter to show all content"
+msgstr "모든 콘텐츠를 표시하는 특수 필터"
+
+msgid "Special filter to show content without labels"
+msgstr "라벨이 없는 콘텐츠를 표시하는 특수 필터"
+
+msgid "Statistics Cards"
+msgstr "통계 카드"
+
+msgid "Support Us"
+msgstr "후원하기"
+
+msgid "Support our work with a medium coffee and help us maintain the plugin"
+msgstr "중간 커피로 우리의 작업을 지원하고 플러그인 유지 관리를 도와주세요"
+
+msgid "System"
+msgstr "시스템"
+
+msgid "System Information"
+msgstr "시스템 정보"
+
+msgid "System Information & Updates"
+msgstr "시스템 정보 및 업데이트"
+
+msgid "Taxonomy Label Management"
+msgstr "분류 레이블 관리"
+
+msgid "Taxonomy Labels"
+msgstr "분류 레이블"
+
+msgid "Taxonomy Term"
+msgstr "분류 용어"
+
+msgid "Taxonomy Type"
+msgstr "분류 유형"
+
+msgid "Taxonomy label references an invalid term"
+msgstr "분류 라벨이 잘못된 용어를 참조합니다"
+
+msgid "Text color"
+msgstr "텍스트 색상"
+
+msgid "Thank you for using Easy Labels!"
+msgstr "Easy Labels를 사용해 주셔서 감사합니다!"
+
+msgid "The identifier is generated automatically from the name."
+msgstr "식별자는 이름에서 자동으로 생성됩니다."
+
+msgid "The label editor could not be opened. Reload the page and try again."
+msgstr "라벨 편집기를 열 수 없습니다. 페이지를 새로 고친 후 다시 시도하세요."
+
+msgid "The label will be created and configured only for the current content type."
+msgstr "라벨이 생성되어 현재 콘텐츠 유형에만 구성됩니다."
+
+msgid "The plugin could not be loaded because the following files are missing. Please re-upload the complete plugin package."
+msgstr "다음 파일이 누락되어 플러그인을 불러올 수 없습니다. 전체 플러그인 패키지를 다시 업로드하세요."
+
+msgid "The selected label could not be applied."
+msgstr "선택한 라벨을 적용할 수 없습니다."
+
+msgid "The settings page always follows the WordPress site language"
+msgstr "설정 페이지는 항상 WordPress 사이트 언어를 사용합니다"
+
+msgid "The update process downloads the latest stable version from jsDelivr CDN. The library will be automatically updated during plugin activation. You can manually update it at any time using the button above."
+msgstr "업데이트 프로세스는 jsDelivr CDN에서 최신 안정 버전을 다운로드합니다. 라이브러리는 플러그인 활성화 중에 자동으로 업데이트됩니다. 위의 버튼을 사용하여 언제든지 수동으로 업데이트할 수 있습니다."
+
+msgid "Third-Party Libraries"
+msgstr "타사 라이브러리"
+
+msgid "This action cannot be undone"
+msgstr "이 작업은 취소할 수 없습니다"
+
+msgid "This content item is being updated. Please retry."
+msgstr "이 콘텐츠 항목을 업데이트하는 중입니다. 다시 시도하세요."
+
+msgid "This setting is independent of WordPress language"
+msgstr "이 설정은 WordPress 언어와 독립적입니다"
+
+msgid "This will overwrite all current settings. Are you sure you want to continue?"
+msgstr "모든 현재 설정을 덮어씁니다. 계속하시겠습니까?"
+
+msgid "Toggle"
+msgstr "전환"
+
+msgid "Too many dashboard widgets in backup"
+msgstr "백업에 대시보드 위젯이 너무 많습니다"
+
+msgid "Too many filter order entries in backup"
+msgstr "백업에 필터 순서 항목이 너무 많습니다"
+
+msgid "Too many labels in backup"
+msgstr "백업에 라벨이 너무 많습니다"
+
+msgid "Too many labels supplied"
+msgstr "제공된 라벨이 너무 많습니다"
+
+msgid "Too many taxonomy labels in backup"
+msgstr "백업에 분류 라벨이 너무 많습니다"
+
+msgid "Total"
+msgstr "합계"
+
+msgid "Update function not available"
+msgstr "업데이트 기능을 사용할 수 없습니다"
+
+msgid "Update to Latest Version"
+msgstr "최신 버전으로 업데이트"
+
+msgid "Upload a previously exported JSON file to restore settings. This will overwrite all current settings. Content types that don't exist on this site will be skipped automatically."
+msgstr "이전에 내보낸 JSON 파일을 업로드하여 설정을 복원합니다. 이렇게 하면 모든 현재 설정을 덮어씁니다. 이 사이트에 존재하지 않는 콘텐츠 유형은 자동으로 건너뜁니다."
+
+msgid "Used internally to identify the label"
+msgstr "라벨을 식별하기 위해 내부적으로 사용됨"
+
+msgid "User roles and permissions"
+msgstr "사용자 역할 및 권한"
+
+msgid "Validation error"
+msgstr "유효성 검사 오류"
+
+msgid "Vertical"
+msgstr "세로"
+
+msgid "Visible on:"
+msgstr "표시 대상:"
+
+msgid "Visualization Type"
+msgstr "시각화 유형"
+
+msgid "Warning:"
+msgstr "경고:"
+
+msgid "We are independent developers who believe in open source and create free tools for the WordPress community. Your support helps us dedicate time to improving Easy Labels with new features, bug fixes, and support. Every contribution, no matter how small, makes a difference!"
+msgstr "우리는 오픈 소스를 믿고 WordPress 커뮤니티를 위한 무료 도구를 만드는 독립 개발자입니다. 귀하의 지원은 새로운 기능, 버그 수정 및 지원으로 Easy Labels를 개선하는 데 시간을 할애하는 데 도움이 됩니다. 아무리 작은 기여라도 차이를 만듭니다!"
+
+msgid "What will be exported:"
+msgstr "내보낼 내용:"
+
+msgid "Who can view and access the plugin configuration menu"
+msgstr "플러그인 구성 메뉴를 보고 접근할 수 있는 사용자"
+
+msgid "Who can view and edit internal notes on content"
+msgstr "콘텐츠의 내부 메모를 보고 편집할 수 있는 사용자"
+
+msgid "Who can view and edit labels on content"
+msgstr "콘텐츠의 라벨을 보고 편집할 수 있는 사용자"
+
+msgid "Widget Title"
+msgstr "위젯 제목"
+
+msgid "Widget configuration error"
+msgstr "위젯 구성 오류"
+
+msgid "Widget title is required"
+msgstr "위젯 제목은 필수입니다"
+
+msgid "Widgets"
+msgstr "위젯"
+
+msgid "WordPress Version"
+msgstr "WordPress 버전"
+
+msgid "Write your internal notes here..."
+msgstr "여기에 내부 메모를 작성하세요..."
+
+msgid "You cannot assign terms in this taxonomy"
+msgstr "이 분류에서 용어를 할당할 수 없습니다"
+
+msgid "You cannot assign this taxonomy term."
+msgstr "이 분류 용어를 할당할 수 없습니다."
+
+msgid "You do not have permission"
+msgstr "권한이 없습니다"
+
+msgid "You do not have permission to view labels and notes"
+msgstr "라벨과 메모를 볼 권한이 없습니다"
+
+msgid "Your donations allow us to continue developing and maintaining this plugin for free. We appreciate every contribution from our community."
+msgstr "여러분의 후원 덕분에 이 플러그인을 계속 무료로 개발하고 유지할 수 있습니다. 커뮤니티의 모든 기여에 감사드립니다."
+
+msgid "Your support means the world to us and helps keep this plugin free for everyone."
+msgstr "귀하의 지원은 우리에게 큰 의미가 있으며 이 플러그인을 모든 사람에게 무료로 유지하는 데 도움이 됩니다."
+
+msgid "e.g. All, Everything, View All"
+msgstr "예: 모두, 전체, 모두 보기"
+
+msgid "e.g. In Progress"
+msgstr "예: 진행 중"
+
+msgid "e.g. No Label, Unlabeled, Without Labels"
+msgstr "예: 라벨 없음, 미지정, 라벨 없이"
+
+msgid "items updated"
+msgstr "항목이 업데이트되었습니다"
+
+msgid "⚠ Library not found - Click update to download"
+msgstr "⚠ 라이브러리를 찾을 수 없음 - 업데이트를 클릭하여 다운로드"
+
+msgid "✕"
+msgstr "✕"
+
+msgid "💡 Click on the + to add labels or type to search..."
+msgstr "💡 +를 클릭하여 라벨을 추가하거나 입력하여 검색..."
+
+msgid "💡 These notes are visible only in the backend and help you organize your work."
+msgstr "💡 이 메모는 백엔드에서만 볼 수 있으며 작업 구성에 도움이 됩니다."
+
+#, php-format
+msgid "%d label applied."
+msgid_plural "%d labels applied."
+msgstr[0] "%d개의 라벨이 적용되었습니다."
+
+#, php-format
+msgid "%d post updated with the label"
+msgid_plural "%d posts updated with the label"
+msgstr[0] "%d개의 글에 라벨이 적용되었습니다"
+

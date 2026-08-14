@@ -1,0 +1,1177 @@
+# REDSHAPE Easy Labels - es_ES translation
+# This file is distributed under the same license as the plugin.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: REDSHAPE Easy Labels\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/redshape-easy-labels/\n"
+"PO-Revision-Date: 2026-08-14 00:00+0000\n"
+"Last-Translator: REDSHAPE Translation Team\n"
+"Language: es_ES\n"
+"Language-Team: Spanish (Spain)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Domain: redshape-easy-labels\n"
+"X-Generator: Easy Labels build-time catalog generator\n"
+
+msgid "+ Create New Label"
+msgstr "+ Crear nueva etiqueta"
+
+msgid "A label with this name already exists"
+msgstr "Ya existe una etiqueta con este nombre"
+
+msgid "Access denied"
+msgstr "Acceso denegado"
+
+msgid "Active"
+msgstr "Activo"
+
+msgid "Add New Label"
+msgstr "Añadir nueva etiqueta"
+
+msgid "Add New Taxonomy Label"
+msgstr "Añadir nueva etiqueta de taxonomía"
+
+msgid "Add New Widget"
+msgstr "Añadir nuevo widget"
+
+msgid "Add a dashed border style to visually distinguish this label"
+msgstr "Añadir un borde discontinuo para distinguir visualmente esta etiqueta"
+
+msgid "Add label"
+msgstr "Añadir etiqueta"
+
+msgid "Add new label"
+msgstr "Añadir nueva etiqueta"
+
+msgid "Add note"
+msgstr "Añadir nota"
+
+msgid "Add unlimited labels to organize your content. Each label has a unique name, color, and can be customized for specific content types. Use drag and drop to reorder labels."
+msgstr "Agregue etiquetas ilimitadas para organizar su contenido. Cada etiqueta tiene un nombre único, un color y puede personalizarse para tipos de contenido específicos. Use arrastrar y soltar para reordenar las etiquetas."
+
+msgid "Add widgets to your WordPress dashboard to view label statistics and insights at a glance."
+msgstr "Añade widgets a tu panel de WordPress para ver estadísticas e información sobre etiquetas de un vistazo."
+
+msgid "Administrator:"
+msgstr "Administrador:"
+
+msgid "All"
+msgstr "Todos"
+
+msgid "All labels"
+msgstr "Todas las etiquetas"
+
+msgid "All labels are already assigned"
+msgstr "Todas las etiquetas ya están asignadas"
+
+msgid "Always has full access"
+msgstr "Siempre tiene acceso completo"
+
+msgid "Apply"
+msgstr "Aplicar"
+
+msgid "Apply label"
+msgstr "Aplicar etiqueta"
+
+msgid "Apply label to selected"
+msgstr "Aplicar etiqueta a los seleccionados"
+
+msgid "Are you sure you want to clear this note?"
+msgstr "¿Está seguro de que desea borrar esta nota?"
+
+msgid "Are you sure you want to remove this label from settings? This action cannot be undone."
+msgstr "¿Está seguro de que desea eliminar esta etiqueta de los ajustes? Esta acción no se puede deshacer."
+
+msgid "Are you sure you want to remove this label?"
+msgstr "¿Está seguro de que desea eliminar esta etiqueta?"
+
+msgid "Are you sure you want to remove this widget?"
+msgstr "¿Está seguro de que desea eliminar este widget?"
+
+msgid "Are you sure you want to reset the default values for this label?"
+msgstr "¿Está seguro de que desea restablecer los valores predeterminados para esta etiqueta?"
+
+msgid "Are you sure?"
+msgstr "¿Estás seguro?"
+
+msgid "Associate labels with specific WordPress categories and tags. When a post belongs to a linked taxonomy term, the corresponding label is automatically applied, letting you manage content organization through your existing taxonomy structure."
+msgstr "Asocia etiquetas con categorías y etiquetas específicas de WordPress. Cuando un contenido pertenece a un término de taxonomía vinculado, la etiqueta correspondiente se aplica automáticamente."
+
+msgid "Backup & Restore"
+msgstr "Copia de seguridad y restauración"
+
+msgid "Backup & Restore Settings"
+msgstr "Configuración de copia de seguridad y restauración"
+
+msgid "Bar Chart"
+msgstr "Gráfico de barras"
+
+msgid "Become a super supporter with a large coffee and fuel major improvements"
+msgstr "Conviértete en un súper partidario con un café grande e impulsa mejoras importantes"
+
+msgid "Blinking effect"
+msgstr "Efecto de parpadeo"
+
+msgid "Border Color"
+msgstr "Color de borde"
+
+msgid "Border Style"
+msgstr "Estilo de borde"
+
+msgid "Border radius (px)"
+msgstr "Radio del borde (px)"
+
+msgid "Both"
+msgstr "Ambos"
+
+msgid "Both modes"
+msgstr "Ambos modos"
+
+msgid "Buy us a small coffee to keep us energized while coding new features"
+msgstr "Cómpranos un café pequeño para mantenernos energizados mientras programamos nuevas funciones"
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "Change language anytime without losing your data"
+msgstr "Cambia el idioma en cualquier momento sin perder tus datos"
+
+msgid "Check for updates"
+msgstr "Buscar actualizaciones"
+
+msgid "Check system information for Easy Labels plugin."
+msgstr "Consulte la información del sistema del plugin Easy Labels."
+
+msgid "Choose File"
+msgstr "Elegir archivo"
+
+msgid "Choose how to display labels in dedicated column."
+msgstr "Elige cómo mostrar las etiquetas en la columna dedicada."
+
+msgid "Choose how to display labels in posts/pages list."
+msgstr "Elige cómo mostrar las etiquetas en la lista de entradas/páginas."
+
+msgid "Choose how to display labels next to title."
+msgstr "Elige cómo mostrar las etiquetas junto al título."
+
+msgid "Choose the language for the operational interface: content labels, filter bar, notes, modals and dashboard widgets. The settings page always follows the WordPress site language."
+msgstr "Elige el idioma de la interfaz operativa: etiquetas de contenido, barra de filtros, notas, ventanas modales y widgets del escritorio. La página de ajustes siempre usa el idioma del sitio WordPress."
+
+msgid "Choose the language to display all labels, buttons and plugin messages. This setting is independent of WordPress language."
+msgstr "Elige el idioma para mostrar todas las etiquetas, botones y mensajes del plugin. Esta configuración es independiente del idioma de WordPress."
+
+msgid "Choose the language used throughout the Easy Labels administration interface, including settings, labels, filters, notes, modals and dashboard widgets."
+msgstr "Elija el idioma utilizado en toda la interfaz de administración de Easy Labels, incluidos los ajustes, las etiquetas, los filtros, las notas, los cuadros de diálogo y los widgets del escritorio."
+
+msgid "Choose where to use Easy Labels"
+msgstr "Elige dónde usar Easy Labels"
+
+msgid "Clear"
+msgstr "Borrar"
+
+msgid "Clear Note"
+msgstr "Borrar nota"
+
+msgid "Clear note"
+msgstr "Borrar nota"
+
+msgid "Click to remove"
+msgstr "Clic para eliminar"
+
+msgid "Clone Widget"
+msgstr "Clonar widget"
+
+msgid "Clone label"
+msgstr "Clonar etiqueta"
+
+msgid "Close"
+msgstr "Cerrar"
+
+msgid "Color"
+msgstr "Color"
+
+msgid "Column display style"
+msgstr "Estilo de visualización en columna"
+
+msgid "Complete - Show label name"
+msgstr "Completo - Mostrar nombre de etiqueta"
+
+msgid "Configure display options for labels and notes in your content lists. Choose between inline display, dedicated columns, or both modes to match your workflow."
+msgstr "Configure las opciones de visualización de etiquetas y notas en sus listas de contenido. Elija entre visualización en línea, columnas dedicadas o ambos modos para adaptarse a su flujo de trabajo."
+
+msgid "Configure system labels"
+msgstr "Configurar etiquetas del sistema"
+
+msgid "Content Labels"
+msgstr "Etiquetas de contenido"
+
+msgid "Content Type"
+msgstr "Tipo de contenido"
+
+msgid "Content Types"
+msgstr "Tipos de contenido"
+
+msgid "Content type is required"
+msgstr "El tipo de contenido es obligatorio"
+
+msgid "Content type is required for each widget"
+msgstr "Cada widget debe tener un tipo de contenido"
+
+msgid "Control who can access features"
+msgstr "Controlar quién puede acceder a las funciones"
+
+msgid "Could not assign the new label."
+msgstr "No se pudo asignar la nueva etiqueta."
+
+msgid "Could not create label"
+msgstr "No se pudo crear la etiqueta"
+
+msgid "Could not prepare a recoverable label update."
+msgstr "No se pudo preparar una actualización recuperable de la etiqueta."
+
+msgid "Could not prepare label storage."
+msgstr "No se pudo preparar el almacenamiento de etiquetas."
+
+msgid "Could not preserve an obsolete label assignment."
+msgstr "No se pudo conservar una asignación de etiqueta obsoleta."
+
+msgid "Could not recover an interrupted label update."
+msgstr "No se pudo recuperar una actualización interrumpida de la etiqueta."
+
+msgid "Could not remove the deleted term mapping."
+msgstr "No se pudo eliminar la asociación al término borrado."
+
+msgid "Could not roll back the new label."
+msgstr "No se pudo revertir la nueva etiqueta."
+
+msgid "Could not save filter order."
+msgstr "No se pudo guardar el orden de los filtros."
+
+msgid "Could not save imported settings"
+msgstr "No se pudieron guardar los ajustes importados"
+
+msgid "Could not save note."
+msgstr "No se pudo guardar la nota."
+
+msgid "Could not save settings."
+msgstr "No se pudieron guardar los ajustes."
+
+msgid "Could not synchronize taxonomy labels."
+msgstr "No se pudieron sincronizar las etiquetas de taxonomía."
+
+msgid "Could not update labels."
+msgstr "No se pudieron actualizar las etiquetas."
+
+msgid "Could not update taxonomy terms."
+msgstr "No se pudieron actualizar los términos de taxonomía."
+
+msgid "Count"
+msgstr "Recuento"
+
+msgid "Create Label"
+msgstr "Crear etiqueta"
+
+msgid "Create New Label"
+msgstr "Crear nueva etiqueta"
+
+msgid "Create a complete backup of all plugin settings including labels, permissions, and preferences. Import settings to restore or transfer configurations between sites. Note: This does not include label assignments to content."
+msgstr "Cree una copia de seguridad completa de toda la configuración del complemento, incluidas etiquetas, permisos y preferencias. Importe configuraciones para restaurar o transferir configuraciones entre sitios. Nota: Esto no incluye asignaciones de etiquetas al contenido."
+
+msgid "Create and Assign"
+msgstr "Crear y asignar"
+
+msgid "Create and manage custom labels"
+msgstr "Crear y gestionar etiquetas personalizadas"
+
+msgid "Create custom dashboard widgets"
+msgstr "Crear widgets personalizados para el panel"
+
+msgid "Create custom widgets for the WordPress dashboard to visualize your labeled content with charts and statistics. Monitor your content organization at a glance with beautiful visualizations."
+msgstr "Crea widgets personalizados para el panel de WordPress para visualizar tu contenido etiquetado con gráficos y estadísticas. Monitorea la organización de tu contenido de un vistazo con hermosas visualizaciones."
+
+msgid "Create your first dashboard widget to see real-time statistics about your labels!"
+msgstr "¡Crea tu primer widget de panel para ver estadísticas en tiempo real sobre tus etiquetas!"
+
+msgid "Create your first dashboard widget to start monitoring your labeled content."
+msgstr "Crea tu primer widget de panel para comenzar a monitorear tu contenido etiquetado."
+
+msgid "Creating label..."
+msgstr "Creando etiqueta..."
+
+msgid "Critical error. Reload the page."
+msgstr "Error crítico. Recarga la página."
+
+msgid "Current Status"
+msgstr "Estado actual"
+
+msgid "Custom labels (names, colors, borders)"
+msgstr "Etiquetas personalizadas (nombres, colores, bordes)"
+
+msgid "Customize how labels appear"
+msgstr "Personalizar cómo aparecen las etiquetas"
+
+msgid "Customize the \"All\" and \"No Label\" default filters that appear in your content lists. Enable or disable them, change names, colors, and border styles to match your design."
+msgstr "Personalice los filtros predeterminados \"Todos\" y \"Sin etiqueta\" que aparecen en sus listas de contenido. Actívelos o desactívelos, cambie nombres, colores y estilos de borde para que coincidan con su diseño."
+
+msgid "Dashboard Widgets"
+msgstr "Widgets del panel"
+
+msgid "Dashed"
+msgstr "Discontinuo"
+
+msgid "Default Labels"
+msgstr "Etiquetas predeterminadas"
+
+msgid "Default Labels Management"
+msgstr "Gestión de etiquetas predeterminadas"
+
+msgid "Default labels configuration"
+msgstr "Configuración de etiquetas predeterminadas"
+
+msgid "Define which user roles can access the plugin menu, assign labels to content, and view or edit internal notes. Administrators always have full access to all features."
+msgstr "Defina qué roles de usuario pueden acceder al menú del complemento, asignar etiquetas al contenido y ver o editar notas internas. Los administradores siempre tienen acceso completo a todas las funciones."
+
+msgid "Delete"
+msgstr "Eliminar"
+
+msgid "Display Mode"
+msgstr "Modo de visualización"
+
+msgid "Display count as fraction relative to total posts (e.g.: 3/5 instead of just 3)"
+msgstr "Mostrar contador como fracción relativa al total de entradas (p.ej.: 3/5 en lugar de solo 3)"
+
+msgid "Display percentage (2 decimals) relative to total posts next to count"
+msgstr "Mostrar porcentaje (2 decimales) relativo al total de entradas junto al contador"
+
+msgid "Donate 1€"
+msgstr "Donar 1€"
+
+msgid "Donate 3€"
+msgstr "Donar 3€"
+
+msgid "Donate 5€"
+msgstr "Donar 5€"
+
+msgid "Donut Chart"
+msgstr "Gráfico de rosquilla"
+
+msgid "Dotted"
+msgstr "Punteado"
+
+msgid "Double"
+msgstr "Doble"
+
+msgid "Download a JSON file containing all your plugin settings. This includes general settings, labels, default labels, permissions, content types, and language preferences."
+msgstr "Descargue un archivo JSON que contiene toda la configuración de su complemento. Esto incluye configuración general, etiquetas, etiquetas predeterminadas, permisos, tipos de contenido y preferencias de idioma."
+
+msgid "Drag to reorder"
+msgstr "Arrastra para reordenar"
+
+msgid "Duration (ms)"
+msgstr "Duración (ms)"
+
+msgid "Easy Labels"
+msgstr "Easy Labels"
+
+msgid "Easy Labels uses SortableJS for drag & drop functionality. Keep it updated to ensure optimal performance, security, and compatibility."
+msgstr "Easy Labels utiliza SortableJS para la funcionalidad de arrastrar y soltar. Manténgala actualizada para garantizar un rendimiento, seguridad y compatibilidad óptimos."
+
+msgid "Edit"
+msgstr "Editar"
+
+msgid "Enable \"All\" Label"
+msgstr "Activar la etiqueta «Todas»"
+
+msgid "Enable \"No Label\" Label"
+msgstr "Activar la etiqueta «Sin etiqueta»"
+
+msgid "Enable or disable the Notes column display for quick notes on content."
+msgstr "Activar o desactivar la visualización de la columna de notas para notas rápidas en el contenido."
+
+msgid "Enabled Content Types"
+msgstr "Tipos de contenido habilitados"
+
+msgid "Enabled content types"
+msgstr "Tipos de contenido habilitados"
+
+msgid "Enter label name..."
+msgstr "Ingresa el nombre de la etiqueta..."
+
+msgid "Enter the name for the \"All\" label"
+msgstr "Introduce el nombre de la etiqueta «Todas»"
+
+msgid "Enter the name for the \"No Label\" label"
+msgstr "Introduce el nombre de la etiqueta «Sin etiqueta»"
+
+msgid "Enter widget title..."
+msgstr "Introduce el título del widget..."
+
+msgid "Error adding label"
+msgstr "Error al añadir la etiqueta"
+
+msgid "Error occurred"
+msgstr "Se produjo un error"
+
+msgid "Error processing response"
+msgstr "Error al procesar la respuesta"
+
+msgid "Esiste già un'etichetta con questo nome"
+msgstr "Ya existe una etiqueta con este nombre"
+
+msgid "Etichetta creata con successo"
+msgstr "Etiqueta creada con éxito"
+
+msgid "Every label must have a name"
+msgstr "Cada etiqueta debe tener un nombre"
+
+msgid "Export Settings"
+msgstr "Exportar configuración"
+
+msgid "Export and import your settings"
+msgstr "Exportar e importar su configuración"
+
+msgid "Export failed. Please try again."
+msgstr "La exportación falló. Por favor, inténtelo de nuevo."
+
+msgid "Exporting..."
+msgstr "Exportando..."
+
+msgid "Failed to create label"
+msgstr "Error al crear la etiqueta"
+
+msgid "Failed to download Sortable.js. Please check your internet connection or server permissions."
+msgstr "Error al descargar Sortable.js. Verifique su conexión a Internet o los permisos del servidor."
+
+msgid "File name format: easy-labels-backup-YYYY-MM-DD.json"
+msgstr "Formato de nombre de archivo: easy-labels-backup-AAAA-MM-DD.json"
+
+msgid "Filter by label"
+msgstr "Filtrar por etiqueta"
+
+msgid "Filter order saved"
+msgstr "Orden de filtros guardado"
+
+msgid "General"
+msgstr "General"
+
+msgid "General Settings"
+msgstr "Configuración general"
+
+msgid "General display settings"
+msgstr "Configuración de visualización general"
+
+msgid "Help us continue developing Easy Labels"
+msgstr "Ayúdenos a seguir desarrollando Easy Labels"
+
+msgid "Help us keep Easy Labels free and growing"
+msgstr "Ayúdanos a mantener Easy Labels gratuito y en crecimiento"
+
+msgid "Hide Notes column"
+msgstr "Ocultar columna de notas"
+
+msgid "Horizontal"
+msgstr "Horizontal"
+
+msgid "How does it work?"
+msgstr "¿Cómo funciona?"
+
+msgid "Identification key"
+msgstr "Clave de identificación"
+
+msgid "If no type is selected, the label is visible on every enabled content type."
+msgstr "Si no se selecciona ningún tipo, la etiqueta es visible en todos los tipos de contenido habilitados."
+
+msgid "If no type is selected, the label will be visible on all enabled content types."
+msgstr "Si no se selecciona ningún tipo, la etiqueta será visible en todos los tipos de contenido habilitados."
+
+msgid "Il nome dell'etichetta è obbligatorio"
+msgstr "El nombre de la etiqueta es obligatorio"
+
+msgid "Import Settings"
+msgstr "Importar configuración"
+
+msgid "Import failed. Please check the file format."
+msgstr "La importación falló. Por favor, verifique el formato del archivo."
+
+msgid "Import failed. Please try again."
+msgstr "La importación falló. Por favor, inténtelo de nuevo."
+
+msgid "Importing will replace all current settings. This action cannot be undone. Consider exporting your current settings first."
+msgstr "La importación reemplazará toda la configuración actual. Esta acción no se puede deshacer. Considere exportar primero su configuración actual."
+
+msgid "Importing..."
+msgstr "Importando..."
+
+msgid "In dedicated column"
+msgstr "En columna dedicada"
+
+msgid "Inline display style"
+msgstr "Estilo de visualización en línea"
+
+msgid "Insufficient permissions"
+msgstr "Permisos insuficientes"
+
+msgid "Internal Notes"
+msgstr "Notas internas"
+
+msgid "Invalid JSON file. Please select a valid backup file."
+msgstr "Archivo JSON no válido. Por favor, seleccione un archivo de copia de seguridad válido."
+
+msgid "Invalid JSON format"
+msgstr "Formato JSON no válido"
+
+msgid "Invalid content item."
+msgstr "Elemento de contenido no válido."
+
+msgid "Invalid dashboard widget configuration"
+msgstr "Configuración del widget del escritorio no válida"
+
+msgid "Invalid dashboard widget entry"
+msgstr "Entrada de widget del escritorio no válida"
+
+msgid "Invalid dashboard widgets collection"
+msgstr "Colección de widgets del escritorio no válida"
+
+msgid "Invalid default label settings"
+msgstr "Ajustes de etiquetas predeterminadas no válidos"
+
+msgid "Invalid filter order entry"
+msgstr "Entrada del orden de filtros no válida"
+
+msgid "Invalid filter order settings"
+msgstr "Ajustes del orden de filtros no válidos"
+
+msgid "Invalid label ID"
+msgstr "ID de etiqueta no válido"
+
+msgid "Invalid label color"
+msgstr "Color de etiqueta no válido"
+
+msgid "Invalid label entry"
+msgstr "Entrada de etiqueta no válida"
+
+msgid "Invalid label post types"
+msgstr "Tipos de contenido de la etiqueta no válidos"
+
+msgid "Invalid label."
+msgstr "Etiqueta no válida."
+
+msgid "Invalid labels collection"
+msgstr "Colección de etiquetas no válida"
+
+msgid "Invalid or unavailable content type"
+msgstr "Tipo de contenido no válido o no disponible"
+
+msgid "Invalid role settings"
+msgstr "Ajustes de roles no válidos"
+
+msgid "Invalid taxonomy label configuration"
+msgstr "Configuración de etiqueta de taxonomía no válida"
+
+msgid "Invalid taxonomy label entry"
+msgstr "Entrada de etiqueta de taxonomía no válida"
+
+msgid "Invalid taxonomy labels collection"
+msgstr "Colección de etiquetas de taxonomía no válida"
+
+msgid "Invalid taxonomy term"
+msgstr "Término de taxonomía no válido"
+
+msgid "Label"
+msgstr "Etiqueta"
+
+msgid "Label Color"
+msgstr "Color de etiqueta"
+
+msgid "Label Management"
+msgstr "Gestión de etiquetas"
+
+msgid "Label Name"
+msgstr "Nombre de etiqueta"
+
+msgid "Label added successfully"
+msgstr "Etiqueta añadida correctamente"
+
+msgid "Label alternates between two colors"
+msgstr "La etiqueta alterna entre dos colores"
+
+msgid "Label color"
+msgstr "Color de etiqueta"
+
+msgid "Label color is required"
+msgstr "El color de la etiqueta es obligatorio"
+
+msgid "Label created successfully!"
+msgstr "¡Etiqueta creada con éxito!"
+
+msgid "Label display mode"
+msgstr "Modo de visualización de etiquetas"
+
+msgid "Label key"
+msgstr "Clave de etiqueta"
+
+msgid "Label maintenance is already running. Please retry shortly."
+msgstr "El mantenimiento de etiquetas ya está en curso. Vuelva a intentarlo en unos instantes."
+
+msgid "Label name"
+msgstr "Nombre de etiqueta"
+
+msgid "Label name is required"
+msgstr "El nombre de la etiqueta es obligatorio"
+
+msgid "Label name is too long"
+msgstr "El nombre de la etiqueta es demasiado largo"
+
+msgid "Label order updated"
+msgstr "Orden de etiquetas actualizado"
+
+msgid "Label removed successfully"
+msgstr "Etiqueta eliminada correctamente"
+
+msgid "Label updated successfully"
+msgstr "Etiqueta actualizada correctamente"
+
+msgid "Labels"
+msgstr "Etiquetas"
+
+msgid "Labels Order"
+msgstr "Orden de etiquetas"
+
+msgid "Labels and Internal Notes"
+msgstr "Etiquetas y notas internas"
+
+msgid "Labels and notes you created will remain unchanged"
+msgstr "Las etiquetas y notas que creaste permanecerán sin cambios"
+
+msgid "Labels to Include"
+msgstr "Etiquetas a incluir"
+
+msgid "Language"
+msgstr "Idioma"
+
+msgid "Language Settings"
+msgstr "Configuración de idioma"
+
+msgid "Language preferences"
+msgstr "Preferencias de idioma"
+
+msgid "Large Coffee"
+msgstr "Café grande"
+
+#, php-format
+msgid "Library installed - Last updated: %s"
+msgstr "Biblioteca instalada - Última actualización: %s"
+
+msgid "Link labels to categories and tags"
+msgstr "Vincular etiquetas a categorías y etiquetas"
+
+msgid "List View"
+msgstr "Vista de lista"
+
+msgid "Loading..."
+msgstr "Cargando..."
+
+msgid "Manage the default labels (\"All\" and \"No Label\") that appear in the label filters."
+msgstr "Gestiona las etiquetas predeterminadas «Todas» y «Sin etiqueta» que aparecen en los filtros."
+
+msgid "Manage third-party libraries and check system information for Easy Labels plugin."
+msgstr "Administre bibliotecas de terceros y verifique la información del sistema para el plugin Easy Labels."
+
+msgid "Maximum number of labels reached"
+msgstr "Se ha alcanzado el número máximo de etiquetas"
+
+msgid "Medium Coffee"
+msgstr "Café mediano"
+
+msgid "Menu Access"
+msgstr "Acceso al menú"
+
+msgid "Most Popular"
+msgstr "Más popular"
+
+msgid "Multi"
+msgstr "Multi"
+
+msgid "Nessuna etichetta disponibile per questo tipo di contenuto"
+msgstr "No hay etiquetas disponibles para este tipo de contenido"
+
+msgid "New Label"
+msgstr "Nueva etiqueta"
+
+msgid "New Widget"
+msgstr "Nuevo widget"
+
+msgid "Next to title (inline)"
+msgstr "Junto al título (en línea)"
+
+msgid "No Border"
+msgstr "Sin borde"
+
+msgid "No Label"
+msgstr "Sin etiqueta"
+
+msgid "No data available"
+msgstr "No hay datos disponibles"
+
+msgid "No description available"
+msgstr "No hay descripción disponible"
+
+msgid "No items found"
+msgstr "No se encontraron elementos"
+
+msgid "No items selected"
+msgstr "No hay elementos seleccionados"
+
+msgid "No labels available"
+msgstr "No hay etiquetas disponibles"
+
+msgid "No labels available for this content type"
+msgstr "No hay etiquetas disponibles para este tipo de contenido"
+
+msgid "No settings provided"
+msgstr "No se han proporcionado ajustes"
+
+msgid "No widgets created yet"
+msgstr "Aún no se han creado widgets"
+
+msgid "Non hai i permessi per creare etichette"
+msgstr "No tienes permiso para crear etiquetas"
+
+msgid "None"
+msgstr "Ninguno"
+
+msgid "None (same color as label)"
+msgstr "Ninguno (mismo color que la etiqueta)"
+
+msgid "Normalized settings are too large"
+msgstr "Los ajustes normalizados son demasiado grandes"
+
+msgid "Note cleared"
+msgstr "Nota borrada"
+
+msgid "Note saved"
+msgstr "Nota guardada"
+
+msgid "Note:"
+msgstr "Nota:"
+
+msgid "Notes"
+msgstr "Notas"
+
+msgid "Notes Column"
+msgstr "Columna de notas"
+
+msgid "Notes Management"
+msgstr "Gestión de notas"
+
+msgid "Numeric"
+msgstr "Numérico"
+
+msgid "Orientation"
+msgstr "Orientación"
+
+msgid "PHP Version"
+msgstr "Versión de PHP"
+
+msgid "Percentage"
+msgstr "Porcentaje"
+
+msgid "Permissions"
+msgstr "Roles y permisos"
+
+msgid "Pie Chart"
+msgstr "Gráfico circular"
+
+msgid "Please select a file first."
+msgstr "Por favor, seleccione primero un archivo."
+
+msgid "Please wait..."
+msgstr "Por favor espera..."
+
+msgid "Plugin Information"
+msgstr "Información del plugin"
+
+msgid "Plugin Path"
+msgstr "Ruta del plugin"
+
+msgid "Plugin Version"
+msgstr "Versión del plugin"
+
+msgid "Quick filter"
+msgstr "Filtro rápido"
+
+msgid "Radius"
+msgstr "Radio"
+
+msgid "Reduced - Only colored dot with tooltip"
+msgstr "Reducido - Solo punto coloreado con tooltip"
+
+msgid "Remove"
+msgstr "Eliminar"
+
+msgid "Remove Label"
+msgstr "Eliminar etiqueta"
+
+msgid "Remove Widget"
+msgstr "Eliminar widget"
+
+msgid "Remove label"
+msgstr "Eliminar etiqueta"
+
+msgid "Reset"
+msgstr "Restablecer"
+
+msgid "Reset to default"
+msgstr "Restablecer a predeterminado"
+
+msgid "Roles and Permissions Management"
+msgstr "Gestión de roles y permisos"
+
+msgid "Save"
+msgstr "Guardar"
+
+msgid "Save Settings"
+msgstr "Guardar configuración"
+
+msgid "Save note"
+msgstr "Guardar nota"
+
+msgid "Save settings"
+msgstr "Guardar configuración"
+
+msgid "Search labels..."
+msgstr "Buscar etiquetas..."
+
+msgid "Search term..."
+msgstr "Buscar término..."
+
+msgid "Second background color"
+msgstr "Segundo color de fondo"
+
+msgid "Second border color"
+msgstr "Segundo color del borde"
+
+msgid "Second text color"
+msgstr "Segundo color del texto"
+
+msgid "Select"
+msgstr "Seleccionar"
+
+msgid "Select a label before continuing"
+msgstr "Seleccione una etiqueta antes de continuar"
+
+msgid "Select at least one element before continuing"
+msgstr "Seleccione al menos un elemento antes de continuar"
+
+msgid "Select at least one item"
+msgstr "Selecciona al menos un elemento"
+
+msgid "Select content interface language"
+msgstr "Seleccionar el idioma de la interfaz de contenido"
+
+msgid "Select content type"
+msgstr "Seleccionar tipo de contenido"
+
+msgid "Select content types on which you want to enable labels and notes features. Custom columns and meta boxes will appear only for selected types."
+msgstr "Selecciona los tipos de contenido en los que deseas habilitar las funciones de etiquetas y notas. Las columnas personalizadas y las meta boxes aparecerán solo para los tipos seleccionados."
+
+msgid "Select interface language"
+msgstr "Seleccionar idioma de la interfaz"
+
+msgid "Select label"
+msgstr "Seleccionar etiqueta"
+
+msgid "Select labels"
+msgstr "Seleccionar etiquetas"
+
+msgid "Select taxonomy"
+msgstr "Seleccionar taxonomía"
+
+msgid "Select term"
+msgstr "Seleccionar término"
+
+msgid "Select which labels to include in this widget. Check \"All labels\" to include all available labels."
+msgstr "Selecciona qué etiquetas incluir en este widget. Marca \"Todas las etiquetas\" para incluir todas las etiquetas disponibles."
+
+msgid "Selected language will be applied to all plugin interfaces"
+msgstr "El idioma seleccionado se aplicará a todas las interfaces del plugin"
+
+msgid "Selected language will be applied to the operational interface (labels, filters, modals, widgets)"
+msgstr "El idioma seleccionado se aplicará a la interfaz operativa (etiquetas, filtros, ventanas modales y widgets)"
+
+msgid "Settings"
+msgstr "Ajustes"
+
+msgid "Settings could not be saved."
+msgstr "No se pudieron guardar los ajustes."
+
+msgid "Settings exported successfully!"
+msgstr "¡Configuración exportada con éxito!"
+
+msgid "Settings file is too large"
+msgstr "El archivo de ajustes es demasiado grande"
+
+msgid "Settings imported successfully"
+msgstr "Ajustes importados correctamente"
+
+msgid "Settings imported successfully! Reloading page..."
+msgstr "¡Configuración importada con éxito! Recargando página..."
+
+msgid "Settings saved successfully"
+msgstr "¡Configuración guardada correctamente!"
+
+msgid "Settings storage limit reached"
+msgstr "Se ha alcanzado el límite de almacenamiento de ajustes"
+
+msgid "Show Notes column"
+msgstr "Mostrar columna de notas"
+
+msgid "Show Notes column in content list"
+msgstr "Mostrar columna de notas en la lista de contenido"
+
+msgid "Show all"
+msgstr "Mostrar todo"
+
+msgid "Show dashed border"
+msgstr "Mostrar borde discontinuo"
+
+msgid "Show fraction format (e.g.: 3/5)"
+msgstr "Mostrar formato de fracción (p.ej.: 3/5)"
+
+msgid "Show percentage in filters"
+msgstr "Mostrar porcentaje en filtros"
+
+msgid "Small Coffee"
+msgstr "Café pequeño"
+
+msgid "Solid"
+msgstr "Sólido"
+
+msgid "Sortable.js updated successfully to the latest version"
+msgstr "Sortable.js actualizado con éxito a la última versión"
+
+msgid "SortableJS Library"
+msgstr "Biblioteca SortableJS"
+
+msgid "Special filter to show all content"
+msgstr "Filtro especial para mostrar todo el contenido"
+
+msgid "Special filter to show content without labels"
+msgstr "Filtro especial para mostrar contenido sin etiquetas"
+
+msgid "Statistics Cards"
+msgstr "Tarjetas de estadísticas"
+
+msgid "Support Us"
+msgstr "Apóyanos"
+
+msgid "Support our work with a medium coffee and help us maintain the plugin"
+msgstr "Apoya nuestro trabajo con un café mediano y ayúdanos a mantener el plugin"
+
+msgid "System"
+msgstr "Sistema"
+
+msgid "System Information"
+msgstr "Información del sistema"
+
+msgid "System Information & Updates"
+msgstr "Información del sistema y actualizaciones"
+
+msgid "Taxonomy Label Management"
+msgstr "Gestión de etiquetas de taxonomía"
+
+msgid "Taxonomy Labels"
+msgstr "Etiquetas de taxonomía"
+
+msgid "Taxonomy Term"
+msgstr "Término de taxonomía"
+
+msgid "Taxonomy Type"
+msgstr "Tipo de taxonomía"
+
+msgid "Taxonomy label references an invalid term"
+msgstr "La etiqueta de taxonomía hace referencia a un término no válido"
+
+msgid "Text color"
+msgstr "Color del texto"
+
+msgid "Thank you for using Easy Labels!"
+msgstr "¡Gracias por usar Easy Labels!"
+
+msgid "The identifier is generated automatically from the name."
+msgstr "El identificador se genera automáticamente a partir del nombre."
+
+msgid "The label editor could not be opened. Reload the page and try again."
+msgstr "No se pudo abrir el editor de etiquetas. Recargue la página y vuelva a intentarlo."
+
+msgid "The label will be created and configured only for the current content type."
+msgstr "La etiqueta se creará y configurará solo para el tipo de contenido actual."
+
+msgid "The plugin could not be loaded because the following files are missing. Please re-upload the complete plugin package."
+msgstr "No se pudo cargar el plugin porque faltan los siguientes archivos. Vuelva a subir el paquete completo del plugin."
+
+msgid "The selected label could not be applied."
+msgstr "No se pudo aplicar la etiqueta seleccionada."
+
+msgid "The settings page always follows the WordPress site language"
+msgstr "La página de ajustes siempre usa el idioma del sitio WordPress"
+
+msgid "The update process downloads the latest stable version from jsDelivr CDN. The library will be automatically updated during plugin activation. You can manually update it at any time using the button above."
+msgstr "El proceso de actualización descarga la última versión estable desde jsDelivr CDN. La biblioteca se actualizará automáticamente durante la activación del plugin. Puede actualizarla manualmente en cualquier momento usando el botón de arriba."
+
+msgid "Third-Party Libraries"
+msgstr "Bibliotecas de terceros"
+
+msgid "This action cannot be undone"
+msgstr "Esta acción no se puede deshacer"
+
+msgid "This content item is being updated. Please retry."
+msgstr "Este elemento de contenido se está actualizando. Vuelva a intentarlo."
+
+msgid "This setting is independent of WordPress language"
+msgstr "Esta configuración es independiente del idioma de WordPress"
+
+msgid "This will overwrite all current settings. Are you sure you want to continue?"
+msgstr "Esto sobrescribirá toda la configuración actual. ¿Está seguro de que desea continuar?"
+
+msgid "Toggle"
+msgstr "Alternar"
+
+msgid "Too many dashboard widgets in backup"
+msgstr "Hay demasiados widgets del escritorio en la copia de seguridad"
+
+msgid "Too many filter order entries in backup"
+msgstr "Hay demasiadas entradas del orden de filtros en la copia de seguridad"
+
+msgid "Too many labels in backup"
+msgstr "Hay demasiadas etiquetas en la copia de seguridad"
+
+msgid "Too many labels supplied"
+msgstr "Se han proporcionado demasiadas etiquetas"
+
+msgid "Too many taxonomy labels in backup"
+msgstr "Hay demasiadas etiquetas de taxonomía en la copia de seguridad"
+
+msgid "Total"
+msgstr "Total"
+
+msgid "Update function not available"
+msgstr "Función de actualización no disponible"
+
+msgid "Update to Latest Version"
+msgstr "Actualizar a la última versión"
+
+msgid "Upload a previously exported JSON file to restore settings. This will overwrite all current settings. Content types that don't exist on this site will be skipped automatically."
+msgstr "Cargue un archivo JSON previamente exportado para restaurar la configuración. Esto sobrescribirá toda la configuración actual. Los tipos de contenido que no existen en este sitio se omitirán automáticamente."
+
+msgid "Used internally to identify the label"
+msgstr "Usada internamente para identificar la etiqueta"
+
+msgid "User roles and permissions"
+msgstr "Roles de usuario y permisos"
+
+msgid "Validation error"
+msgstr "Error de validación"
+
+msgid "Vertical"
+msgstr "Vertical"
+
+msgid "Visible on:"
+msgstr "Visible en:"
+
+msgid "Visualization Type"
+msgstr "Tipo de visualización"
+
+msgid "Warning:"
+msgstr "Advertencia:"
+
+msgid "We are independent developers who believe in open source and create free tools for the WordPress community. Your support helps us dedicate time to improving Easy Labels with new features, bug fixes, and support. Every contribution, no matter how small, makes a difference!"
+msgstr "Somos desarrolladores independientes que creemos en el código abierto y creamos herramientas gratuitas para la comunidad de WordPress. Su apoyo nos ayuda a dedicar tiempo a mejorar Easy Labels con nuevas funciones, correcciones de errores y soporte. ¡Cada contribución, sin importar cuán pequeña, marca la diferencia!"
+
+msgid "What will be exported:"
+msgstr "Lo que se exportará:"
+
+msgid "Who can view and access the plugin configuration menu"
+msgstr "Quién puede ver y acceder al menú de configuración del plugin"
+
+msgid "Who can view and edit internal notes on content"
+msgstr "Quién puede ver y editar notas internas en el contenido"
+
+msgid "Who can view and edit labels on content"
+msgstr "Quién puede ver y editar etiquetas en el contenido"
+
+msgid "Widget Title"
+msgstr "Título del widget"
+
+msgid "Widget configuration error"
+msgstr "Error de configuración del widget"
+
+msgid "Widget title is required"
+msgstr "El título del widget es obligatorio"
+
+msgid "Widgets"
+msgstr "Widgets"
+
+msgid "WordPress Version"
+msgstr "Versión de WordPress"
+
+msgid "Write your internal notes here..."
+msgstr "Escribe tus notas internas aquí..."
+
+msgid "You cannot assign terms in this taxonomy"
+msgstr "No puede asignar términos en esta taxonomía"
+
+msgid "You cannot assign this taxonomy term."
+msgstr "No puede asignar este término de taxonomía."
+
+msgid "You do not have permission"
+msgstr "No tienes permiso"
+
+msgid "You do not have permission to view labels and notes"
+msgstr "No tienes permiso para ver etiquetas y notas"
+
+msgid "Your donations allow us to continue developing and maintaining this plugin for free. We appreciate every contribution from our community."
+msgstr "Sus donaciones nos permiten seguir desarrollando y manteniendo este plugin de forma gratuita. Agradecemos cada contribución de nuestra comunidad."
+
+msgid "Your support means the world to us and helps keep this plugin free for everyone."
+msgstr "Su apoyo significa mucho para nosotros y ayuda a mantener este plugin gratuito para todos."
+
+msgid "e.g. All, Everything, View All"
+msgstr "p.ej. Todos, Todo, Ver todo"
+
+msgid "e.g. In Progress"
+msgstr "p.ej. En progreso"
+
+msgid "e.g. No Label, Unlabeled, Without Labels"
+msgstr "p.ej. Sin etiqueta, Sin etiquetar, Sin etiquetas"
+
+msgid "items updated"
+msgstr "elementos actualizados"
+
+msgid "⚠ Library not found - Click update to download"
+msgstr "⚠ Biblioteca no encontrada - Haga clic en actualizar para descargar"
+
+msgid "✕"
+msgstr "✕"
+
+msgid "💡 Click on the + to add labels or type to search..."
+msgstr "💡 Haz clic en + para agregar etiquetas o escribe para buscar..."
+
+msgid "💡 These notes are visible only in the backend and help you organize your work."
+msgstr "💡 Estas notas son visibles solo en el backend y te ayudan a organizar tu trabajo."
+
+#, php-format
+msgid "%d label applied."
+msgid_plural "%d labels applied."
+msgstr[0] "%d etiqueta aplicada."
+msgstr[1] "%d etiquetas aplicadas."
+
+#, php-format
+msgid "%d post updated with the label"
+msgid_plural "%d posts updated with the label"
+msgstr[0] "%d entrada actualizada con la etiqueta"
+msgstr[1] "%d entradas actualizadas con la etiqueta"
+

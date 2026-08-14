@@ -1,0 +1,1175 @@
+# REDSHAPE Easy Labels - zh_CN translation
+# This file is distributed under the same license as the plugin.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: REDSHAPE Easy Labels\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/redshape-easy-labels/\n"
+"PO-Revision-Date: 2026-08-14 00:00+0000\n"
+"Last-Translator: REDSHAPE Translation Team\n"
+"Language: zh_CN\n"
+"Language-Team: Chinese (China)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: redshape-easy-labels\n"
+"X-Generator: Easy Labels build-time catalog generator\n"
+
+msgid "+ Create New Label"
+msgstr "+ 创建新标签"
+
+msgid "A label with this name already exists"
+msgstr "具有此名称的标签已存在"
+
+msgid "Access denied"
+msgstr "访问被拒绝"
+
+msgid "Active"
+msgstr "活动"
+
+msgid "Add New Label"
+msgstr "添加新标签"
+
+msgid "Add New Taxonomy Label"
+msgstr "添加新分类标签"
+
+msgid "Add New Widget"
+msgstr "添加新小部件"
+
+msgid "Add a dashed border style to visually distinguish this label"
+msgstr "添加虚线边框样式以便直观地区分此标签"
+
+msgid "Add label"
+msgstr "添加标签"
+
+msgid "Add new label"
+msgstr "添加新标签"
+
+msgid "Add note"
+msgstr "添加备注"
+
+msgid "Add unlimited labels to organize your content. Each label has a unique name, color, and can be customized for specific content types. Use drag and drop to reorder labels."
+msgstr "添加无限标签来组织您的内容。每个标签都有唯一的名称、颜色，并可为特定内容类型自定义。使用拖放重新排序标签。"
+
+msgid "Add widgets to your WordPress dashboard to view label statistics and insights at a glance."
+msgstr "将小部件添加到WordPress仪表板，一目了然地查看标签统计和见解。"
+
+msgid "Administrator:"
+msgstr "管理员："
+
+msgid "All"
+msgstr "全部"
+
+msgid "All labels"
+msgstr "所有标签"
+
+msgid "All labels are already assigned"
+msgstr "所有标签都已分配"
+
+msgid "Always has full access"
+msgstr "始终拥有完全访问权限"
+
+msgid "Apply"
+msgstr "应用"
+
+msgid "Apply label"
+msgstr "应用标签"
+
+msgid "Apply label to selected"
+msgstr "将标签应用于选定项"
+
+msgid "Are you sure you want to clear this note?"
+msgstr "您确定要清除此备注吗？"
+
+msgid "Are you sure you want to remove this label from settings? This action cannot be undone."
+msgstr "确定要从设置中删除此标签吗？此操作无法撤销。"
+
+msgid "Are you sure you want to remove this label?"
+msgstr "您确定要删除此标签吗？"
+
+msgid "Are you sure you want to remove this widget?"
+msgstr "确定要删除此小工具吗？"
+
+msgid "Are you sure you want to reset the default values for this label?"
+msgstr "您确定要重置此标签的默认值吗？"
+
+msgid "Are you sure?"
+msgstr "您确定吗？"
+
+msgid "Associate labels with specific WordPress categories and tags. When a post belongs to a linked taxonomy term, the corresponding label is automatically applied, letting you manage content organization through your existing taxonomy structure."
+msgstr "将标签与特定的 WordPress 分类和标记关联。当内容属于关联的分类术语时，相应的标签会自动应用。"
+
+msgid "Backup & Restore"
+msgstr "备份与恢复"
+
+msgid "Backup & Restore Settings"
+msgstr "备份和恢复设置"
+
+msgid "Bar Chart"
+msgstr "条形图"
+
+msgid "Become a super supporter with a large coffee and fuel major improvements"
+msgstr "用大杯咖啡成为超级支持者，推动重大改进"
+
+msgid "Blinking effect"
+msgstr "闪烁效果"
+
+msgid "Border Color"
+msgstr "边框颜色"
+
+msgid "Border Style"
+msgstr "边框样式"
+
+msgid "Border radius (px)"
+msgstr "圆角半径（像素）"
+
+msgid "Both"
+msgstr "两者"
+
+msgid "Both modes"
+msgstr "两种模式"
+
+msgid "Buy us a small coffee to keep us energized while coding new features"
+msgstr "请我们喝一杯小咖啡，让我们在编写新功能时保持活力"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Change language anytime without losing your data"
+msgstr "随时更改语言而不会丢失数据"
+
+msgid "Check for updates"
+msgstr "检查更新"
+
+msgid "Check system information for Easy Labels plugin."
+msgstr "查看 Easy Labels 插件的系统信息。"
+
+msgid "Choose File"
+msgstr "选择文件"
+
+msgid "Choose how to display labels in dedicated column."
+msgstr "选择如何在专用列中显示标签。"
+
+msgid "Choose how to display labels in posts/pages list."
+msgstr "选择如何在文章/页面列表中显示标签。"
+
+msgid "Choose how to display labels next to title."
+msgstr "选择如何在标题旁边显示标签。"
+
+msgid "Choose the language for the operational interface: content labels, filter bar, notes, modals and dashboard widgets. The settings page always follows the WordPress site language."
+msgstr "选择操作界面的语言，包括内容标签、筛选栏、备注、模态窗口和仪表盘小工具。设置页面始终使用 WordPress 站点语言。"
+
+msgid "Choose the language to display all labels, buttons and plugin messages. This setting is independent of WordPress language."
+msgstr "选择显示所有标签、按钮和插件消息的语言。此设置独立于 WordPress 语言。"
+
+msgid "Choose the language used throughout the Easy Labels administration interface, including settings, labels, filters, notes, modals and dashboard widgets."
+msgstr "选择 Easy Labels 整个管理界面使用的语言，包括设置、标签、筛选器、备注、模态窗口和仪表盘小工具。"
+
+msgid "Choose where to use Easy Labels"
+msgstr "选择在哪里使用 Easy Labels"
+
+msgid "Clear"
+msgstr "清除"
+
+msgid "Clear Note"
+msgstr "清除备注"
+
+msgid "Clear note"
+msgstr "清除备注"
+
+msgid "Click to remove"
+msgstr "点击移除"
+
+msgid "Clone Widget"
+msgstr "克隆小部件"
+
+msgid "Clone label"
+msgstr "克隆标签"
+
+msgid "Close"
+msgstr "关闭"
+
+msgid "Color"
+msgstr "颜色"
+
+msgid "Column display style"
+msgstr "列显示样式"
+
+msgid "Complete - Show label name"
+msgstr "完整 - 显示标签名称"
+
+msgid "Configure display options for labels and notes in your content lists. Choose between inline display, dedicated columns, or both modes to match your workflow."
+msgstr "配置内容列表中标签和备注的显示选项。选择内联显示、专用列或两种模式以匹配您的工作流程。"
+
+msgid "Configure system labels"
+msgstr "配置系统标签"
+
+msgid "Content Labels"
+msgstr "内容标签"
+
+msgid "Content Type"
+msgstr "内容类型"
+
+msgid "Content Types"
+msgstr "内容类型"
+
+msgid "Content type is required"
+msgstr "必须指定内容类型"
+
+msgid "Content type is required for each widget"
+msgstr "每个小工具都必须指定内容类型"
+
+msgid "Control who can access features"
+msgstr "控制谁可以访问功能"
+
+msgid "Could not assign the new label."
+msgstr "无法分配新标签。"
+
+msgid "Could not create label"
+msgstr "无法创建标签"
+
+msgid "Could not prepare a recoverable label update."
+msgstr "无法准备可恢复的标签更新。"
+
+msgid "Could not prepare label storage."
+msgstr "无法准备标签存储。"
+
+msgid "Could not preserve an obsolete label assignment."
+msgstr "无法保留已过时的标签分配。"
+
+msgid "Could not recover an interrupted label update."
+msgstr "无法恢复中断的标签更新。"
+
+msgid "Could not remove the deleted term mapping."
+msgstr "无法移除已删除项目的映射。"
+
+msgid "Could not roll back the new label."
+msgstr "无法回滚新标签。"
+
+msgid "Could not save filter order."
+msgstr "无法保存筛选器顺序。"
+
+msgid "Could not save imported settings"
+msgstr "无法保存导入的设置"
+
+msgid "Could not save note."
+msgstr "无法保存备注。"
+
+msgid "Could not save settings."
+msgstr "无法保存设置。"
+
+msgid "Could not synchronize taxonomy labels."
+msgstr "无法同步分类法标签。"
+
+msgid "Could not update labels."
+msgstr "无法更新标签。"
+
+msgid "Could not update taxonomy terms."
+msgstr "无法更新分类法项目。"
+
+msgid "Count"
+msgstr "数量"
+
+msgid "Create Label"
+msgstr "创建标签"
+
+msgid "Create New Label"
+msgstr "创建新标签"
+
+msgid "Create a complete backup of all plugin settings including labels, permissions, and preferences. Import settings to restore or transfer configurations between sites. Note: This does not include label assignments to content."
+msgstr "创建包括标签、权限和偏好在内的所有插件设置的完整备份。导入设置以在站点之间恢复或转移配置。注意：这不包括内容的标签分配。"
+
+msgid "Create and Assign"
+msgstr "创建并分配"
+
+msgid "Create and manage custom labels"
+msgstr "创建和管理自定义标签"
+
+msgid "Create custom dashboard widgets"
+msgstr "创建自定义仪表板小部件"
+
+msgid "Create custom widgets for the WordPress dashboard to visualize your labeled content with charts and statistics. Monitor your content organization at a glance with beautiful visualizations."
+msgstr "为WordPress仪表板创建自定义小部件，以通过图表和统计数据可视化您的标记内容。通过精美的可视化一目了然地监控您的内容组织。"
+
+msgid "Create your first dashboard widget to see real-time statistics about your labels!"
+msgstr "创建您的第一个仪表板小部件以实时查看标签统计信息！"
+
+msgid "Create your first dashboard widget to start monitoring your labeled content."
+msgstr "创建您的第一个仪表板小部件以开始监控您的标记内容。"
+
+msgid "Creating label..."
+msgstr "创建标签中..."
+
+msgid "Critical error. Reload the page."
+msgstr "严重错误。请重新加载页面。"
+
+msgid "Current Status"
+msgstr "当前状态"
+
+msgid "Custom labels (names, colors, borders)"
+msgstr "自定义标签（名称、颜色、边框）"
+
+msgid "Customize how labels appear"
+msgstr "自定义标签显示方式"
+
+msgid "Customize the \"All\" and \"No Label\" default filters that appear in your content lists. Enable or disable them, change names, colors, and border styles to match your design."
+msgstr "自定义出现在内容列表中的\"全部\"和\"无标签\"默认过滤器。启用或禁用它们，更改名称、颜色和边框样式以匹配您的设计。"
+
+msgid "Dashboard Widgets"
+msgstr "仪表板小部件"
+
+msgid "Dashed"
+msgstr "虚线"
+
+msgid "Default Labels"
+msgstr "默认标签"
+
+msgid "Default Labels Management"
+msgstr "默认标签管理"
+
+msgid "Default labels configuration"
+msgstr "默认标签配置"
+
+msgid "Define which user roles can access the plugin menu, assign labels to content, and view or edit internal notes. Administrators always have full access to all features."
+msgstr "定义哪些用户角色可以访问插件菜单、为内容分配标签以及查看或编辑内部备注。管理员始终拥有对所有功能的完全访问权限。"
+
+msgid "Delete"
+msgstr "删除"
+
+msgid "Display Mode"
+msgstr "显示模式"
+
+msgid "Display count as fraction relative to total posts (e.g.: 3/5 instead of just 3)"
+msgstr "将计数显示为相对于总文章数的分数（例如：3/5而不是仅3）"
+
+msgid "Display percentage (2 decimals) relative to total posts next to count"
+msgstr "在计数旁边显示相对于总文章数的百分比（2位小数）"
+
+msgid "Donate 1€"
+msgstr "捐赠 1€"
+
+msgid "Donate 3€"
+msgstr "捐赠 3€"
+
+msgid "Donate 5€"
+msgstr "捐赠 5€"
+
+msgid "Donut Chart"
+msgstr "圆环图"
+
+msgid "Dotted"
+msgstr "点线"
+
+msgid "Double"
+msgstr "双线"
+
+msgid "Download a JSON file containing all your plugin settings. This includes general settings, labels, default labels, permissions, content types, and language preferences."
+msgstr "下载包含所有插件设置的JSON文件。包括常规设置、标签、默认标签、权限、内容类型和语言偏好。"
+
+msgid "Drag to reorder"
+msgstr "拖动以重新排序"
+
+msgid "Duration (ms)"
+msgstr "持续时间（毫秒）"
+
+msgid "Easy Labels"
+msgstr "Easy Labels"
+
+msgid "Easy Labels uses SortableJS for drag & drop functionality. Keep it updated to ensure optimal performance, security, and compatibility."
+msgstr "Easy Labels 使用 SortableJS 实现拖放功能。保持更新以确保最佳性能、安全性和兼容性。"
+
+msgid "Edit"
+msgstr "编辑"
+
+msgid "Enable \"All\" Label"
+msgstr "启用\"全部\"标签"
+
+msgid "Enable \"No Label\" Label"
+msgstr "启用\"无标签\"标签"
+
+msgid "Enable or disable the Notes column display for quick notes on content."
+msgstr "启用或禁用备注列显示以快速记录内容备注。"
+
+msgid "Enabled Content Types"
+msgstr "启用的内容类型"
+
+msgid "Enabled content types"
+msgstr "已启用的内容类型"
+
+msgid "Enter label name..."
+msgstr "输入标签名称..."
+
+msgid "Enter the name for the \"All\" label"
+msgstr "输入\"全部\"标签的名称"
+
+msgid "Enter the name for the \"No Label\" label"
+msgstr "输入\"无标签\"标签的名称"
+
+msgid "Enter widget title..."
+msgstr "输入小部件标题..."
+
+msgid "Error adding label"
+msgstr "添加标签时出错"
+
+msgid "Error occurred"
+msgstr "发生错误"
+
+msgid "Error processing response"
+msgstr "处理响应时出错"
+
+msgid "Esiste già un'etichetta con questo nome"
+msgstr "已存在同名标签"
+
+msgid "Etichetta creata con successo"
+msgstr "标签创建成功"
+
+msgid "Every label must have a name"
+msgstr "每个标签都必须有名称"
+
+msgid "Export Settings"
+msgstr "导出设置"
+
+msgid "Export and import your settings"
+msgstr "导出和导入您的设置"
+
+msgid "Export failed. Please try again."
+msgstr "导出失败。请重试。"
+
+msgid "Exporting..."
+msgstr "正在导出..."
+
+msgid "Failed to create label"
+msgstr "创建标签失败"
+
+msgid "Failed to download Sortable.js. Please check your internet connection or server permissions."
+msgstr "下载 Sortable.js 失败。请检查您的互联网连接或服务器权限。"
+
+msgid "File name format: easy-labels-backup-YYYY-MM-DD.json"
+msgstr "文件名格式：easy-labels-backup-YYYY-MM-DD.json"
+
+msgid "Filter by label"
+msgstr "按标签过滤"
+
+msgid "Filter order saved"
+msgstr "筛选顺序已保存"
+
+msgid "General"
+msgstr "常规"
+
+msgid "General Settings"
+msgstr "常规设置"
+
+msgid "General display settings"
+msgstr "常规显示设置"
+
+msgid "Help us continue developing Easy Labels"
+msgstr "帮助我们继续开发 Easy Labels"
+
+msgid "Help us keep Easy Labels free and growing"
+msgstr "帮助我们保持 Easy Labels 免费和成长"
+
+msgid "Hide Notes column"
+msgstr "隐藏备注列"
+
+msgid "Horizontal"
+msgstr "水平"
+
+msgid "How does it work?"
+msgstr "如何工作？"
+
+msgid "Identification key"
+msgstr "识别键"
+
+msgid "If no type is selected, the label is visible on every enabled content type."
+msgstr "如果未选择类型，该标签会显示在所有已启用的内容类型中。"
+
+msgid "If no type is selected, the label will be visible on all enabled content types."
+msgstr "如果未选择类型，标签将在所有启用的内容类型上可见。"
+
+msgid "Il nome dell'etichetta è obbligatorio"
+msgstr "标签名称为必填项"
+
+msgid "Import Settings"
+msgstr "导入设置"
+
+msgid "Import failed. Please check the file format."
+msgstr "导入失败。请检查文件格式。"
+
+msgid "Import failed. Please try again."
+msgstr "导入失败。请重试。"
+
+msgid "Importing will replace all current settings. This action cannot be undone. Consider exporting your current settings first."
+msgstr "导入将替换所有当前设置。此操作无法撤消。请考虑先导出当前设置。"
+
+msgid "Importing..."
+msgstr "正在导入..."
+
+msgid "In dedicated column"
+msgstr "在专用列中"
+
+msgid "Inline display style"
+msgstr "内联显示样式"
+
+msgid "Insufficient permissions"
+msgstr "权限不足"
+
+msgid "Internal Notes"
+msgstr "内部备注"
+
+msgid "Invalid JSON file. Please select a valid backup file."
+msgstr "无效的JSON文件。请选择有效的备份文件。"
+
+msgid "Invalid JSON format"
+msgstr "JSON 格式无效"
+
+msgid "Invalid content item."
+msgstr "内容项目无效。"
+
+msgid "Invalid dashboard widget configuration"
+msgstr "仪表盘小工具配置无效"
+
+msgid "Invalid dashboard widget entry"
+msgstr "仪表盘小工具条目无效"
+
+msgid "Invalid dashboard widgets collection"
+msgstr "仪表盘小工具集合无效"
+
+msgid "Invalid default label settings"
+msgstr "默认标签设置无效"
+
+msgid "Invalid filter order entry"
+msgstr "筛选器顺序条目无效"
+
+msgid "Invalid filter order settings"
+msgstr "筛选器顺序设置无效"
+
+msgid "Invalid label ID"
+msgstr "标签 ID 无效"
+
+msgid "Invalid label color"
+msgstr "标签颜色无效"
+
+msgid "Invalid label entry"
+msgstr "标签条目无效"
+
+msgid "Invalid label post types"
+msgstr "标签的内容类型无效"
+
+msgid "Invalid label."
+msgstr "标签无效。"
+
+msgid "Invalid labels collection"
+msgstr "标签集合无效"
+
+msgid "Invalid or unavailable content type"
+msgstr "内容类型无效或不可用"
+
+msgid "Invalid role settings"
+msgstr "角色设置无效"
+
+msgid "Invalid taxonomy label configuration"
+msgstr "分类法标签配置无效"
+
+msgid "Invalid taxonomy label entry"
+msgstr "分类法标签条目无效"
+
+msgid "Invalid taxonomy labels collection"
+msgstr "分类法标签集合无效"
+
+msgid "Invalid taxonomy term"
+msgstr "分类法项目无效"
+
+msgid "Label"
+msgstr "标签"
+
+msgid "Label Color"
+msgstr "标签颜色"
+
+msgid "Label Management"
+msgstr "标签管理"
+
+msgid "Label Name"
+msgstr "标签名称"
+
+msgid "Label added successfully"
+msgstr "标签添加成功"
+
+msgid "Label alternates between two colors"
+msgstr "标签在两种颜色之间交替显示"
+
+msgid "Label color"
+msgstr "标签颜色"
+
+msgid "Label color is required"
+msgstr "必须指定标签颜色"
+
+msgid "Label created successfully!"
+msgstr "标签创建成功！"
+
+msgid "Label display mode"
+msgstr "标签显示模式"
+
+msgid "Label key"
+msgstr "标签键"
+
+msgid "Label maintenance is already running. Please retry shortly."
+msgstr "标签维护正在运行，请稍后重试。"
+
+msgid "Label name"
+msgstr "标签名称"
+
+msgid "Label name is required"
+msgstr "标签名称为必填项"
+
+msgid "Label name is too long"
+msgstr "标签名称过长"
+
+msgid "Label order updated"
+msgstr "标签顺序已更新"
+
+msgid "Label removed successfully"
+msgstr "标签删除成功"
+
+msgid "Label updated successfully"
+msgstr "标签更新成功"
+
+msgid "Labels"
+msgstr "标签"
+
+msgid "Labels Order"
+msgstr "标签顺序"
+
+msgid "Labels and Internal Notes"
+msgstr "标签和内部备注"
+
+msgid "Labels and notes you created will remain unchanged"
+msgstr "您创建的标签和备注将保持不变"
+
+msgid "Labels to Include"
+msgstr "要包含的标签"
+
+msgid "Language"
+msgstr "语言"
+
+msgid "Language Settings"
+msgstr "语言设置"
+
+msgid "Language preferences"
+msgstr "语言偏好"
+
+msgid "Large Coffee"
+msgstr "大杯咖啡"
+
+#, php-format
+msgid "Library installed - Last updated: %s"
+msgstr "库已安装 - 最后更新：%s"
+
+msgid "Link labels to categories and tags"
+msgstr "将标签链接到分类和标记"
+
+msgid "List View"
+msgstr "列表视图"
+
+msgid "Loading..."
+msgstr "加载中..."
+
+msgid "Manage the default labels (\"All\" and \"No Label\") that appear in the label filters."
+msgstr "管理标签过滤器中显示的默认标签（\"全部\"和\"无标签\"）。"
+
+msgid "Manage third-party libraries and check system information for Easy Labels plugin."
+msgstr "管理第三方库并检查 Easy Labels 插件的系统信息。"
+
+msgid "Maximum number of labels reached"
+msgstr "已达到标签数量上限"
+
+msgid "Medium Coffee"
+msgstr "中杯咖啡"
+
+msgid "Menu Access"
+msgstr "菜单访问"
+
+msgid "Most Popular"
+msgstr "最受欢迎"
+
+msgid "Multi"
+msgstr "多选"
+
+msgid "Nessuna etichetta disponibile per questo tipo di contenuto"
+msgstr "此内容类型没有可用标签"
+
+msgid "New Label"
+msgstr "新标签"
+
+msgid "New Widget"
+msgstr "新建小工具"
+
+msgid "Next to title (inline)"
+msgstr "标题旁边（内联）"
+
+msgid "No Border"
+msgstr "无边框"
+
+msgid "No Label"
+msgstr "无标签"
+
+msgid "No data available"
+msgstr "暂无数据"
+
+msgid "No description available"
+msgstr "无描述"
+
+msgid "No items found"
+msgstr "未找到项目"
+
+msgid "No items selected"
+msgstr "未选择项目"
+
+msgid "No labels available"
+msgstr "无可用标签"
+
+msgid "No labels available for this content type"
+msgstr "此内容类型没有可用标签"
+
+msgid "No settings provided"
+msgstr "未提供设置"
+
+msgid "No widgets created yet"
+msgstr "尚未创建小部件"
+
+msgid "Non hai i permessi per creare etichette"
+msgstr "您没有创建标签的权限"
+
+msgid "None"
+msgstr "无"
+
+msgid "None (same color as label)"
+msgstr "无（与标签颜色相同）"
+
+msgid "Normalized settings are too large"
+msgstr "规范化后的设置过大"
+
+msgid "Note cleared"
+msgstr "备注已清除"
+
+msgid "Note saved"
+msgstr "备注已保存"
+
+msgid "Note:"
+msgstr "注意："
+
+msgid "Notes"
+msgstr "备注"
+
+msgid "Notes Column"
+msgstr "备注列"
+
+msgid "Notes Management"
+msgstr "备注管理"
+
+msgid "Numeric"
+msgstr "数字"
+
+msgid "Orientation"
+msgstr "方向"
+
+msgid "PHP Version"
+msgstr "PHP 版本"
+
+msgid "Percentage"
+msgstr "百分比"
+
+msgid "Permissions"
+msgstr "角色和权限"
+
+msgid "Pie Chart"
+msgstr "饼图"
+
+msgid "Please select a file first."
+msgstr "请先选择一个文件。"
+
+msgid "Please wait..."
+msgstr "请稍候..."
+
+msgid "Plugin Information"
+msgstr "插件信息"
+
+msgid "Plugin Path"
+msgstr "插件路径"
+
+msgid "Plugin Version"
+msgstr "插件版本"
+
+msgid "Quick filter"
+msgstr "快速过滤"
+
+msgid "Radius"
+msgstr "圆角半径"
+
+msgid "Reduced - Only colored dot with tooltip"
+msgstr "简化 - 仅显示带提示的彩色点"
+
+msgid "Remove"
+msgstr "删除"
+
+msgid "Remove Label"
+msgstr "删除标签"
+
+msgid "Remove Widget"
+msgstr "删除小部件"
+
+msgid "Remove label"
+msgstr "删除标签"
+
+msgid "Reset"
+msgstr "重置"
+
+msgid "Reset to default"
+msgstr "恢复默认值"
+
+msgid "Roles and Permissions Management"
+msgstr "角色和权限管理"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "Save Settings"
+msgstr "保存设置"
+
+msgid "Save note"
+msgstr "保存备注"
+
+msgid "Save settings"
+msgstr "保存设置"
+
+msgid "Search labels..."
+msgstr "搜索标签..."
+
+msgid "Search term..."
+msgstr "搜索术语..."
+
+msgid "Second background color"
+msgstr "第二背景色"
+
+msgid "Second border color"
+msgstr "第二边框色"
+
+msgid "Second text color"
+msgstr "第二文字颜色"
+
+msgid "Select"
+msgstr "选择"
+
+msgid "Select a label before continuing"
+msgstr "请先选择标签再继续"
+
+msgid "Select at least one element before continuing"
+msgstr "请至少选择一个元素再继续"
+
+msgid "Select at least one item"
+msgstr "至少选择一项"
+
+msgid "Select content interface language"
+msgstr "选择内容界面语言"
+
+msgid "Select content type"
+msgstr "选择内容类型"
+
+msgid "Select content types on which you want to enable labels and notes features. Custom columns and meta boxes will appear only for selected types."
+msgstr "选择要启用标签和备注功能的内容类型。自定义列和元框仅对选定的类型显示。"
+
+msgid "Select interface language"
+msgstr "选择界面语言"
+
+msgid "Select label"
+msgstr "选择标签"
+
+msgid "Select labels"
+msgstr "选择标签"
+
+msgid "Select taxonomy"
+msgstr "选择分类"
+
+msgid "Select term"
+msgstr "选择术语"
+
+msgid "Select which labels to include in this widget. Check \"All labels\" to include all available labels."
+msgstr "选择要在此小部件中包含的标签。选中\"所有标签\"以包含所有可用标签。"
+
+msgid "Selected language will be applied to all plugin interfaces"
+msgstr "选定的语言将应用于所有插件界面"
+
+msgid "Selected language will be applied to the operational interface (labels, filters, modals, widgets)"
+msgstr "所选语言将应用于操作界面（标签、筛选器、模态窗口和小工具）"
+
+msgid "Settings"
+msgstr "设置"
+
+msgid "Settings could not be saved."
+msgstr "无法保存设置。"
+
+msgid "Settings exported successfully!"
+msgstr "设置导出成功！"
+
+msgid "Settings file is too large"
+msgstr "设置文件过大"
+
+msgid "Settings imported successfully"
+msgstr "设置导入成功"
+
+msgid "Settings imported successfully! Reloading page..."
+msgstr "设置导入成功！正在重新加载页面..."
+
+msgid "Settings saved successfully"
+msgstr "设置保存成功！"
+
+msgid "Settings storage limit reached"
+msgstr "已达到设置存储上限"
+
+msgid "Show Notes column"
+msgstr "显示备注列"
+
+msgid "Show Notes column in content list"
+msgstr "在内容列表中显示备注列"
+
+msgid "Show all"
+msgstr "显示全部"
+
+msgid "Show dashed border"
+msgstr "显示虚线边框"
+
+msgid "Show fraction format (e.g.: 3/5)"
+msgstr "显示分数格式（例如：3/5）"
+
+msgid "Show percentage in filters"
+msgstr "在过滤器中显示百分比"
+
+msgid "Small Coffee"
+msgstr "小杯咖啡"
+
+msgid "Solid"
+msgstr "实线"
+
+msgid "Sortable.js updated successfully to the latest version"
+msgstr "Sortable.js 已成功更新到最新版本"
+
+msgid "SortableJS Library"
+msgstr "SortableJS 库"
+
+msgid "Special filter to show all content"
+msgstr "用于显示全部内容的特殊筛选器"
+
+msgid "Special filter to show content without labels"
+msgstr "用于显示无标签内容的特殊筛选器"
+
+msgid "Statistics Cards"
+msgstr "统计卡片"
+
+msgid "Support Us"
+msgstr "支持我们"
+
+msgid "Support our work with a medium coffee and help us maintain the plugin"
+msgstr "用中杯咖啡支持我们的工作，帮助我们维护插件"
+
+msgid "System"
+msgstr "系统"
+
+msgid "System Information"
+msgstr "系统信息"
+
+msgid "System Information & Updates"
+msgstr "系统信息和更新"
+
+msgid "Taxonomy Label Management"
+msgstr "分类标签管理"
+
+msgid "Taxonomy Labels"
+msgstr "分类标签"
+
+msgid "Taxonomy Term"
+msgstr "分类术语"
+
+msgid "Taxonomy Type"
+msgstr "分类类型"
+
+msgid "Taxonomy label references an invalid term"
+msgstr "分类法标签引用了无效项目"
+
+msgid "Text color"
+msgstr "文字颜色"
+
+msgid "Thank you for using Easy Labels!"
+msgstr "感谢使用 Easy Labels！"
+
+msgid "The identifier is generated automatically from the name."
+msgstr "标识符会根据名称自动生成。"
+
+msgid "The label editor could not be opened. Reload the page and try again."
+msgstr "无法打开标签编辑器。请重新加载页面后重试。"
+
+msgid "The label will be created and configured only for the current content type."
+msgstr "标签将被创建并仅针对当前内容类型进行配置。"
+
+msgid "The plugin could not be loaded because the following files are missing. Please re-upload the complete plugin package."
+msgstr "由于缺少必要文件，无法加载插件。请重新上传完整的插件包。"
+
+msgid "The selected label could not be applied."
+msgstr "无法应用所选标签。"
+
+msgid "The settings page always follows the WordPress site language"
+msgstr "设置页面始终使用 WordPress 站点语言"
+
+msgid "The update process downloads the latest stable version from jsDelivr CDN. The library will be automatically updated during plugin activation. You can manually update it at any time using the button above."
+msgstr "更新过程从 jsDelivr CDN 下载最新稳定版本。该库将在插件激活期间自动更新。您可以随时使用上面的按钮手动更新。"
+
+msgid "Third-Party Libraries"
+msgstr "第三方库"
+
+msgid "This action cannot be undone"
+msgstr "此操作无法撤消"
+
+msgid "This content item is being updated. Please retry."
+msgstr "此内容项目正在更新，请重试。"
+
+msgid "This setting is independent of WordPress language"
+msgstr "此设置独立于 WordPress 语言"
+
+msgid "This will overwrite all current settings. Are you sure you want to continue?"
+msgstr "这将覆盖所有当前设置。您确定要继续吗？"
+
+msgid "Toggle"
+msgstr "切换"
+
+msgid "Too many dashboard widgets in backup"
+msgstr "备份中的仪表盘小工具过多"
+
+msgid "Too many filter order entries in backup"
+msgstr "备份中的筛选器顺序条目过多"
+
+msgid "Too many labels in backup"
+msgstr "备份中的标签过多"
+
+msgid "Too many labels supplied"
+msgstr "提供的标签过多"
+
+msgid "Too many taxonomy labels in backup"
+msgstr "备份中的分类法标签过多"
+
+msgid "Total"
+msgstr "总计"
+
+msgid "Update function not available"
+msgstr "更新功能不可用"
+
+msgid "Update to Latest Version"
+msgstr "更新到最新版本"
+
+msgid "Upload a previously exported JSON file to restore settings. This will overwrite all current settings. Content types that don't exist on this site will be skipped automatically."
+msgstr "上传先前导出的JSON文件以恢复设置。这将覆盖所有当前设置。此站点上不存在的内容类型将自动跳过。"
+
+msgid "Used internally to identify the label"
+msgstr "内部用于识别标签"
+
+msgid "User roles and permissions"
+msgstr "用户角色和权限"
+
+msgid "Validation error"
+msgstr "验证错误"
+
+msgid "Vertical"
+msgstr "垂直"
+
+msgid "Visible on:"
+msgstr "可见于："
+
+msgid "Visualization Type"
+msgstr "可视化类型"
+
+msgid "Warning:"
+msgstr "警告："
+
+msgid "We are independent developers who believe in open source and create free tools for the WordPress community. Your support helps us dedicate time to improving Easy Labels with new features, bug fixes, and support. Every contribution, no matter how small, makes a difference!"
+msgstr "我们是相信开源的独立开发者，为 WordPress 社区创建免费工具。您的支持帮助我们投入时间改进 Easy Labels，添加新功能、修复错误并提供支持。每一份贡献，无论多小，都很重要！"
+
+msgid "What will be exported:"
+msgstr "将导出的内容："
+
+msgid "Who can view and access the plugin configuration menu"
+msgstr "谁可以查看和访问插件配置菜单"
+
+msgid "Who can view and edit internal notes on content"
+msgstr "谁可以查看和编辑内容上的内部备注"
+
+msgid "Who can view and edit labels on content"
+msgstr "谁可以查看和编辑内容上的标签"
+
+msgid "Widget Title"
+msgstr "小部件标题"
+
+msgid "Widget configuration error"
+msgstr "小工具配置错误"
+
+msgid "Widget title is required"
+msgstr "必须填写小工具标题"
+
+msgid "Widgets"
+msgstr "小部件"
+
+msgid "WordPress Version"
+msgstr "WordPress 版本"
+
+msgid "Write your internal notes here..."
+msgstr "在此写下您的内部备注..."
+
+msgid "You cannot assign terms in this taxonomy"
+msgstr "您无法分配此分类法中的项目"
+
+msgid "You cannot assign this taxonomy term."
+msgstr "您无法分配此分类法项目。"
+
+msgid "You do not have permission"
+msgstr "您没有权限"
+
+msgid "You do not have permission to view labels and notes"
+msgstr "您没有权限查看标签和备注"
+
+msgid "Your donations allow us to continue developing and maintaining this plugin for free. We appreciate every contribution from our community."
+msgstr "您的捐助让我们能够继续免费开发和维护此插件。我们感谢社区的每一份支持。"
+
+msgid "Your support means the world to us and helps keep this plugin free for everyone."
+msgstr "您的支持对我们意义重大，有助于保持此插件对所有人免费。"
+
+msgid "e.g. All, Everything, View All"
+msgstr "例如：全部、所有内容、查看全部"
+
+msgid "e.g. In Progress"
+msgstr "例如：进行中"
+
+msgid "e.g. No Label, Unlabeled, Without Labels"
+msgstr "例如：无标签、未标记、没有标签"
+
+msgid "items updated"
+msgstr "项目已更新"
+
+msgid "⚠ Library not found - Click update to download"
+msgstr "⚠ 未找到库 - 点击更新以下载"
+
+msgid "✕"
+msgstr "✕"
+
+msgid "💡 Click on the + to add labels or type to search..."
+msgstr "💡 点击+添加标签或输入搜索..."
+
+msgid "💡 These notes are visible only in the backend and help you organize your work."
+msgstr "💡 这些备注仅在后台可见，帮助您组织工作。"
+
+#, php-format
+msgid "%d label applied."
+msgid_plural "%d labels applied."
+msgstr[0] "已应用 %d 个标签。"
+
+#, php-format
+msgid "%d post updated with the label"
+msgid_plural "%d posts updated with the label"
+msgstr[0] "已用该标签更新 %d 篇内容"
+
