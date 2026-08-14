@@ -94,6 +94,7 @@ Toggle the Multi switch in the quick filters to enable multi-select mode. Click 
 == Changelog ==
 
 = 1.6.0 =
+* New: remove a selected label in bulk from chosen content items
 * Fix: keep the bulk label selector available after filtering the content list
 * Fix: restore inline labels immediately after saving a WordPress Quick Edit row
 * Fix: keep the quick filter in place when WordPress pagination appears or disappears

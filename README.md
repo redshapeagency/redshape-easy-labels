@@ -14,7 +14,7 @@ Labels and notes are never shown on the public website.
 - Add internal notes to content for editorial collaboration.
 - Filter content instantly from the list table with draggable quick filters.
 - Combine multiple labels with `AND` or `OR` logic.
-- Apply labels in bulk from the WordPress content list.
+- Apply or remove labels in bulk from the WordPress content list.
 - Configure the default `All` and `No Label` filters.
 - Build dashboard widgets using pie, donut, bar, list, or statistics views.
 - Click dashboard data to open the corresponding filtered content list.
@@ -43,7 +43,7 @@ Labels and notes are never shown on the public website.
 2. In **Post Types**, enable posts, pages, or supported custom post types.
 3. Open a content item and assign labels from the Easy Labels meta box.
 4. Use the quick-filter bar in the content list to filter by label.
-5. Use **Bulk actions** to assign labels to multiple selected items.
+5. Use **Bulk actions** to assign or remove a label on multiple selected items.
 6. Optionally create dashboard widgets to monitor label distribution and jump to filtered content.
 
 ## Permissions and data

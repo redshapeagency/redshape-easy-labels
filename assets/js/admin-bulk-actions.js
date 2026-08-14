@@ -2,7 +2,7 @@
  * Bulk label selector UI — edit.php list tables.
  *
  * Strings are passed from PHP via wp_localize_script() as
- * redshapeEasylabelsBulk.i18n.selectLabel / selectPosts.
+ * redshapeEasylabelsBulk.i18n.
  */
 jQuery( document ).ready( function ( $ ) {
     var bulk = typeof redshapeEasylabelsBulk !== 'undefined'
@@ -30,6 +30,41 @@ jQuery( document ).ready( function ( $ ) {
         return $( '#bulk-label-confirm' ).first();
     }
 
+    function isBulkLabelAction( action ) {
+        return action === 'apply_content_label' || action === 'remove_content_label';
+    }
+
+    function showSelectorForAction( action ) {
+        var selector = getSelector();
+        var select   = getLabelSelect();
+        var confirm  = getConfirmButton();
+        var previous = selector.data( 'redshapeEasylabelsBulkAction' );
+
+        if ( ! selector.length || ! isBulkLabelAction( action ) ) {
+            return;
+        }
+
+        if ( previous !== action ) {
+            select.val( '' );
+            confirm.prop( 'disabled', true );
+        }
+
+        selector
+            .data( 'redshapeEasylabelsBulkAction', action )
+            .show();
+        confirm.val( action === 'remove_content_label' ? ( i18n.remove || 'Remove' ) : ( i18n.apply || 'Apply' ) );
+    }
+
+    function resetSelector() {
+        getSelector()
+            .hide()
+            .removeData( 'redshapeEasylabelsBulkAction' );
+        getLabelSelect().val( '' );
+        getConfirmButton()
+            .prop( 'disabled', true )
+            .val( i18n.apply || 'Apply' );
+    }
+
     function mountBulkLabelSelector() {
         var selector = getSelector();
         var actions  = getActions();
@@ -45,19 +80,16 @@ jQuery( document ).ready( function ( $ ) {
         .off( 'change.redshapeEasylabelsBulkAction', '#posts-filter select[name=action], #posts-filter select[name=action2]' )
         .on( 'change.redshapeEasylabelsBulkAction', '#posts-filter select[name=action], #posts-filter select[name=action2]', function () {
             var selector = getSelector();
-            var select   = getLabelSelect();
-            var confirm  = getConfirmButton();
 
             if ( ! selector.length ) {
                 return;
             }
 
-            if ( $( this ).val() === 'apply_content_label' ) {
-                selector.show();
+            var action = $( this ).val();
+            if ( isBulkLabelAction( action ) ) {
+                showSelectorForAction( action );
             } else {
-                selector.hide();
-                select.val( '' );
-                confirm.prop( 'disabled', true );
+                resetSelector();
             }
         } )
         .off( 'change.redshapeEasylabelsBulkLabel', '#bulk_content_label' )
@@ -81,7 +113,12 @@ jQuery( document ).ready( function ( $ ) {
                 return;
             }
 
-            getActions().val( 'apply_content_label' );
+            var action = getSelector().data( 'redshapeEasylabelsBulkAction' );
+            if ( ! isBulkLabelAction( action ) ) {
+                return;
+            }
+
+            getActions().val( action );
             form.find( 'input[name="bulk_content_label"]' ).remove();
             form.append( $( '<input>', {
                 type: 'hidden',
@@ -92,10 +129,8 @@ jQuery( document ).ready( function ( $ ) {
         } )
         .off( 'click.redshapeEasylabelsBulkCancel', '#bulk-label-cancel' )
         .on( 'click.redshapeEasylabelsBulkCancel', '#bulk-label-cancel', function () {
-            getSelector().hide();
+            resetSelector();
             getActions().val( '-1' );
-            getLabelSelect().val( '' );
-            getConfirmButton().prop( 'disabled', true );
         } )
         .off( 'submit.redshapeEasylabelsBulk', '#posts-filter' )
         .on( 'submit.redshapeEasylabelsBulk', '#posts-filter', function ( e ) {
@@ -105,9 +140,9 @@ jQuery( document ).ready( function ( $ ) {
                 return $( this ).val() !== '-1';
             } ).val();
 
-            if ( active === 'apply_content_label' && ! form.find( 'input[name="bulk_content_label"]' ).length ) {
+            if ( isBulkLabelAction( active ) && ! form.find( 'input[name="bulk_content_label"]' ).length ) {
                 e.preventDefault();
-                getSelector().show();
+                showSelectorForAction( active );
                 return false;
             }
         } );

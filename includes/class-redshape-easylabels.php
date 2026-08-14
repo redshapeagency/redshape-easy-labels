@@ -287,6 +287,8 @@ class Redshape_Easylabels {
                     'i18n' => array(
                         'selectLabel' => redshape_easylabels_cl__( 'Select a label before continuing' ),
                         'selectPosts' => redshape_easylabels_cl__( 'Select at least one element before continuing' ),
+                        'apply'       => redshape_easylabels_cl__( 'Apply' ),
+                        'remove'      => redshape_easylabels_cl__( 'Remove' ),
                     ),
                 ) );
 
